@@ -835,6 +835,21 @@
 				"blunt"
 			],
 			"element": []
-		}
+		},
+		{
+			"full_name": "Zoee Wanderfalke",
+			"prev_name": "︀[Red Christmas]",
+			"name": "[Red Christmas] Zoee Wanderfalke",
+			"icon": "<:unitlocal_64:1577064086313766964>",
+			"uuid": 65,
+			"rarity": 5,
+			"damage_type": [
+				"slash"
+			],
+			"element": [
+				"ice"
+			]
+		},
+		
 	]
 }
