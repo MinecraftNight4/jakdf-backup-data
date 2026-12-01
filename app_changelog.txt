@@ -1,0 +1,2 @@
+# v0.3.0
+- NEW FEATURE: [CALENDAR]. A table that aims to help to keep track of the current active events and banners.
