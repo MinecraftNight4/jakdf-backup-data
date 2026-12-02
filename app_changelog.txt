@@ -1,2 +1,8 @@
+# v4.0.0
+- Due to privacy policies imposed by various countries, the option to delete account data has been added. Go to "Activity" -> "Profile" -> "Delete".
+- The calendar now have a visual rework to improve the experience.
+- The App got verified on Discord!!
+- We have implemented [Terms of Service](https://jakdf-intel-application.vercel.app/terms.html) and [Privacy Policy](https://jakdf-intel-application.vercel.app/privacy.html).
+
 # v0.3.0
 - NEW FEATURE: [CALENDAR]. A table that aims to help to keep track of the current active events and banners.
