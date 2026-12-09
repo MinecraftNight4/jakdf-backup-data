@@ -1,0 +1,599 @@
+{
+  "unipart_material": [],
+  "unipart_data": [
+    {
+      "Id": "1011",
+      "Name": {
+        "en": "\"Lizard-Type Unipart α [Arms]\"",
+        "ja": "\"蜥蜴型ユニパーツα［腕］\"",
+        "ko": "\"도마뱀형 유니 부품α [팔]\""
+      },
+      "SeriesId": "101",
+      "Position": "Arm",
+      "AssetPath": "\"101001\""
+    },
+    {
+      "Id": "1012",
+      "Name": {
+        "en": "\"Lizard-Type Unipart α [Body]\"",
+        "ja": "\"蜥蜴型ユニパーツα［体］\"",
+        "ko": "\"도마뱀형 유니 부품α [몸]\""
+      },
+      "SeriesId": "101",
+      "Position": "Body",
+      "AssetPath": "\"101002\""
+    },
+    {
+      "Id": "1013",
+      "Name": {
+        "en": "\"Lizard-Type Unipart α [Legs]\"",
+        "ja": "\"蜥蜴型ユニパーツα［脚］\"",
+        "ko": "\"도마뱀형 유니 부품α [다리]\""
+      },
+      "SeriesId": "101",
+      "Position": "Leg",
+      "AssetPath": "\"101003\""
+    },
+    {
+      "Id": "1021",
+      "Name": {
+        "en": "\"Bovine-Type Unipart α [Arms]\"",
+        "ja": "\"牛型ユニパーツα［腕］\"",
+        "ko": "\"황소형 유니 부품α [팔]\""
+      },
+      "SeriesId": "102",
+      "Position": "Arm",
+      "AssetPath": "\"102001\""
+    },
+    {
+      "Id": "1022",
+      "Name": {
+        "en": "\"Bovine-Type Unipart α [Body]\"",
+        "ja": "\"牛型ユニパーツα［体］\"",
+        "ko": "\"황소형 유니 부품α [몸]\""
+      },
+      "SeriesId": "102",
+      "Position": "Body",
+      "AssetPath": "\"102002\""
+    },
+    {
+      "Id": "1023",
+      "Name": {
+        "en": "\"Bovine-Type Unipart α [Legs]\"",
+        "ja": "\"牛型ユニパーツα［脚］\"",
+        "ko": "\"황소형 유니 부품α [다리]\""
+      },
+      "SeriesId": "102",
+      "Position": "Leg",
+      "AssetPath": "\"102003\""
+    },
+    {
+      "Id": "1031",
+      "Name": {
+        "en": "\"Spider-Type Unipart α [Arms]\"",
+        "ja": "\"蜘蛛型ユニパーツα［腕］\"",
+        "ko": "\"거미형 유니 부품α [팔]\""
+      },
+      "SeriesId": "103",
+      "Position": "Arm",
+      "AssetPath": "\"103001\""
+    },
+    {
+      "Id": "1032",
+      "Name": {
+        "en": "\"Spider-Type Unipart α [Body]\"",
+        "ja": "\"蜘蛛型ユニパーツα［体］\"",
+        "ko": "\"거미형 유니 부품α [몸]\""
+      },
+      "SeriesId": "103",
+      "Position": "Body",
+      "AssetPath": "\"103002\""
+    },
+    {
+      "Id": "1033",
+      "Name": {
+        "en": "\"Spider-Type Unipart α [Legs]\"",
+        "ja": "\"蜘蛛型ユニパーツα［脚］\"",
+        "ko": "\"거미형 유니 부품α [다리]\""
+      },
+      "SeriesId": "103",
+      "Position": "Leg",
+      "AssetPath": "\"103003\""
+    },
+    {
+      "Id": "1041",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart α [Arms]\"",
+        "ja": "\"翼竜系ユニパーツα［腕］\"",
+        "ko": "\"익룡계 유니 부품α [팔]\""
+      },
+      "SeriesId": "104",
+      "Position": "Arm",
+      "AssetPath": "\"104001\""
+    },
+    {
+      "Id": "1042",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart α [Body]\"",
+        "ja": "\"翼竜系ユニパーツα［体］\"",
+        "ko": "\"익룡계 유니 부품α [몸]\""
+      },
+      "SeriesId": "104",
+      "Position": "Body",
+      "AssetPath": "\"104002\""
+    },
+    {
+      "Id": "1043",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart α [Legs]\"",
+        "ja": "\"翼竜系ユニパーツα［脚］\"",
+        "ko": "\"익룡계 유니 부품α [다리]\""
+      },
+      "SeriesId": "104",
+      "Position": "Leg",
+      "AssetPath": "\"104003\""
+    },
+    {
+      "Id": "1051",
+      "Name": {
+        "en": "\"Ant-Type Unipart α [Arms]\"",
+        "ja": "\"蟻型ユニパーツα［腕］\"",
+        "ko": "\"개미형 유니 부품α [팔]\""
+      },
+      "SeriesId": "105",
+      "Position": "Arm",
+      "AssetPath": "\"105001\""
+    },
+    {
+      "Id": "1052",
+      "Name": {
+        "en": "\"Ant-Type Unipart α [Body]\"",
+        "ja": "\"蟻型ユニパーツα［体］\"",
+        "ko": "\"개미형 유니 부품α [몸]\""
+      },
+      "SeriesId": "105",
+      "Position": "Body",
+      "AssetPath": "\"105002\""
+    },
+    {
+      "Id": "1053",
+      "Name": {
+        "en": "\"Ant-Type Unipart α [Legs]\"",
+        "ja": "\"蟻型ユニパーツα［脚］\"",
+        "ko": "\"개미형 유니 부품α [다리]\""
+      },
+      "SeriesId": "105",
+      "Position": "Leg",
+      "AssetPath": "\"105003\""
+    },
+    {
+      "Id": "1061",
+      "Name": {
+        "en": "\"Fungal-Type Unipart α [Arms]\"",
+        "ja": "\"菌類系ユニパーツα［腕］\"",
+        "ko": "\"균류계 유니 부품α [팔]\""
+      },
+      "SeriesId": "106",
+      "Position": "Arm",
+      "AssetPath": "\"106001\""
+    },
+    {
+      "Id": "1062",
+      "Name": {
+        "en": "\"Fungal-Type Unipart α [Body]\"",
+        "ja": "\"菌類系ユニパーツα［体］\"",
+        "ko": "\"균류계 유니 부품α [몸]\""
+      },
+      "SeriesId": "106",
+      "Position": "Body",
+      "AssetPath": "\"106002\""
+    },
+    {
+      "Id": "1063",
+      "Name": {
+        "en": "\"Fungal-Type Unipart α [Legs]\"",
+        "ja": "\"菌類系ユニパーツα［脚］\"",
+        "ko": "\"균류계 유니 부품α [다리]\""
+      },
+      "SeriesId": "106",
+      "Position": "Leg",
+      "AssetPath": "\"106003\""
+    },
+    {
+      "Id": "1071",
+      "Name": {
+        "en": "\"Caudata-Type Unipart α [Arms]\"",
+        "ja": "\"有尾系ユニパーツα［腕］\"",
+        "ko": "\"꼬리계 유니 부품α [팔]\""
+      },
+      "SeriesId": "107",
+      "Position": "Arm",
+      "AssetPath": "\"107001\""
+    },
+    {
+      "Id": "1072",
+      "Name": {
+        "en": "\"Caudata-Type Unipart α [Body]\"",
+        "ja": "\"有尾系ユニパーツα［体］\"",
+        "ko": "\"꼬리계 유니 부품α [몸]\""
+      },
+      "SeriesId": "107",
+      "Position": "Body",
+      "AssetPath": "\"107002\""
+    },
+    {
+      "Id": "1073",
+      "Name": {
+        "en": "\"Caudata-Type Unipart α [Legs]\"",
+        "ja": "\"有尾系ユニパーツα［脚］\"",
+        "ko": "\"꼬리계 유니 부품α [다리]\""
+      },
+      "SeriesId": "107",
+      "Position": "Leg",
+      "AssetPath": "\"107003\""
+    },
+    {
+      "Id": "1081",
+      "Name": {
+        "en": "\"Armored-Type Unipart α [Arms]\"",
+        "ja": "\"被甲系ユニパーツα［腕］\"",
+        "ko": "\"갑각계 유니 부품α [팔]\""
+      },
+      "SeriesId": "108",
+      "Position": "Arm",
+      "AssetPath": "\"108001\""
+    },
+    {
+      "Id": "1082",
+      "Name": {
+        "en": "\"Armored-Type Unipart α [Body]\"",
+        "ja": "\"被甲系ユニパーツα［体］\"",
+        "ko": "\"갑각계 유니 부품α [몸]\""
+      },
+      "SeriesId": "108",
+      "Position": "Body",
+      "AssetPath": "\"108002\""
+    },
+    {
+      "Id": "1083",
+      "Name": {
+        "en": "\"Armored-Type Unipart α [Legs]\"",
+        "ja": "\"被甲系ユニパーツα［脚］\"",
+        "ko": "\"갑각계 유니 부품α [다리]\""
+      },
+      "SeriesId": "108",
+      "Position": "Leg",
+      "AssetPath": "\"108003\""
+    },
+    {
+      "Id": "1091",
+      "Name": {
+        "en": "\"Fungal-Type Unipart β [Arms]\"",
+        "ja": "\"菌類系ユニパーツβ［腕］\"",
+        "ko": "\"균류계 유니 부품β [팔]\""
+      },
+      "SeriesId": "109",
+      "Position": "Arm",
+      "AssetPath": "\"109001\""
+    },
+    {
+      "Id": "1092",
+      "Name": {
+        "en": "\"Fungal-Type Unipart β [Body]\"",
+        "ja": "\"菌類系ユニパーツβ［体］\"",
+        "ko": "\"균류계 유니 부품β [몸]\""
+      },
+      "SeriesId": "109",
+      "Position": "Body",
+      "AssetPath": "\"109002\""
+    },
+    {
+      "Id": "1093",
+      "Name": {
+        "en": "\"Fungal-Type Unipart β [Legs]\"",
+        "ja": "\"菌類系ユニパーツβ［脚］\"",
+        "ko": "\"균류계 유니 부품β [다리]\""
+      },
+      "SeriesId": "109",
+      "Position": "Leg",
+      "AssetPath": "\"109003\""
+    },
+    {
+      "Id": "1101",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart β [Arms]\"",
+        "ja": "\"翼竜系ユニパーツβ［腕］\"",
+        "ko": "\"익룡계 유니 부품β [팔]\""
+      },
+      "SeriesId": "110",
+      "Position": "Arm",
+      "AssetPath": "\"110001\""
+    },
+    {
+      "Id": "1102",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart β [Body]\"",
+        "ja": "\"翼竜系ユニパーツβ［体］\"",
+        "ko": "\"익룡계 유니 부품β [몸]\""
+      },
+      "SeriesId": "110",
+      "Position": "Body",
+      "AssetPath": "\"110002\""
+    },
+    {
+      "Id": "1103",
+      "Name": {
+        "en": "\"Wyvern-Type Unipart β [Legs]\"",
+        "ja": "\"翼竜系ユニパーツβ［脚］\"",
+        "ko": "\"익룡계 유니 부품β [다리]\""
+      },
+      "SeriesId": "110",
+      "Position": "Leg",
+      "AssetPath": "\"110003\""
+    },
+    {
+      "Id": "1111",
+      "Name": {
+        "en": "\"Paraves-Type Unipart α [Arms]\"",
+        "ja": "\"原鳥類系ユニパーツα［腕］\"",
+        "ko": "\"원시 조류계 유니 부품α [팔]\""
+      },
+      "SeriesId": "114",
+      "Position": "Arm",
+      "AssetPath": "\"111001\""
+    },
+    {
+      "Id": "1112",
+      "Name": {
+        "en": "\"Paraves-Type Unipart α [Body]\"",
+        "ja": "\"原鳥類系ユニパーツα［体］\"",
+        "ko": "\"원시 조류계 유니 부품α [몸]\""
+      },
+      "SeriesId": "114",
+      "Position": "Body",
+      "AssetPath": "\"111002\""
+    },
+    {
+      "Id": "1113",
+      "Name": {
+        "en": "\"Paraves-Type Unipart α [Legs]\"",
+        "ja": "\"原鳥類系ユニパーツα［脚］\"",
+        "ko": "\"원시 조류계 유니 부품α [다리]\""
+      },
+      "SeriesId": "114",
+      "Position": "Leg",
+      "AssetPath": "\"111003\""
+    },
+    {
+      "Id": "1121",
+      "Name": {
+        "en": "\"Lizard-Type Unipart β [Arms]\"",
+        "ja": "\"蜥蜴型ユニパーツβ［腕］\"",
+        "ko": "\"도마뱀형 유니 부품β [팔]\""
+      },
+      "SeriesId": "112",
+      "Position": "Arm",
+      "AssetPath": "\"112001\""
+    },
+    {
+      "Id": "1122",
+      "Name": {
+        "en": "\"Lizard-Type Unipart β [Body]\"",
+        "ja": "\"蜥蜴型ユニパーツβ［体］\"",
+        "ko": "\"도마뱀형 유니 부품β [몸]\""
+      },
+      "SeriesId": "112",
+      "Position": "Body",
+      "AssetPath": "\"112002\""
+    },
+    {
+      "Id": "1123",
+      "Name": {
+        "en": "\"Lizard-Type Unipart β [Legs]\"",
+        "ja": "\"蜥蜴型ユニパーツβ［脚］\"",
+        "ko": "\"도마뱀형 유니 부품β [다리]\""
+      },
+      "SeriesId": "112",
+      "Position": "Leg",
+      "AssetPath": "\"112003\""
+    },
+    {
+      "Id": "1131",
+      "Name": {
+        "en": "\"Wolf-Type Unipart α [Arms]\"",
+        "ja": "\"狼型ユニパーツα［腕］\"",
+        "ko": "\"늑대형 유니 부품α [팔]\""
+      },
+      "SeriesId": "113",
+      "Position": "Arm",
+      "AssetPath": "\"113001\""
+    },
+    {
+      "Id": "1132",
+      "Name": {
+        "en": "\"Wolf-Type Unipart α [Body]\"",
+        "ja": "\"狼型ユニパーツα［体］\"",
+        "ko": "\"늑대형 유니 부품α [몸]\""
+      },
+      "SeriesId": "113",
+      "Position": "Body",
+      "AssetPath": "\"113002\""
+    },
+    {
+      "Id": "1133",
+      "Name": {
+        "en": "\"Wolf-Type Unipart α [Legs]\"",
+        "ja": "\"狼型ユニパーツα［脚］\"",
+        "ko": "\"늑대형 유니 부품α [다리]\""
+      },
+      "SeriesId": "113",
+      "Position": "Leg",
+      "AssetPath": "\"113003\""
+    },
+    {
+      "Id": "1141",
+      "Name": {
+        "en": "\"Plant-Type Unipart α [Arms]\"",
+        "ja": "\"植物系ユニパーツα［腕］\"",
+        "ko": "\"식물계 유니 부품α [팔]\""
+      },
+      "SeriesId": "115",
+      "Position": "Arm",
+      "AssetPath": "\"114001\""
+    },
+    {
+      "Id": "1142",
+      "Name": {
+        "en": "\"Plant-Type Unipart α [Body]\"",
+        "ja": "\"植物系ユニパーツα［体］\"",
+        "ko": "\"식물계 유니 부품α [몸]\""
+      },
+      "SeriesId": "115",
+      "Position": "Body",
+      "AssetPath": "\"114002\""
+    },
+    {
+      "Id": "1143",
+      "Name": {
+        "en": "\"Plant-Type Unipart α [Legs]\"",
+        "ja": "\"植物系ユニパーツα［脚］\"",
+        "ko": "\"식물계 유니 부품α [다리]\""
+      },
+      "SeriesId": "115",
+      "Position": "Leg",
+      "AssetPath": "\"114003\""
+    },
+    {
+      "Id": "1151",
+      "Name": {
+        "en": "\"Caudata-Type Unipart β [Arms]\"",
+        "ja": "\"有尾系ユニパーツβ［腕］\"",
+        "ko": "\"꼬리계 유니 부품β [팔]\""
+      },
+      "SeriesId": "195",
+      "Position": "Arm",
+      "AssetPath": "\"115001\""
+    },
+    {
+      "Id": "1152",
+      "Name": {
+        "en": "\"Caudata-Type Unipart β [Body]\"",
+        "ja": "\"有尾系ユニパーツβ［体］\"",
+        "ko": "\"꼬리계 유니 부품β [몸]\""
+      },
+      "SeriesId": "195",
+      "Position": "Body",
+      "AssetPath": "\"115002\""
+    },
+    {
+      "Id": "1153",
+      "Name": {
+        "en": "\"Caudata-Type Unipart β [Legs]\"",
+        "ja": "\"有尾系ユニパーツβ［脚］\"",
+        "ko": "\"꼬리계 유니 부품β [다리]\""
+      },
+      "SeriesId": "195",
+      "Position": "Leg",
+      "AssetPath": "\"115003\""
+    },
+    {
+      "Id": "1161",
+      "Name": {
+        "en": "\"Mole-Type Unipart α [Arms]\"",
+        "ja": "\"土竜型ユニパーツα［腕］\"",
+        "ko": "\"토룡형 유니 부품α [팔]\""
+      },
+      "SeriesId": "116",
+      "Position": "Arm",
+      "AssetPath": "\"116001\""
+    },
+    {
+      "Id": "1162",
+      "Name": {
+        "en": "\"Mole-Type Unipart α [Body]\"",
+        "ja": "\"土竜型ユニパーツα［体］\"",
+        "ko": "\"토룡형 유니 부품α [몸]\""
+      },
+      "SeriesId": "116",
+      "Position": "Body",
+      "AssetPath": "\"116002\""
+    },
+    {
+      "Id": "1163",
+      "Name": {
+        "en": "\"Mole-Type Unipart α [Legs]\"",
+        "ja": "\"土竜型ユニパーツα［脚］\"",
+        "ko": "\"토룡형 유니 부품α [다리]\""
+      },
+      "SeriesId": "116",
+      "Position": "Leg",
+      "AssetPath": "\"116003\""
+    },
+    {
+      "Id": "1171",
+      "Name": {
+        "en": "\"Ant-Type Unipart β [Arms]\"",
+        "ja": "\"蟻型ユニパーツβ［腕］\"",
+        "ko": "\"개미형 유니 부품β [팔]\""
+      },
+      "SeriesId": "117",
+      "Position": "Arm",
+      "AssetPath": "\"117001\""
+    },
+    {
+      "Id": "1172",
+      "Name": {
+        "en": "\"Ant-Type Unipart β [Body]\"",
+        "ja": "\"蟻型ユニパーツβ［体］\"",
+        "ko": "\"개미형 유니 부품β [몸]\""
+      },
+      "SeriesId": "117",
+      "Position": "Body",
+      "AssetPath": "\"117002\""
+    },
+    {
+      "Id": "1173",
+      "Name": {
+        "en": "\"Ant-Type Unipart β [Legs]\"",
+        "ja": "\"蟻型ユニパーツβ［脚］\"",
+        "ko": "\"개미형 유니 부품β [다리]\""
+      },
+      "SeriesId": "117",
+      "Position": "Leg",
+      "AssetPath": "\"117003\""
+    },
+    {
+      "Id": "1181",
+      "Name": {
+        "en": "\"Spider-Type Unipart β [Arms]\"",
+        "ja": "\"蜘蛛型ユニパーツβ［腕］\"",
+        "ko": "\"거미형 유니 부품β [팔]\""
+      },
+      "SeriesId": "118",
+      "Position": "Arm",
+      "AssetPath": "\"118001\""
+    },
+    {
+      "Id": "1182",
+      "Name": {
+        "en": "\"Spider-Type Unipart β [Body]\"",
+        "ja": "\"蜘蛛型ユニパーツβ［体］\"",
+        "ko": "\"거미형 유니 부품β [몸]\""
+      },
+      "SeriesId": "118",
+      "Position": "Body",
+      "AssetPath": "\"118002\""
+    },
+    {
+      "Id": "1183",
+      "Name": {
+        "en": "\"Spider-Type Unipart β [Legs]\"",
+        "ja": "\"蜘蛛型ユニパーツβ［脚］\"",
+        "ko": "\"거미형 유니 부품β [다리]\""
+      },
+      "SeriesId": "118",
+      "Position": "Leg",
+      "AssetPath": "\"118003\""
+    }
+  ]
+}
