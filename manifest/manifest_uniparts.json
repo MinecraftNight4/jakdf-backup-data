@@ -740,5 +740,3142 @@
       "Position": "Leg",
       "AssetPath": "\"118003\""
     }
-  ]
+  ],
+  "unipart_definitions": {
+    "status_bonuses": [
+      {
+        "Id": "10001",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10002",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10003",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10004",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10005",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10006",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10007",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10008",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10009",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10010",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10011",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10012",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10013",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10014",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10015",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10016",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10017",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10018",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10019",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10020",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10021",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10022",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Ice",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10023",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Ice",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10024",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Ice",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10025",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Wind",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10026",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Wind",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10027",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Wind",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10028",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Lightning",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10029",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Lightning",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10030",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Lightning",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10031",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          340
+        ]
+      },
+      {
+        "Id": "10032",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          420
+        ]
+      },
+      {
+        "Id": "10033",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          500
+        ]
+      },
+      {
+        "Id": "10034",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          630
+        ]
+      },
+      {
+        "Id": "10035",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          670
+        ]
+      },
+      {
+        "Id": "10036",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          840
+        ]
+      },
+      {
+        "Id": "10037",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          340
+        ]
+      },
+      {
+        "Id": "10038",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          420
+        ]
+      },
+      {
+        "Id": "10039",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          500
+        ]
+      },
+      {
+        "Id": "10040",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          630
+        ]
+      },
+      {
+        "Id": "10041",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          670
+        ]
+      },
+      {
+        "Id": "10042",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          840
+        ]
+      },
+      {
+        "Id": "10043",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          340
+        ]
+      },
+      {
+        "Id": "10044",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          420
+        ]
+      },
+      {
+        "Id": "10045",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          500
+        ]
+      },
+      {
+        "Id": "10046",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          630
+        ]
+      },
+      {
+        "Id": "10047",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          670
+        ]
+      },
+      {
+        "Id": "10048",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          840
+        ]
+      },
+      {
+        "Id": "10049",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          190
+        ]
+      },
+      {
+        "Id": "10050",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          240
+        ]
+      },
+      {
+        "Id": "10051",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          290
+        ]
+      },
+      {
+        "Id": "10052",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          360
+        ]
+      },
+      {
+        "Id": "10054",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10055",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10056",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10060",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          460
+        ]
+      },
+      {
+        "Id": "10061",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          690
+        ]
+      },
+      {
+        "Id": "10062",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          920
+        ]
+      },
+      {
+        "Id": "10063",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          260
+        ]
+      },
+      {
+        "Id": "10064",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10065",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          380
+        ]
+      },
+      {
+        "Id": "10066",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10067",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          510
+        ]
+      },
+      {
+        "Id": "10068",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10069",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          260
+        ]
+      },
+      {
+        "Id": "10070",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          320
+        ]
+      },
+      {
+        "Id": "10071",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          380
+        ]
+      },
+      {
+        "Id": "10072",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          480
+        ]
+      },
+      {
+        "Id": "10073",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          510
+        ]
+      },
+      {
+        "Id": "10074",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          640
+        ]
+      },
+      {
+        "Id": "10075",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          1500
+        ]
+      },
+      {
+        "Id": "10076",
+        "StatusType": "Heal",
+        "AttackAttribute": "",
+        "Values": [
+          1000
+        ]
+      },
+      {
+        "Id": "10078",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1600
+        ]
+      },
+      {
+        "Id": "10080",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          1000
+        ]
+      },
+      {
+        "Id": "10081",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Water",
+        "Values": [
+          400
+        ]
+      },
+      {
+        "Id": "10082",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2700
+        ]
+      },
+      {
+        "Id": "10083",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          1900
+        ]
+      },
+      {
+        "Id": "10084",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          2500
+        ]
+      },
+      {
+        "Id": "10085",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Water",
+        "Values": [
+          600
+        ]
+      },
+      {
+        "Id": "10086",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          5000
+        ]
+      },
+      {
+        "Id": "10087",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          2000
+        ]
+      },
+      {
+        "Id": "10088",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          1500
+        ]
+      },
+      {
+        "Id": "10089",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          3000
+        ]
+      },
+      {
+        "Id": "10090",
+        "StatusType": "Penetration",
+        "AttackAttribute": "",
+        "Values": [
+          1600
+        ]
+      },
+      {
+        "Id": "10091",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2400
+        ]
+      },
+      {
+        "Id": "10092",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          3200
+        ]
+      },
+      {
+        "Id": "10093",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          4600
+        ]
+      },
+      {
+        "Id": "10094",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2400
+        ]
+      },
+      {
+        "Id": "10095",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          4800
+        ]
+      },
+      {
+        "Id": "10096",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          6000
+        ]
+      },
+      {
+        "Id": "10097",
+        "StatusType": "Damage",
+        "AttackAttribute": "",
+        "Values": [
+          3000
+        ]
+      },
+      {
+        "Id": "10098",
+        "StatusType": "Heal",
+        "AttackAttribute": "",
+        "Values": [
+          3000
+        ]
+      },
+      {
+        "Id": "10099",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Water",
+        "Values": [
+          800
+        ]
+      },
+      {
+        "Id": "10100",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2600
+        ]
+      },
+      {
+        "Id": "10101",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "10102",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          1630,
+          2180,
+          2720
+        ]
+      },
+      {
+        "Id": "10201",
+        "StatusType": "Guard",
+        "AttackAttribute": "",
+        "Values": [
+          960,
+          1280,
+          1600
+        ]
+      },
+      {
+        "Id": "10202",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          1440,
+          1920,
+          2400
+        ]
+      },
+      {
+        "Id": "10301",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "10302",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1340,
+          1790,
+          2240
+        ]
+      },
+      {
+        "Id": "10401",
+        "StatusType": "Speed",
+        "AttackAttribute": "",
+        "Values": [
+          600,
+          800,
+          1000
+        ]
+      },
+      {
+        "Id": "10402",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          1340,
+          1790,
+          2240
+        ]
+      },
+      {
+        "Id": "10501",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "10502",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          1150,
+          1540,
+          1920
+        ]
+      },
+      {
+        "Id": "10601",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "10602",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          3260,
+          4350,
+          5440
+        ]
+      },
+      {
+        "Id": "10701",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2040,
+          2720,
+          3400
+        ]
+      },
+      {
+        "Id": "10702",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2240,
+          2990,
+          3740
+        ]
+      },
+      {
+        "Id": "10801",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "Values": [
+          1560,
+          2080,
+          2600
+        ]
+      },
+      {
+        "Id": "10802",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2240,
+          2990,
+          3740
+        ]
+      },
+      {
+        "Id": "10901",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3744,
+          4680
+        ]
+      },
+      {
+        "Id": "11001",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11101",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11102",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          1630,
+          2180,
+          2720
+        ]
+      },
+      {
+        "Id": "11201",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2040,
+          2720,
+          3400
+        ]
+      },
+      {
+        "Id": "11301",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2040,
+          2720,
+          3400
+        ]
+      },
+      {
+        "Id": "11302",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1340,
+          1790,
+          2240
+        ]
+      },
+      {
+        "Id": "11401",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11402",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          1440,
+          1920,
+          2400
+        ]
+      },
+      {
+        "Id": "11501",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2040,
+          2720,
+          3400
+        ]
+      },
+      {
+        "Id": "11502",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2240,
+          2990,
+          3740
+        ]
+      },
+      {
+        "Id": "11601",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11701",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11801",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          1630,
+          2180,
+          2720
+        ]
+      },
+      {
+        "Id": "11802",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "700007",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          3400,
+          3740,
+          4080,
+          4420,
+          4760
+        ]
+      },
+      {
+        "Id": "701001",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2580,
+          2860,
+          3140,
+          3420
+        ]
+      },
+      {
+        "Id": "701003",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2800,
+          3220,
+          3640,
+          4060,
+          4480
+        ]
+      },
+      {
+        "Id": "701006",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2800,
+          3080,
+          3360,
+          3640,
+          3920
+        ]
+      },
+      {
+        "Id": "701008",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2760,
+          3220,
+          3680,
+          4140
+        ]
+      },
+      {
+        "Id": "701009",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "Values": [
+          3700,
+          4440,
+          5180,
+          5920,
+          6660
+        ]
+      },
+      {
+        "Id": "702001",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2580,
+          2860,
+          3140,
+          3420
+        ]
+      },
+      {
+        "Id": "702003",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2800,
+          3220,
+          3640,
+          4060,
+          4480
+        ]
+      },
+      {
+        "Id": "702004",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          3400,
+          3740,
+          4080,
+          4420,
+          4760
+        ]
+      },
+      {
+        "Id": "702005",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2640,
+          2980,
+          3320,
+          3660
+        ]
+      },
+      {
+        "Id": "702007",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2800,
+          3080,
+          3360,
+          3640,
+          3920
+        ]
+      },
+      {
+        "Id": "702008",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          3700,
+          4440,
+          5180,
+          5920,
+          6660
+        ]
+      },
+      {
+        "Id": "703001",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2580,
+          2860,
+          3140,
+          3420
+        ]
+      },
+      {
+        "Id": "703003",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          2800,
+          3220,
+          3640,
+          4060,
+          4480
+        ]
+      },
+      {
+        "Id": "703004",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          3400,
+          3740,
+          4080,
+          4420,
+          4760
+        ]
+      },
+      {
+        "Id": "703005",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "Values": [
+          2300,
+          2640,
+          2980,
+          3320,
+          3660
+        ]
+      },
+      {
+        "Id": "704001",
+        "StatusType": "Speed",
+        "AttackAttribute": "",
+        "Values": [
+          2500,
+          2750,
+          3000,
+          3250,
+          3500
+        ]
+      },
+      {
+        "Id": "705001",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2400,
+          2640,
+          2880,
+          3120,
+          3360
+        ]
+      },
+      {
+        "Id": "705002",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          1600,
+          1840,
+          2080,
+          2320,
+          2560
+        ]
+      },
+      {
+        "Id": "705004",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "Values": [
+          2600,
+          3120,
+          3640,
+          4160,
+          4680
+        ]
+      },
+      {
+        "Id": "706001",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          3300,
+          3790,
+          4280,
+          4770,
+          5260
+        ]
+      },
+      {
+        "Id": "706003",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          4800,
+          5280,
+          5760,
+          6240,
+          6720
+        ]
+      },
+      {
+        "Id": "706004",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          5200,
+          6240,
+          7280,
+          8320,
+          9360
+        ]
+      },
+      {
+        "Id": "706005",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          3300,
+          3960,
+          4620,
+          5280,
+          5940
+        ]
+      },
+      {
+        "Id": "707003",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1700,
+          1950,
+          2200,
+          2450,
+          2700
+        ]
+      },
+      {
+        "Id": "707004",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1400,
+          1610,
+          1820,
+          2030,
+          2240
+        ]
+      },
+      {
+        "Id": "707005",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          2000,
+          2200,
+          2400,
+          2600,
+          2800
+        ]
+      },
+      {
+        "Id": "707006",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          1400,
+          1680,
+          1960,
+          2240,
+          2520
+        ]
+      },
+      {
+        "Id": "707007",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "Values": [
+          2200,
+          2640,
+          3080,
+          3520,
+          3960
+        ]
+      },
+      {
+        "Id": "708003",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "Values": [
+          1700,
+          1950,
+          2200,
+          2450,
+          2700
+        ]
+      },
+      {
+        "Id": "709002",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "Values": [
+          1500,
+          1720,
+          1940,
+          2160,
+          2380
+        ]
+      },
+      {
+        "Id": "711003",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          2000,
+          2200,
+          2400,
+          2600,
+          2800
+        ]
+      },
+      {
+        "Id": "711004",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          2000,
+          2200,
+          2400,
+          2600,
+          2800
+        ]
+      },
+      {
+        "Id": "711005",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "Values": [
+          1700,
+          1870,
+          2040,
+          2210,
+          2380
+        ]
+      },
+      {
+        "Id": "711006",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "Values": [
+          1700,
+          1870,
+          2040,
+          2210,
+          2380
+        ]
+      },
+      {
+        "Id": "711007",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "Values": [
+          2000,
+          2200,
+          2400,
+          2600,
+          2800
+        ]
+      },
+      {
+        "Id": "711008",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "Values": [
+          1700,
+          1950,
+          2200,
+          2450,
+          2700
+        ]
+      },
+      {
+        "Id": "711009",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Water",
+        "Values": [
+          2000,
+          2200,
+          2400,
+          2600,
+          2800
+        ]
+      }
+    ],
+    "status_bonus_options": [
+      {
+        "Id": "101",
+        "Position": "Arm",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              20,
+              25,
+              27,
+              30,
+              40
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              100,
+              110,
+              114,
+              120,
+              140
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              340,
+              395,
+              414,
+              450,
+              560
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "102",
+        "Position": "Arm",
+        "StatusType": "Hp",
+        "AttackAttribute": "",
+        "IsRate": true,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              330,
+              413,
+              440,
+              495,
+              660
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              980,
+              1063,
+              1090,
+              1145,
+              1310
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1970,
+              2298,
+              2407,
+              2625,
+              3280
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "103",
+        "Position": "Arm",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              10,
+              13,
+              14,
+              15,
+              20
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              50,
+              55,
+              57,
+              60,
+              70
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              170,
+              198,
+              207,
+              225,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "104",
+        "Position": "Arm",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "IsRate": true,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              330,
+              413,
+              440,
+              495,
+              660
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              980,
+              1063,
+              1090,
+              1145,
+              1310
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1970,
+              2298,
+              2407,
+              2625,
+              3280
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "105",
+        "Position": "Arm",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              10,
+              13,
+              14,
+              15,
+              20
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              50,
+              55,
+              57,
+              60,
+              70
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              170,
+              198,
+              207,
+              225,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "106",
+        "Position": "Arm",
+        "StatusType": "Defense",
+        "AttackAttribute": "",
+        "IsRate": true,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              330,
+              413,
+              440,
+              495,
+              660
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              980,
+              1063,
+              1090,
+              1145,
+              1310
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1970,
+              2298,
+              2407,
+              2625,
+              3280
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "201",
+        "Position": "Body",
+        "StatusType": "StateChangeDeal",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              200,
+              248,
+              263,
+              295,
+              390
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              590,
+              638,
+              653,
+              685,
+              780
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1180,
+              1375,
+              1440,
+              1570,
+              1960
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "202",
+        "Position": "Body",
+        "StatusType": "Heal",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "203",
+        "Position": "Body",
+        "StatusType": "LethalGauge",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              170,
+              213,
+              227,
+              255,
+              340
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              500,
+              543,
+              557,
+              585,
+              670
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1010,
+              1178,
+              1233,
+              1345,
+              1680
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "204",
+        "Position": "Body",
+        "StatusType": "CriticalRate",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              240,
+              300,
+              320,
+              360,
+              480
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              710,
+              770,
+              790,
+              830,
+              950
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1430,
+              1668,
+              1747,
+              1905,
+              2380
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "205",
+        "Position": "Body",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              480,
+              598,
+              637,
+              715,
+              950
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              1430,
+              1548,
+              1587,
+              1665,
+              1900
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              2860,
+              3335,
+              3493,
+              3810,
+              4760
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "301",
+        "Position": "Leg",
+        "StatusType": "Speed",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              2,
+              3,
+              3,
+              3,
+              4
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              6,
+              7,
+              7,
+              7,
+              8
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              12,
+              14,
+              15,
+              16,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "302",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Slashing",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "303",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Impact",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "304",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Shooting",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "305",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Fire",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "306",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Ice",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "307",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Wind",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "308",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Lightning",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "309",
+        "Position": "Leg",
+        "StatusType": "AttributeDamage",
+        "AttackAttribute": "Water",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              180,
+              225,
+              240,
+              270,
+              360
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              550,
+              595,
+              610,
+              640,
+              730
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1090,
+              1273,
+              1333,
+              1455,
+              1820
+            ]
+          }
+        ]
+      },
+      {
+        "Id": "310",
+        "Position": "Leg",
+        "StatusType": "StateChangeGuard",
+        "AttackAttribute": "",
+        "IsRate": false,
+        "Values": [
+          {
+            "Rarity": "3",
+            "Values": [
+              200,
+              248,
+              263,
+              295,
+              390
+            ]
+          },
+          {
+            "Rarity": "4",
+            "Values": [
+              590,
+              638,
+              653,
+              685,
+              780
+            ]
+          },
+          {
+            "Rarity": "5",
+            "Values": [
+              1180,
+              1375,
+              1440,
+              1570,
+              1960
+            ]
+          }
+        ]
+      }
+    ],
+    "series": [
+      {
+        "Id": "101",
+        "Name": {
+          "en": "\"Lizard-Type Unipart α\"",
+          "ja": "\"蜥蜴型ユニパーツα\"",
+          "ko": "\"도마뱀형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "601000",
+          "601100",
+          "601200",
+          "601300"
+        ],
+        "SetStatusBonusIds": [
+          "10101",
+          "10102"
+        ],
+        "SetAbilityId": "80101",
+        "SetAbilityDescription": {
+          "en": "\"- Before the equipped unit activates Ultimate, applies DMG dealt +{effect 0 0}% (2 turn(s)) to the equipped unit.\"",
+          "ja": "\"◆装備者が必殺技を発動する前、装備者に与ダメージ+{effect 0 0}%（2ターン）を付与する。\"",
+          "ko": "\"◆장착자가 필살기를 발동하기 전, 장착자에게 대미지 +{effect 0 0}%(2턴) 효과를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1500,
+              2000,
+              2500
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"101000\""
+      },
+      {
+        "Id": "102",
+        "Name": {
+          "en": "\"Bovine-Type Unipart α\"",
+          "ja": "\"牛型ユニパーツα\"",
+          "ko": "\"황소형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "603000",
+          "603100",
+          "603200",
+          "603300"
+        ],
+        "SetStatusBonusIds": [
+          "10201",
+          "10202"
+        ],
+        "SetAbilityId": "80102",
+        "SetAbilityDescription": {
+          "en": "\"- At the start of battle, recovers 1 SP.\n- Each time the equipped unit receives an attack, the equipped unit's DEF +{effect 0 0}%. Max 3 stack(s).\"",
+          "ja": "\"◆バトル開始時、SPを1回復する。\n◆装備者が攻撃を受けるたび、装備者のDEF+{effect 0 0}%。最大で3個累積。\"",
+          "ko": "\"◆배틀 시작 시, SP를 1 회복한다.\n◆장착자가 공격 받을 때마다 장착자의 DEF +{effect 0 0}%. 최대 3개 누적.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              450,
+              600,
+              750
+            ]
+          }
+        ],
+        "RecommendedRole": "Defender",
+        "AssetPath": "\"102000\""
+      },
+      {
+        "Id": "103",
+        "Name": {
+          "en": "\"Spider-Type Unipart α\"",
+          "ja": "\"蜘蛛型ユニパーツα\"",
+          "ko": "\"거미형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "602000",
+          "602100",
+          "602200",
+          "602300"
+        ],
+        "SetStatusBonusIds": [
+          "10301",
+          "10302"
+        ],
+        "SetAbilityId": "80103",
+        "SetAbilityDescription": {
+          "en": "\"- When the equipped unit attacks a Kaiju that already has a debuff or status ailment, the equipped unit's DMG dealt +{effect 0 0}%.\"",
+          "ja": "\"◆装備者がすでにデバフ状態、状態異常の怪獣に攻撃する場合、装備者の与ダメージ+{effect 0 0}%。\"",
+          "ko": "\"◆장착자가 이미 디버프 상태/상태 이상인 괴수를 공격하는 경우, 장착자가 가하는 대미지 +{effect 0 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1500,
+              2000,
+              2500
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"103000\""
+      },
+      {
+        "Id": "104",
+        "Name": {
+          "en": "\"Wyvern-Type Unipart α\"",
+          "ja": "\"翼竜系ユニパーツα\"",
+          "ko": "\"익룡계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "604000",
+          "604100",
+          "604200",
+          "604300"
+        ],
+        "SetStatusBonusIds": [
+          "10401",
+          "10402"
+        ],
+        "SetAbilityId": "80104",
+        "SetAbilityDescription": {
+          "en": "\"- After activating Combat Skill, applies ATK +{effect 0 0}% (1 turn(s)) to all allies.\"",
+          "ja": "\"◆戦闘スキルを発動した後、味方全体にATK+{effect 0 0}%（1ターン）を付与する。\"",
+          "ko": "\"◆전투 스킬을 발동한 후, 아군 전체에게 ATK +{effect 0 0}%(1턴)를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              740,
+              990,
+              1240
+            ]
+          }
+        ],
+        "RecommendedRole": "Supporter",
+        "AssetPath": "\"104000\""
+      },
+      {
+        "Id": "105",
+        "Name": {
+          "en": "\"Ant-Type Unipart α\"",
+          "ja": "\"蟻型ユニパーツα\"",
+          "ko": "\"개미형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "605000",
+          "605100",
+          "605200",
+          "605300"
+        ],
+        "SetStatusBonusIds": [
+          "10501",
+          "10502"
+        ],
+        "SetAbilityId": "80105",
+        "SetAbilityDescription": {
+          "en": "\"- When the equipped unit's remaining HP is 50% or more, the equipped unit's Effect RES +{effect 0 0}%.\"",
+          "ja": "\"◆装備者の残りHPが50%以上の場合、装備者の効果抵抗+{effect 0 0}%。\"",
+          "ko": "\"◆장착자의 남은 HP가 50% 이상일 경우, 장착자의 효과 저항 +{effect 0 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1610,
+              2150,
+              2690
+            ]
+          }
+        ],
+        "RecommendedRole": "Supporter",
+        "AssetPath": "\"105000\""
+      },
+      {
+        "Id": "106",
+        "Name": {
+          "en": "\"Fungal-Type Unipart α\"",
+          "ja": "\"菌類系ユニパーツα\"",
+          "ko": "\"균류계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "606000",
+          "606100",
+          "606200",
+          "606300"
+        ],
+        "SetStatusBonusIds": [
+          "10601",
+          "10602"
+        ],
+        "SetAbilityId": "80106",
+        "SetAbilityDescription": {
+          "en": "\"- Before the equipped unit activates Ultimate, applies DMG dealt +{effect 0 0}% (2 turn(s)) to the equipped unit.\"",
+          "ja": "\"◆装備者が必殺技を発動する前、装備者に与ダメージ+{effect 0 0}%（2ターン）を付与する。\"",
+          "ko": "\"◆장착자가 필살기를 발동하기 전, 장착자에게 대미지 +{effect 0 0}%(2턴) 효과를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1500,
+              2000,
+              2500
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"106000\""
+      },
+      {
+        "Id": "107",
+        "Name": {
+          "en": "\"Caudata-Type Unipart α\"",
+          "ja": "\"有尾系ユニパーツα\"",
+          "ko": "\"꼬리계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "608000",
+          "608100",
+          "608200",
+          "608300"
+        ],
+        "SetStatusBonusIds": [
+          "10701",
+          "10702"
+        ],
+        "SetAbilityId": "80107",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates Follow-Up Skill or Extra Attack, applies DMG dealt +{effect 0 0}% to the equipped unit. Max 3 stack(s).\"",
+          "ja": "\"◆装備者が追撃スキル、エクストラ攻撃を発動した後、装備者に与ダメージ+{effect 0 0}%を付与する。最大で3個累積。\"",
+          "ko": "\"◆장착자가 추격 스킬/엑스트라 공격을 발동한 후, 장착자에게 대미지 +{effect 0 0}% 효과를 부여한다. 최대 3개 누적.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              720,
+              960,
+              1200
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              720,
+              960,
+              1200
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"107000\""
+      },
+      {
+        "Id": "108",
+        "Name": {
+          "en": "\"Armored-Type Unipart α\"",
+          "ja": "\"被甲系ユニパーツα\"",
+          "ko": "\"갑각계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "607000",
+          "607100",
+          "607200",
+          "607300"
+        ],
+        "SetStatusBonusIds": [
+          "10801",
+          "10802"
+        ],
+        "SetAbilityId": "80108",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates Ultimate, the equipped unit's DMG dealt +{effect 0 0}%. Max 3 stack(s).\"",
+          "ja": "\"◆装備者が必殺技を発動した後、装備者の与ダメージ+{effect 0 0}%。最大で3個累積。\"",
+          "ko": "\"◆장착자가 필살기를 발동한 후, 장착자가 가하는 대미지 +{effect 0 0}%. 최대 3개 누적.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              750,
+              1000,
+              1250
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"108000\""
+      },
+      {
+        "Id": "109",
+        "Name": {
+          "en": "\"Fungal-Type Unipart β\"",
+          "ja": "\"菌類系ユニパーツβ\"",
+          "ko": "\"균류계 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "609000",
+          "609100",
+          "609200",
+          "609300"
+        ],
+        "SetStatusBonusIds": [
+          "10901"
+        ],
+        "SetAbilityId": "80109",
+        "SetAbilityDescription": {
+          "en": "\"- Each time the equipped unit applies a debuff or status ailment to a Kaiju, applies DEF PEN Rate +{effect 0 0}% (3 turn(s)) to the equipped unit. Max 3 stack(s).\n- When the equipped unit's Effect Hit Rate is 50% or more, the equipped unit's DMG dealt +{effect 1 0}%.\"",
+          "ja": "\"◆装備者がデバフ、状態異常を怪獣に付与するたびに、装備者に防御貫通率+{effect 0 0}%（3ターン）を付与する。最大で3個累積。\n◆装備者の効果命中が50%以上の場合、装備者の与ダメージ+{effect 1 0}%。\"",
+          "ko": "\"◆장착자가 괴수에게 디버프/상태 이상을 부여할 때마다 장착자에게 방어 관통률 +{effect 0 0}%(3턴)를 부여한다. 최대 3개 누적.\n◆장착자의 효과 명중이 50% 이상일 경우, 장착자가 가하는 대미지 +{effect 1 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              270,
+              360,
+              450
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              1980,
+              2560,
+              3200
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"109000\""
+      },
+      {
+        "Id": "110",
+        "Name": {
+          "en": "\"Wyvern-Type Unipart β\"",
+          "ja": "\"翼竜系ユニパーツβ\"",
+          "ko": "\"익룡계 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "610000",
+          "610100",
+          "610200",
+          "610300"
+        ],
+        "SetStatusBonusIds": [
+          "11001"
+        ],
+        "SetAbilityId": "80110",
+        "SetAbilityDescription": {
+          "en": "\"- At the start of battle, applies Increase Ultimate Gauge When Turn Starts (1 turn(s)) to all allies.\n- Increase Ultimate Gauge When Turn Starts: After turn arrives, the target's Ultimate Gauge +{effect 0 0}.\n- Before the equipped unit activates Ultimate, applies DMG dealt +{effect 1 0}% (2 turn(s)) to all allies.\"",
+          "ja": "\"◆バトル開始時、味方全体にターン開始時必殺技ゲージ上昇（1ターン）を付与する。\n◆ターン開始時必殺技ゲージ上昇：ターンが回ってきた後、対象の必殺技ゲージ+{effect 0 0}。\n◆装備者が必殺技を発動する前、味方全体に与ダメージ+{effect 1 0}%（2ターン）を付与する。\"",
+          "ko": "\"◆배틀 시작 시, 아군 전체에게 턴 시작 시 필살기 게이지 상승(1턴)을 부여한다.\n◆턴 시작 시 필살기 게이지 상승: 턴이 돌아온 후, 대상의 필살기 게이지 +{effect 0 0}.\n◆장착자가 필살기를 발동하기 전, 아군 전체에게 대미지 +{effect 1 0}%(2턴) 효과를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              7200,
+              9600,
+              12000
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              410,
+              550,
+              690
+            ]
+          }
+        ],
+        "RecommendedRole": "Supporter",
+        "AssetPath": "\"110000\""
+      },
+      {
+        "Id": "112",
+        "Name": {
+          "en": "\"Lizard-Type Unipart β\"",
+          "ja": "\"蜥蜴型ユニパーツβ\"",
+          "ko": "\"도마뱀형 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "612000",
+          "612100",
+          "612200",
+          "612300"
+        ],
+        "SetStatusBonusIds": [
+          "11201"
+        ],
+        "SetAbilityId": "80112",
+        "SetAbilityDescription": {
+          "en": "\"- The equipped unit's ST Attack DMG dealt +{effect 0 0}%.\n- When the equipped unit attacks a Core Exposed Kaiju, the equipped unit's DEF PEN Rate +{effect 1 0}%.\"",
+          "ja": "\"◆装備者の単体攻撃の与ダメージ+{effect 0 0}%。\n◆装備者が核露出状態の怪獣を攻撃する場合、装備者の防御貫通率+{effect 1 0}%。\"",
+          "ko": "\"◆장착자가 가하는 집중 공격 대미지 +{effect 0 0}%.\n◆장착자가 핵 노출 상태인 괴수를 공격하는 경우, 장착자의 방어 관통률 +{effect 1 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1800,
+              2400,
+              3000
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              2020,
+              2690,
+              3360
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"112000\""
+      },
+      {
+        "Id": "113",
+        "Name": {
+          "en": "\"Wolf-Type Unipart α\"",
+          "ja": "\"狼型ユニパーツα\"",
+          "ko": "\"늑대형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "613000",
+          "613100",
+          "613200",
+          "613300"
+        ],
+        "SetStatusBonusIds": [
+          "11301",
+          "11302"
+        ],
+        "SetAbilityId": "80113",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates Combat Skill against a Kaiju that has a status ailment, applies DMG dealt +{effect 0 0}% (2 turn(s)) to the equipped unit. Max 3 stack(s).\"",
+          "ja": "\"◆装備者が状態異常の怪獣に戦闘スキルを発動した後、装備者に与ダメージ+{effect 0 0}%（2ターン）を付与する。最大で3個累積。\"",
+          "ko": "\"◆장착자가 상태 이상인 괴수에게 전투 스킬을 발동한 후, 장착자에게 대미지 +{effect 0 0}%(2턴) 효과를 부여한다. 최대 3개 누적.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              590,
+              790,
+              990
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"113000\""
+      },
+      {
+        "Id": "114",
+        "Name": {
+          "en": "\"Paraves-Type Unipart α\"",
+          "ja": "\"原鳥類系ユニパーツα\"",
+          "ko": "\"원시 조류계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "611000",
+          "611100",
+          "611200",
+          "611300"
+        ],
+        "SetStatusBonusIds": [
+          "11101",
+          "11102"
+        ],
+        "SetAbilityId": "80111",
+        "SetAbilityDescription": {
+          "en": "\"- Each time the equipped unit loses HP, applies DMG dealt +{effect 0 0}% (2 turn(s)) to the equipped unit. Max 5 stack(s).\"",
+          "ja": "\"◆装備者がHPを失うたびに、装備者に与ダメージ+{effect 0 0}%（2ターン）を付与する。最大で5個累積。\"",
+          "ko": "\"◆장착자가 HP를 잃을 때마다 장착자에게 대미지 +{effect 0 0}%(2턴) 효과를 부여한다. 최대 5개 누적.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              300,
+              400,
+              500
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"111000\""
+      },
+      {
+        "Id": "115",
+        "Name": {
+          "en": "\"Plant-Type Unipart α\"",
+          "ja": "\"植物系ユニパーツα\"",
+          "ko": "\"식물계 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "614000",
+          "614100",
+          "614200",
+          "614300"
+        ],
+        "SetStatusBonusIds": [
+          "11401",
+          "11402"
+        ],
+        "SetAbilityId": "80114",
+        "SetAbilityDescription": {
+          "en": "\"- At the start of battle, recovers 1 SP.\n- For allies having a Shield, CRIT DMG +{effect 0 0}%.\"",
+          "ja": "\"◆バトル開始時、SPを1回復する。\n◆シールドを所持している味方のクリティカルダメージ+{effect 0 0}%。\"",
+          "ko": "\"◆배틀 시작 시, SP를 1 회복한다.\n◆실드를 보유한 아군의 크리티컬 대미지 +{effect 0 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              840,
+              1120,
+              1400
+            ]
+          }
+        ],
+        "RecommendedRole": "Defender",
+        "AssetPath": "\"114000\""
+      },
+      {
+        "Id": "116",
+        "Name": {
+          "en": "\"Mole-Type Unipart α\"",
+          "ja": "\"土竜型ユニパーツα\"",
+          "ko": "\"토룡형 유니 부품α\""
+        },
+        "IngredientItemIds": [
+          "616000",
+          "616100",
+          "616200",
+          "616300"
+        ],
+        "SetStatusBonusIds": [
+          "11601"
+        ],
+        "SetAbilityId": "80116",
+        "SetAbilityDescription": {
+          "en": "\"- While the equipped unit is in Transcendence state, the equipped unit's All-Attribute DMG dealt +{effect 0 0}% and DMG dealt +{effect 1 0}%.\"",
+          "ja": "\"◆装備者が超越状態の場合、装備者の全属性与ダメージ+{effect 0 0}%、与ダメージ+{effect 1 0}%。\"",
+          "ko": "\"◆장착자가 초월 상태일 경우, 장착자가 가하는 모든 속성 대미지 +{effect 0 0}%, 대미지 +{effect 1 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1500,
+              2000,
+              2500
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              2040,
+              2720,
+              3400
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"116000\""
+      },
+      {
+        "Id": "117",
+        "Name": {
+          "en": "\"Ant-Type Unipart β\"",
+          "ja": "\"蟻型ユニパーツβ\"",
+          "ko": "\"개미형 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "617000",
+          "617100",
+          "617200",
+          "617300"
+        ],
+        "SetStatusBonusIds": [
+          "11701"
+        ],
+        "SetAbilityId": "80117",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates a support Combat Skill, applies Combat Skill DMG dealt +{effect 0 0}% (3 turn(s)) to the target.\n- When the equipped unit's ATK is 3,000 or more, after attacking with Ultimate, SP +1.\"",
+          "ja": "\"◆装備者が支援の戦闘スキルを発動した後、対象に戦闘スキルの与ダメージ+{effect 0 0}%（3ターン）を付与する。\n◆装備者のATKが3000以上の場合、装備者が必殺技で攻撃を行った後、SP+1。\"",
+          "ko": "\"◆장착자가 지원 전투 스킬을 발동한 후, 대상에게 전투 스킬 대미지 +{effect 0 0}%(3턴) 효과를 부여한다.\n◆장착자의 ATK가 3000 이상일 경우, 장착자가 필살기로 공격한 후 SP +1.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              600,
+              800,
+              1000
+            ]
+          }
+        ],
+        "RecommendedRole": "Supporter",
+        "AssetPath": "\"117000\""
+      },
+      {
+        "Id": "118",
+        "Name": {
+          "en": "\"Spider-Type Unipart β\"",
+          "ja": "\"蜘蛛型ユニパーツβ\"",
+          "ko": "\"거미형 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "618000",
+          "618100",
+          "618200",
+          "618300"
+        ],
+        "SetStatusBonusIds": [
+          "11801",
+          "11802"
+        ],
+        "SetAbilityId": "80118",
+        "SetAbilityDescription": {
+          "en": "\"- The equipped unit's DMG dealt from Additional DMG +{effect 0 0}% and CRIT DMG from Additional DMG +{effect 1 0}%.\"",
+          "ja": "\"◆装備者の付加ダメージの与ダメージ+{effect 0 0}%、付加ダメージのクリティカルダメージ+{effect 1 0}%。\"",
+          "ko": "\"◆장착자의 추가 대미지의 가하는 대미지 +{effect 0 0}%, 추가 대미지의 크리티컬 대미지 +{effect 1 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1860,
+              2480,
+              3100
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              3720,
+              4960,
+              6200
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"118000\""
+      },
+      {
+        "Id": "195",
+        "Name": {
+          "en": "\"Caudata-Type Unipart β\"",
+          "ja": "\"有尾系ユニパーツβ\"",
+          "ko": "\"꼬리계 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "615000",
+          "615100",
+          "615200",
+          "615300"
+        ],
+        "SetStatusBonusIds": [
+          "11501",
+          "11502"
+        ],
+        "SetAbilityId": "80115",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates an AoE Attack, applies DMG dealt +{effect 0 0}% to the equipped unit. Max 5 stack(s).\n- The equipped unit's AoE Attack DMG dealt +{effect 1 0}%.\"",
+          "ja": "\"◆装備者が全体攻撃を発動した後、装備者に与ダメージ+{effect 0 0}%を付与する。最大で5個累積。\n◆装備者の全体攻撃の与ダメージ+{effect 1 0}%。\"",
+          "ko": "\"◆장착자가 전체 공격을 발동한 후, 장착자에게 대미지 +{effect 0 0}% 효과를 부여한다. 최대 5개 누적.\n◆장착자가 가하는 전체 공격 대미지 +{effect 1 0}%.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              300,
+              400,
+              500
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              600,
+              800,
+              1000
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"115000\""
+      }
+    ]
+  }
 }
