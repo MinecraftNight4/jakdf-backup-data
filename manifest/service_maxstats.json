@@ -1,6 +1,6 @@
 {
   "meta": {
-    "characters_count": 65,
+    "characters_count": 66,
     "assumptions": "Character level 100, ascension 6, all available refinements and potentials; weapon level 100, ascension 4, amplification 100; 5-star uniparts. Each stat is optimized independently.",
     "rule_semantics": {
       "base_disable_weapon": "No weapon contribution is considered when WeaponTypeId is empty.",
@@ -11898,7 +11898,7 @@
           }
         },
         "Attack": {
-          "value": 2190.0,
+          "value": 2961.0,
           "skill_levels": {
             "Normal": 12,
             "Sp": 12,
@@ -11920,7 +11920,7 @@
               "Passive": 10
             },
             "weapon": {
-              "id": "708007",
+              "id": "708008",
               "level": 100,
               "lb": 6,
               "stage": 4,
@@ -12150,7 +12150,7 @@
           }
         },
         "Attack": {
-          "value": 2479.0,
+          "value": 3291.0,
           "skill_levels": {
             "Normal": 12,
             "Sp": 12,
@@ -12172,7 +12172,7 @@
               "Passive": 10
             },
             "weapon": {
-              "id": "708007",
+              "id": "708008",
               "level": 100,
               "lb": 6,
               "stage": 4,
@@ -12282,6 +12282,258 @@
           },
           "build": {
             "id": "10190810",
+            "level": 100,
+            "lb": 6,
+            "dupes": 6,
+            "potential": 0,
+            "skills": {
+              "Normal": 10,
+              "Sp": 10,
+              "Lethal": 10,
+              "Chase": 10,
+              "Passive": 10
+            },
+            "weapon": {
+              "id": "708001",
+              "level": 100,
+              "lb": 6,
+              "stage": 4,
+              "amp": 100
+            },
+            "parts": {
+              "Arm": {
+                "series": "104",
+                "rarity": "5",
+                "stats": []
+              },
+              "Body": {
+                "series": "104",
+                "rarity": "5",
+                "stats": []
+              },
+              "Leg": {
+                "series": "104",
+                "rarity": "5",
+                "stats": [
+                  {
+                    "def": "301",
+                    "type": "Speed",
+                    "attr": "",
+                    "flat": true,
+                    "value": 20
+                  }
+                ]
+              }
+            }
+          },
+          "restrictions": {
+            "weapon_allowed": true,
+            "uniparts_allowed": true,
+            "potential_enable_unipart": false
+          }
+        }
+      }
+    },
+    "10190815": {
+      "name": "Christmas Frontline Sagan Shinomiya",
+      "rarity": "5",
+      "role": "Attacker",
+      "character_rule": [],
+      "maxStats": {
+        "Hp": {
+          "value": 4459.0,
+          "skill_levels": {
+            "Normal": 12,
+            "Sp": 12,
+            "Lethal": 12,
+            "Chase": 12,
+            "Passive": 12
+          },
+          "build": {
+            "id": "10190815",
+            "level": 100,
+            "lb": 6,
+            "dupes": 6,
+            "potential": 0,
+            "skills": {
+              "Normal": 10,
+              "Sp": 10,
+              "Lethal": 10,
+              "Chase": 10,
+              "Passive": 10
+            },
+            "weapon": {
+              "id": "708006",
+              "level": 100,
+              "lb": 6,
+              "stage": 4,
+              "amp": 100
+            },
+            "parts": {
+              "Arm": {
+                "series": "114",
+                "rarity": "5",
+                "stats": [
+                  {
+                    "def": "102",
+                    "type": "Hp",
+                    "attr": "",
+                    "flat": false,
+                    "value": 32.8
+                  }
+                ]
+              },
+              "Body": {
+                "series": "114",
+                "rarity": "5",
+                "stats": []
+              },
+              "Leg": {
+                "series": "114",
+                "rarity": "5",
+                "stats": []
+              }
+            }
+          },
+          "restrictions": {
+            "weapon_allowed": true,
+            "uniparts_allowed": true,
+            "potential_enable_unipart": false
+          }
+        },
+        "Attack": {
+          "value": 3656.0,
+          "skill_levels": {
+            "Normal": 12,
+            "Sp": 12,
+            "Lethal": 12,
+            "Chase": 12,
+            "Passive": 12
+          },
+          "build": {
+            "id": "10190815",
+            "level": 100,
+            "lb": 6,
+            "dupes": 6,
+            "potential": 0,
+            "skills": {
+              "Normal": 10,
+              "Sp": 10,
+              "Lethal": 10,
+              "Chase": 10,
+              "Passive": 10
+            },
+            "weapon": {
+              "id": "708008",
+              "level": 100,
+              "lb": 6,
+              "stage": 4,
+              "amp": 100
+            },
+            "parts": {
+              "Arm": {
+                "series": "101",
+                "rarity": "5",
+                "stats": [
+                  {
+                    "def": "104",
+                    "type": "Attack",
+                    "attr": "",
+                    "flat": false,
+                    "value": 32.8
+                  }
+                ]
+              },
+              "Body": {
+                "series": "101",
+                "rarity": "5",
+                "stats": []
+              },
+              "Leg": {
+                "series": "101",
+                "rarity": "5",
+                "stats": []
+              }
+            }
+          },
+          "restrictions": {
+            "weapon_allowed": true,
+            "uniparts_allowed": true,
+            "potential_enable_unipart": false
+          }
+        },
+        "Defense": {
+          "value": 2830.0,
+          "skill_levels": {
+            "Normal": 12,
+            "Sp": 12,
+            "Lethal": 12,
+            "Chase": 12,
+            "Passive": 12
+          },
+          "build": {
+            "id": "10190815",
+            "level": 100,
+            "lb": 6,
+            "dupes": 6,
+            "potential": 0,
+            "skills": {
+              "Normal": 10,
+              "Sp": 10,
+              "Lethal": 10,
+              "Chase": 10,
+              "Passive": 10
+            },
+            "weapon": {
+              "id": "708001",
+              "level": 100,
+              "lb": 6,
+              "stage": 4,
+              "amp": 100
+            },
+            "parts": {
+              "Arm": {
+                "series": "101",
+                "rarity": "5",
+                "stats": [
+                  {
+                    "def": "106",
+                    "type": "Defense",
+                    "attr": "",
+                    "flat": false,
+                    "value": 32.8
+                  }
+                ]
+              },
+              "Body": {
+                "series": "101",
+                "rarity": "5",
+                "stats": []
+              },
+              "Leg": {
+                "series": "101",
+                "rarity": "5",
+                "stats": []
+              }
+            }
+          },
+          "restrictions": {
+            "weapon_allowed": true,
+            "uniparts_allowed": true,
+            "potential_enable_unipart": false
+          }
+        },
+        "Speed": {
+          "value": 137.0,
+          "skill_levels": {
+            "Normal": 12,
+            "Sp": 12,
+            "Lethal": 12,
+            "Chase": 12,
+            "Passive": 12
+          },
+          "build": {
+            "id": "10190815",
             "level": 100,
             "lb": 6,
             "dupes": 6,

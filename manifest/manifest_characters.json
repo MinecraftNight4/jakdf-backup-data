@@ -1,13 +1,13 @@
 {
   "meta": {
-    "characters_count": 65
+    "characters_count": 66
   },
   "characters": {
     "10011605": {
       "char_name_full": "The Man Who Became a Kaiju Kafka Hibino",
       "char_name_base": "Kafka Hibino",
       "char_name_pref": "The Man Who Became a Kaiju",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0011605.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0011605.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -5462,7 +5462,7 @@
       "char_name_full": "The Man Who Became a Reindeer Kafka Hibino",
       "char_name_base": "Kafka Hibino",
       "char_name_pref": "The Man Who Became a Reindeer",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0011610.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0011610.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -10913,7 +10913,7 @@
       "char_name_full": "Fortitude 9.8 Kaiju No. 8",
       "char_name_base": "Kaiju No. 8",
       "char_name_pref": "Fortitude 9.8",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0020010.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0020010.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -16435,7 +16435,7 @@
       "char_name_full": "Scorching Variant Kaiju No. 8",
       "char_name_base": "Kaiju No. 8",
       "char_name_pref": "Scorching Variant",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0020015.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0020015.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -22024,7 +22024,7 @@
       "char_name_full": "Strike from the Kaiju Dimension Kaiju No. 8",
       "char_name_base": "Kaiju No. 8",
       "char_name_pref": "Strike from the Kaiju Dimension",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0020020.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0020020.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -27497,7 +27497,7 @@
       "char_name_full": "Signs of Awakening Reno Ichikawa",
       "char_name_base": "Reno Ichikawa",
       "char_name_pref": "Signs of Awakening",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0030105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0030105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -32952,7 +32952,7 @@
       "char_name_full": "The Compatible User Reno Ichikawa",
       "char_name_base": "Reno Ichikawa",
       "char_name_pref": "The Compatible User",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0030110.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0030110.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -38413,7 +38413,7 @@
       "char_name_full": "The Reigning King of Kaiju Reno Ichikawa",
       "char_name_base": "Reno Ichikawa",
       "char_name_pref": "The Reigning King of Kaiju",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0030115.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0030115.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -43884,7 +43884,7 @@
       "char_name_full": "Guiding Light of the Future Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "Guiding Light of the Future",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040205.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040205.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -49323,7 +49323,7 @@
       "char_name_full": "The Mission to Be Perfect Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "The Mission to Be Perfect",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040210.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040210.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -54779,7 +54779,7 @@
       "char_name_full": "Full-Power Christmas Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "Full-Power Christmas",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040215.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040215.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -60271,7 +60271,7 @@
       "char_name_full": "Waterside Respite Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "Waterside Respite",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040220.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040220.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -65734,7 +65734,7 @@
       "char_name_full": "The Valkyrie's Successor Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "The Valkyrie's Successor",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040225.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040225.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -71212,7 +71212,7 @@
       "char_name_full": "The Inherited Will Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "The Inherited Will",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040705.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040705.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -76677,7 +76677,7 @@
       "char_name_full": "Evolving Talent Kikoru Shinomiya",
       "char_name_base": "Kikoru Shinomiya",
       "char_name_pref": "Evolving Talent",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0040905.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0040905.png",
       "comb_damg_type": [
         "slash",
         "blunt"
@@ -82150,7 +82150,7 @@
       "char_name_full": "Aiming for Greater Heights Mina Ashiro",
       "char_name_base": "Mina Ashiro",
       "char_name_pref": "Aiming for Greater Heights",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0050105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0050105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -87633,7 +87633,7 @@
       "char_name_full": "Dazzling Splash Mina Ashiro",
       "char_name_base": "Mina Ashiro",
       "char_name_pref": "Dazzling Splash",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0050110.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0050110.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -93100,7 +93100,7 @@
       "char_name_full": "Off the Scale Mina Ashiro",
       "char_name_base": "Mina Ashiro",
       "char_name_pref": "Off the Scale",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0050305.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0050305.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -98564,7 +98564,7 @@
       "char_name_full": "Superb Combination Mina Ashiro",
       "char_name_base": "Mina Ashiro",
       "char_name_pref": "Superb Combination",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0050310.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0050310.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -104022,7 +104022,7 @@
       "char_name_full": "Ax Technique Proficiency Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "Ax Technique Proficiency",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0060205.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0060205.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -109470,7 +109470,7 @@
       "char_name_full": "Hoshina-Style Sword-Slay Technique Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "Hoshina-Style Sword-Slay Technique",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0060405.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0060405.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -114915,7 +114915,7 @@
       "char_name_full": "Blade Specialist Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "Blade Specialist",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0060410.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0060410.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -120366,7 +120366,7 @@
       "char_name_full": "United Front Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "United Front",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0060415.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0060415.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -125819,7 +125819,7 @@
       "char_name_full": "New Possibilities Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "New Possibilities",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0060420.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0060420.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -131282,7 +131282,7 @@
       "char_name_full": "Twin Swords Jiangshi Soshiro Hoshina",
       "char_name_base": "Soshiro Hoshina",
       "char_name_pref": "Twin Swords Jiangshi",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0061705.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0061705.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -136750,7 +136750,7 @@
       "char_name_full": "Japan's Strongest Combatant Gen Narumi",
       "char_name_base": "Gen Narumi",
       "char_name_pref": "Japan's Strongest Combatant",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0070505.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0070505.png",
       "comb_damg_type": [
         "slash",
         "pierce"
@@ -142202,7 +142202,7 @@
       "char_name_full": "Future Sight Gen Narumi",
       "char_name_base": "Gen Narumi",
       "char_name_pref": "Future Sight",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0070510.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0070510.png",
       "comb_damg_type": [
         "slash",
         "pierce"
@@ -147659,7 +147659,7 @@
       "char_name_full": "Japan's Strongest Santa Gen Narumi",
       "char_name_base": "Gen Narumi",
       "char_name_pref": "Japan's Strongest Santa",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0070515.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0070515.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -153120,7 +153120,7 @@
       "char_name_full": "Sky-Piercing Bolt Gen Narumi",
       "char_name_base": "Gen Narumi",
       "char_name_pref": "Sky-Piercing Bolt",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0070520.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0070520.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -158600,7 +158600,7 @@
       "char_name_full": "The Trending Vampire Gen Narumi",
       "char_name_base": "Gen Narumi",
       "char_name_pref": "The Trending Vampire",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0070525.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0070525.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -164105,7 +164105,7 @@
       "char_name_full": "The Unbreakable Iron Wall Isao Shinomiya",
       "char_name_base": "Isao Shinomiya",
       "char_name_pref": "The Unbreakable Iron Wall",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0080705.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0080705.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -169585,7 +169585,7 @@
       "char_name_full": "Aspiration and Honor Rin Shinonome",
       "char_name_base": "Rin Shinonome",
       "char_name_pref": "Aspiration and Honor",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0090605.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0090605.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -175043,7 +175043,7 @@
       "char_name_full": "Cross-Forged Refinement Rin Shinonome",
       "char_name_base": "Rin Shinonome",
       "char_name_pref": "Cross-Forged Refinement",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0090610.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0090610.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -180510,7 +180510,7 @@
       "char_name_full": "Latent Talent Iharu Furuhashi",
       "char_name_base": "Iharu Furuhashi",
       "char_name_pref": "Latent Talent",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0100105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0100105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -185969,7 +185969,7 @@
       "char_name_full": "Flash-Fierce Talent Iharu Furuhashi",
       "char_name_base": "Iharu Furuhashi",
       "char_name_pref": "Flash-Fierce Talent",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0101905.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0101905.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -191447,7 +191447,7 @@
       "char_name_full": "Heart of Compassion Akari Minase",
       "char_name_base": "Akari Minase",
       "char_name_pref": "Heart of Compassion",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0110105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0110105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -196906,7 +196906,7 @@
       "char_name_full": "Festive Christmas Akari Minase",
       "char_name_base": "Akari Minase",
       "char_name_pref": "Festive Christmas",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0110110.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0110110.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -202403,7 +202403,7 @@
       "char_name_full": "Synchro Aptitude Akari Minase",
       "char_name_base": "Akari Minase",
       "char_name_pref": "Synchro Aptitude",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0110115.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0110115.png",
       "comb_damg_type": [
         "slash",
         "pierce"
@@ -207864,7 +207864,7 @@
       "char_name_full": "The Keen-Eyed Platoon Leader Tae Nakanoshima",
       "char_name_base": "Tae Nakanoshima",
       "char_name_pref": "The Keen-Eyed Platoon Leader",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0120105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0120105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -213355,7 +213355,7 @@
       "char_name_full": "The Promising Rising Star Aoi Kaguragi",
       "char_name_base": "Aoi Kaguragi",
       "char_name_pref": "The Promising Rising Star",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0130105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0130105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -218806,7 +218806,7 @@
       "char_name_full": "Fruits of Diligence Aoi Kaguragi",
       "char_name_base": "Aoi Kaguragi",
       "char_name_pref": "Fruits of Diligence",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0131505.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0131505.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -224275,7 +224275,7 @@
       "char_name_full": "The Clean-Cut Elite Haruichi Izumo",
       "char_name_base": "Haruichi Izumo",
       "char_name_pref": "The Clean-Cut Elite",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0140105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0140105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -229654,7 +229654,7 @@
       "char_name_full": "Calculated Choice Haruichi Izumo",
       "char_name_base": "Haruichi Izumo",
       "char_name_pref": "Calculated Choice",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0141105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0141105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -235110,7 +235110,7 @@
       "char_name_full": "Right-Hand Man of the Strongest Eiji Hasegawa",
       "char_name_base": "Eiji Hasegawa",
       "char_name_pref": "Right-Hand Man of the Strongest",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0151005.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0151005.png",
       "comb_damg_type": [
         "blunt",
         "pierce"
@@ -240562,7 +240562,7 @@
       "char_name_full": "Passion and Responsibility Ryo Ikaruga",
       "char_name_base": "Ryo Ikaruga",
       "char_name_pref": "Passion and Responsibility",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0160105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0160105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -246016,7 +246016,7 @@
       "char_name_full": "Calm and Quiet Keiji Itami",
       "char_name_base": "Keiji Itami",
       "char_name_pref": "Calm and Quiet",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0170105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0170105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -251499,7 +251499,7 @@
       "char_name_full": "First Division's Feral Force Kota Tachibana",
       "char_name_base": "Kota Tachibana",
       "char_name_pref": "First Division's Feral Force",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0180105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0180105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -256939,7 +256939,7 @@
       "char_name_full": "Dimensionally Distorted Destiny Sagan Shinomiya",
       "char_name_base": "Sagan Shinomiya",
       "char_name_pref": "Dimensionally Distorted Destiny",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0190805.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0190805.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -262406,7 +262406,7 @@
       "char_name_full": "The Resurgent Commander Sagan Shinomiya",
       "char_name_base": "Sagan Shinomiya",
       "char_name_pref": "The Resurgent Commander",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0190810.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0190810.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -267861,11 +267861,5478 @@
         ]
       }
     },
+    "10190815": {
+      "char_name_full": "Christmas Frontline Sagan Shinomiya",
+      "char_name_base": "Sagan Shinomiya",
+      "char_name_pref": "Christmas Frontline",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0190815.png",
+      "comb_damg_type": [
+        "blunt"
+      ],
+      "comb_damg_elem": [
+        "fire"
+      ],
+      "entry_tier": 5,
+      "entry_uuid": 10190815,
+      "character_rule": [],
+      "stats": {
+        "base": {
+          "Hp": 187,
+          "Attack": 121,
+          "Defense": 100,
+          "Speed": 107
+        },
+        "level_coefficients": {
+          "Hp": 652,
+          "Attack": 422,
+          "Defense": 347,
+          "Speed": 0
+        },
+        "levels": {
+          "0": {
+            "Hp": 187,
+            "Attack": 121,
+            "Defense": 100,
+            "Speed": 107
+          },
+          "1": {
+            "Hp": 187,
+            "Attack": 121,
+            "Defense": 100,
+            "Speed": 107
+          },
+          "2": {
+            "Hp": 193,
+            "Attack": 125,
+            "Defense": 103,
+            "Speed": 107
+          },
+          "3": {
+            "Hp": 200,
+            "Attack": 129,
+            "Defense": 106,
+            "Speed": 107
+          },
+          "4": {
+            "Hp": 206,
+            "Attack": 133,
+            "Defense": 110,
+            "Speed": 107
+          },
+          "5": {
+            "Hp": 213,
+            "Attack": 137,
+            "Defense": 113,
+            "Speed": 107
+          },
+          "6": {
+            "Hp": 219,
+            "Attack": 142,
+            "Defense": 117,
+            "Speed": 107
+          },
+          "7": {
+            "Hp": 226,
+            "Attack": 146,
+            "Defense": 120,
+            "Speed": 107
+          },
+          "8": {
+            "Hp": 232,
+            "Attack": 150,
+            "Defense": 124,
+            "Speed": 107
+          },
+          "9": {
+            "Hp": 239,
+            "Attack": 154,
+            "Defense": 127,
+            "Speed": 107
+          },
+          "10": {
+            "Hp": 245,
+            "Attack": 158,
+            "Defense": 131,
+            "Speed": 107
+          },
+          "11": {
+            "Hp": 252,
+            "Attack": 163,
+            "Defense": 134,
+            "Speed": 107
+          },
+          "12": {
+            "Hp": 258,
+            "Attack": 167,
+            "Defense": 138,
+            "Speed": 107
+          },
+          "13": {
+            "Hp": 265,
+            "Attack": 171,
+            "Defense": 141,
+            "Speed": 107
+          },
+          "14": {
+            "Hp": 271,
+            "Attack": 175,
+            "Defense": 145,
+            "Speed": 107
+          },
+          "15": {
+            "Hp": 278,
+            "Attack": 180,
+            "Defense": 148,
+            "Speed": 107
+          },
+          "16": {
+            "Hp": 284,
+            "Attack": 184,
+            "Defense": 152,
+            "Speed": 107
+          },
+          "17": {
+            "Hp": 291,
+            "Attack": 188,
+            "Defense": 155,
+            "Speed": 107
+          },
+          "18": {
+            "Hp": 297,
+            "Attack": 192,
+            "Defense": 158,
+            "Speed": 107
+          },
+          "19": {
+            "Hp": 304,
+            "Attack": 196,
+            "Defense": 162,
+            "Speed": 107
+          },
+          "20": {
+            "Hp": 310,
+            "Attack": 201,
+            "Defense": 165,
+            "Speed": 107
+          },
+          "21": {
+            "Hp": 317,
+            "Attack": 205,
+            "Defense": 169,
+            "Speed": 107
+          },
+          "22": {
+            "Hp": 323,
+            "Attack": 209,
+            "Defense": 172,
+            "Speed": 107
+          },
+          "23": {
+            "Hp": 330,
+            "Attack": 213,
+            "Defense": 176,
+            "Speed": 107
+          },
+          "24": {
+            "Hp": 336,
+            "Attack": 218,
+            "Defense": 179,
+            "Speed": 107
+          },
+          "25": {
+            "Hp": 343,
+            "Attack": 222,
+            "Defense": 183,
+            "Speed": 107
+          },
+          "26": {
+            "Hp": 350,
+            "Attack": 226,
+            "Defense": 186,
+            "Speed": 107
+          },
+          "27": {
+            "Hp": 356,
+            "Attack": 230,
+            "Defense": 190,
+            "Speed": 107
+          },
+          "28": {
+            "Hp": 363,
+            "Attack": 234,
+            "Defense": 193,
+            "Speed": 107
+          },
+          "29": {
+            "Hp": 369,
+            "Attack": 239,
+            "Defense": 197,
+            "Speed": 107
+          },
+          "30": {
+            "Hp": 376,
+            "Attack": 243,
+            "Defense": 200,
+            "Speed": 107
+          },
+          "31": {
+            "Hp": 382,
+            "Attack": 247,
+            "Defense": 204,
+            "Speed": 107
+          },
+          "32": {
+            "Hp": 389,
+            "Attack": 251,
+            "Defense": 207,
+            "Speed": 107
+          },
+          "33": {
+            "Hp": 395,
+            "Attack": 256,
+            "Defense": 211,
+            "Speed": 107
+          },
+          "34": {
+            "Hp": 402,
+            "Attack": 260,
+            "Defense": 214,
+            "Speed": 107
+          },
+          "35": {
+            "Hp": 408,
+            "Attack": 264,
+            "Defense": 217,
+            "Speed": 107
+          },
+          "36": {
+            "Hp": 415,
+            "Attack": 268,
+            "Defense": 221,
+            "Speed": 107
+          },
+          "37": {
+            "Hp": 421,
+            "Attack": 272,
+            "Defense": 224,
+            "Speed": 107
+          },
+          "38": {
+            "Hp": 428,
+            "Attack": 277,
+            "Defense": 228,
+            "Speed": 107
+          },
+          "39": {
+            "Hp": 434,
+            "Attack": 281,
+            "Defense": 231,
+            "Speed": 107
+          },
+          "40": {
+            "Hp": 441,
+            "Attack": 285,
+            "Defense": 235,
+            "Speed": 107
+          },
+          "41": {
+            "Hp": 447,
+            "Attack": 289,
+            "Defense": 238,
+            "Speed": 107
+          },
+          "42": {
+            "Hp": 454,
+            "Attack": 294,
+            "Defense": 242,
+            "Speed": 107
+          },
+          "43": {
+            "Hp": 460,
+            "Attack": 298,
+            "Defense": 245,
+            "Speed": 107
+          },
+          "44": {
+            "Hp": 467,
+            "Attack": 302,
+            "Defense": 249,
+            "Speed": 107
+          },
+          "45": {
+            "Hp": 473,
+            "Attack": 306,
+            "Defense": 252,
+            "Speed": 107
+          },
+          "46": {
+            "Hp": 480,
+            "Attack": 310,
+            "Defense": 256,
+            "Speed": 107
+          },
+          "47": {
+            "Hp": 486,
+            "Attack": 315,
+            "Defense": 259,
+            "Speed": 107
+          },
+          "48": {
+            "Hp": 493,
+            "Attack": 319,
+            "Defense": 263,
+            "Speed": 107
+          },
+          "49": {
+            "Hp": 499,
+            "Attack": 323,
+            "Defense": 266,
+            "Speed": 107
+          },
+          "50": {
+            "Hp": 506,
+            "Attack": 327,
+            "Defense": 270,
+            "Speed": 107
+          },
+          "51": {
+            "Hp": 513,
+            "Attack": 332,
+            "Defense": 273,
+            "Speed": 107
+          },
+          "52": {
+            "Hp": 519,
+            "Attack": 336,
+            "Defense": 276,
+            "Speed": 107
+          },
+          "53": {
+            "Hp": 526,
+            "Attack": 340,
+            "Defense": 280,
+            "Speed": 107
+          },
+          "54": {
+            "Hp": 532,
+            "Attack": 344,
+            "Defense": 283,
+            "Speed": 107
+          },
+          "55": {
+            "Hp": 539,
+            "Attack": 348,
+            "Defense": 287,
+            "Speed": 107
+          },
+          "56": {
+            "Hp": 545,
+            "Attack": 353,
+            "Defense": 290,
+            "Speed": 107
+          },
+          "57": {
+            "Hp": 552,
+            "Attack": 357,
+            "Defense": 294,
+            "Speed": 107
+          },
+          "58": {
+            "Hp": 558,
+            "Attack": 361,
+            "Defense": 297,
+            "Speed": 107
+          },
+          "59": {
+            "Hp": 565,
+            "Attack": 365,
+            "Defense": 301,
+            "Speed": 107
+          },
+          "60": {
+            "Hp": 571,
+            "Attack": 369,
+            "Defense": 304,
+            "Speed": 107
+          },
+          "61": {
+            "Hp": 578,
+            "Attack": 374,
+            "Defense": 308,
+            "Speed": 107
+          },
+          "62": {
+            "Hp": 584,
+            "Attack": 378,
+            "Defense": 311,
+            "Speed": 107
+          },
+          "63": {
+            "Hp": 591,
+            "Attack": 382,
+            "Defense": 315,
+            "Speed": 107
+          },
+          "64": {
+            "Hp": 597,
+            "Attack": 386,
+            "Defense": 318,
+            "Speed": 107
+          },
+          "65": {
+            "Hp": 604,
+            "Attack": 391,
+            "Defense": 322,
+            "Speed": 107
+          },
+          "66": {
+            "Hp": 610,
+            "Attack": 395,
+            "Defense": 325,
+            "Speed": 107
+          },
+          "67": {
+            "Hp": 617,
+            "Attack": 399,
+            "Defense": 329,
+            "Speed": 107
+          },
+          "68": {
+            "Hp": 623,
+            "Attack": 403,
+            "Defense": 332,
+            "Speed": 107
+          },
+          "69": {
+            "Hp": 630,
+            "Attack": 407,
+            "Defense": 335,
+            "Speed": 107
+          },
+          "70": {
+            "Hp": 636,
+            "Attack": 412,
+            "Defense": 339,
+            "Speed": 107
+          },
+          "71": {
+            "Hp": 643,
+            "Attack": 416,
+            "Defense": 342,
+            "Speed": 107
+          },
+          "72": {
+            "Hp": 649,
+            "Attack": 420,
+            "Defense": 346,
+            "Speed": 107
+          },
+          "73": {
+            "Hp": 656,
+            "Attack": 424,
+            "Defense": 349,
+            "Speed": 107
+          },
+          "74": {
+            "Hp": 662,
+            "Attack": 429,
+            "Defense": 353,
+            "Speed": 107
+          },
+          "75": {
+            "Hp": 669,
+            "Attack": 433,
+            "Defense": 356,
+            "Speed": 107
+          },
+          "76": {
+            "Hp": 676,
+            "Attack": 437,
+            "Defense": 360,
+            "Speed": 107
+          },
+          "77": {
+            "Hp": 682,
+            "Attack": 441,
+            "Defense": 363,
+            "Speed": 107
+          },
+          "78": {
+            "Hp": 689,
+            "Attack": 445,
+            "Defense": 367,
+            "Speed": 107
+          },
+          "79": {
+            "Hp": 695,
+            "Attack": 450,
+            "Defense": 370,
+            "Speed": 107
+          },
+          "80": {
+            "Hp": 702,
+            "Attack": 454,
+            "Defense": 374,
+            "Speed": 107
+          },
+          "81": {
+            "Hp": 708,
+            "Attack": 458,
+            "Defense": 377,
+            "Speed": 107
+          },
+          "82": {
+            "Hp": 715,
+            "Attack": 462,
+            "Defense": 381,
+            "Speed": 107
+          },
+          "83": {
+            "Hp": 721,
+            "Attack": 467,
+            "Defense": 384,
+            "Speed": 107
+          },
+          "84": {
+            "Hp": 728,
+            "Attack": 471,
+            "Defense": 388,
+            "Speed": 107
+          },
+          "85": {
+            "Hp": 734,
+            "Attack": 475,
+            "Defense": 391,
+            "Speed": 107
+          },
+          "86": {
+            "Hp": 741,
+            "Attack": 479,
+            "Defense": 394,
+            "Speed": 107
+          },
+          "87": {
+            "Hp": 747,
+            "Attack": 483,
+            "Defense": 398,
+            "Speed": 107
+          },
+          "88": {
+            "Hp": 754,
+            "Attack": 488,
+            "Defense": 401,
+            "Speed": 107
+          },
+          "89": {
+            "Hp": 760,
+            "Attack": 492,
+            "Defense": 405,
+            "Speed": 107
+          },
+          "90": {
+            "Hp": 767,
+            "Attack": 496,
+            "Defense": 408,
+            "Speed": 107
+          },
+          "91": {
+            "Hp": 773,
+            "Attack": 500,
+            "Defense": 412,
+            "Speed": 107
+          },
+          "92": {
+            "Hp": 780,
+            "Attack": 505,
+            "Defense": 415,
+            "Speed": 107
+          },
+          "93": {
+            "Hp": 786,
+            "Attack": 509,
+            "Defense": 419,
+            "Speed": 107
+          },
+          "94": {
+            "Hp": 793,
+            "Attack": 513,
+            "Defense": 422,
+            "Speed": 107
+          },
+          "95": {
+            "Hp": 799,
+            "Attack": 517,
+            "Defense": 426,
+            "Speed": 107
+          },
+          "96": {
+            "Hp": 806,
+            "Attack": 521,
+            "Defense": 429,
+            "Speed": 107
+          },
+          "97": {
+            "Hp": 812,
+            "Attack": 526,
+            "Defense": 433,
+            "Speed": 107
+          },
+          "98": {
+            "Hp": 819,
+            "Attack": 530,
+            "Defense": 436,
+            "Speed": 107
+          },
+          "99": {
+            "Hp": 825,
+            "Attack": 534,
+            "Defense": 440,
+            "Speed": 107
+          },
+          "100": {
+            "Hp": 832,
+            "Attack": 538,
+            "Defense": 443,
+            "Speed": 107
+          }
+        },
+        "ascensions": {
+          "0": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_bonuses": []
+          },
+          "1": {
+            "base_addition": {
+              "Hp": 68,
+              "Attack": 44,
+              "Defense": 36,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              }
+            ]
+          },
+          "2": {
+            "base_addition": {
+              "Hp": 136,
+              "Attack": 88,
+              "Defense": 72,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10017",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 4.0
+              }
+            ]
+          },
+          "3": {
+            "base_addition": {
+              "Hp": 204,
+              "Attack": 132,
+              "Defense": 108,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10017",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 4.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              }
+            ]
+          },
+          "4": {
+            "base_addition": {
+              "Hp": 273,
+              "Attack": 176,
+              "Defense": 145,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10017",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 4.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10019",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 6.0
+              }
+            ]
+          },
+          "5": {
+            "base_addition": {
+              "Hp": 342,
+              "Attack": 220,
+              "Defense": 182,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10017",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 4.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10019",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 6.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10040",
+                "type": "Defense",
+                "attribute": "",
+                "value": 6.3
+              }
+            ]
+          },
+          "6": {
+            "base_addition": {
+              "Hp": 411,
+              "Attack": 265,
+              "Defense": 219,
+              "Speed": 0
+            },
+            "status_bonuses": [
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10060",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 4.6
+              },
+              {
+                "id": "10017",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 4.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10038",
+                "type": "Defense",
+                "attribute": "",
+                "value": 4.2
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10019",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 6.0
+              },
+              {
+                "id": "10061",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 6.9
+              },
+              {
+                "id": "10040",
+                "type": "Defense",
+                "attribute": "",
+                "value": 6.3
+              },
+              {
+                "id": "10062",
+                "type": "CriticalDamage",
+                "attribute": "",
+                "value": 9.2
+              },
+              {
+                "id": "10021",
+                "type": "AttributeDamage",
+                "attribute": "Fire",
+                "value": 8.0
+              }
+            ]
+          }
+        },
+        "by_ascension_level": {
+          "0": {
+            "0": {
+              "Hp": 187,
+              "Attack": 121,
+              "Defense": 100,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 187,
+              "Attack": 121,
+              "Defense": 100,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 193,
+              "Attack": 125,
+              "Defense": 103,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 200,
+              "Attack": 129,
+              "Defense": 106,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 206,
+              "Attack": 133,
+              "Defense": 110,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 213,
+              "Attack": 137,
+              "Defense": 113,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 219,
+              "Attack": 142,
+              "Defense": 117,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 226,
+              "Attack": 146,
+              "Defense": 120,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 232,
+              "Attack": 150,
+              "Defense": 124,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 239,
+              "Attack": 154,
+              "Defense": 127,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 245,
+              "Attack": 158,
+              "Defense": 131,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 252,
+              "Attack": 163,
+              "Defense": 134,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 258,
+              "Attack": 167,
+              "Defense": 138,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 265,
+              "Attack": 171,
+              "Defense": 141,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 271,
+              "Attack": 175,
+              "Defense": 145,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 278,
+              "Attack": 180,
+              "Defense": 148,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 284,
+              "Attack": 184,
+              "Defense": 152,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 291,
+              "Attack": 188,
+              "Defense": 155,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 297,
+              "Attack": 192,
+              "Defense": 158,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 304,
+              "Attack": 196,
+              "Defense": 162,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 310,
+              "Attack": 201,
+              "Defense": 165,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 317,
+              "Attack": 205,
+              "Defense": 169,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 323,
+              "Attack": 209,
+              "Defense": 172,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 330,
+              "Attack": 213,
+              "Defense": 176,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 336,
+              "Attack": 218,
+              "Defense": 179,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 343,
+              "Attack": 222,
+              "Defense": 183,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 350,
+              "Attack": 226,
+              "Defense": 186,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 356,
+              "Attack": 230,
+              "Defense": 190,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 363,
+              "Attack": 234,
+              "Defense": 193,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 369,
+              "Attack": 239,
+              "Defense": 197,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 376,
+              "Attack": 243,
+              "Defense": 200,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 382,
+              "Attack": 247,
+              "Defense": 204,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 389,
+              "Attack": 251,
+              "Defense": 207,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 395,
+              "Attack": 256,
+              "Defense": 211,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 402,
+              "Attack": 260,
+              "Defense": 214,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 408,
+              "Attack": 264,
+              "Defense": 217,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 415,
+              "Attack": 268,
+              "Defense": 221,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 421,
+              "Attack": 272,
+              "Defense": 224,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 428,
+              "Attack": 277,
+              "Defense": 228,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 434,
+              "Attack": 281,
+              "Defense": 231,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 441,
+              "Attack": 285,
+              "Defense": 235,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 447,
+              "Attack": 289,
+              "Defense": 238,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 454,
+              "Attack": 294,
+              "Defense": 242,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 460,
+              "Attack": 298,
+              "Defense": 245,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 467,
+              "Attack": 302,
+              "Defense": 249,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 473,
+              "Attack": 306,
+              "Defense": 252,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 480,
+              "Attack": 310,
+              "Defense": 256,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 486,
+              "Attack": 315,
+              "Defense": 259,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 493,
+              "Attack": 319,
+              "Defense": 263,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 499,
+              "Attack": 323,
+              "Defense": 266,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 506,
+              "Attack": 327,
+              "Defense": 270,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 513,
+              "Attack": 332,
+              "Defense": 273,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 519,
+              "Attack": 336,
+              "Defense": 276,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 526,
+              "Attack": 340,
+              "Defense": 280,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 532,
+              "Attack": 344,
+              "Defense": 283,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 539,
+              "Attack": 348,
+              "Defense": 287,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 545,
+              "Attack": 353,
+              "Defense": 290,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 552,
+              "Attack": 357,
+              "Defense": 294,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 558,
+              "Attack": 361,
+              "Defense": 297,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 565,
+              "Attack": 365,
+              "Defense": 301,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 571,
+              "Attack": 369,
+              "Defense": 304,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 578,
+              "Attack": 374,
+              "Defense": 308,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 584,
+              "Attack": 378,
+              "Defense": 311,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 591,
+              "Attack": 382,
+              "Defense": 315,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 597,
+              "Attack": 386,
+              "Defense": 318,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 604,
+              "Attack": 391,
+              "Defense": 322,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 610,
+              "Attack": 395,
+              "Defense": 325,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 617,
+              "Attack": 399,
+              "Defense": 329,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 623,
+              "Attack": 403,
+              "Defense": 332,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 630,
+              "Attack": 407,
+              "Defense": 335,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 636,
+              "Attack": 412,
+              "Defense": 339,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 643,
+              "Attack": 416,
+              "Defense": 342,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 649,
+              "Attack": 420,
+              "Defense": 346,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 656,
+              "Attack": 424,
+              "Defense": 349,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 662,
+              "Attack": 429,
+              "Defense": 353,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 669,
+              "Attack": 433,
+              "Defense": 356,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 676,
+              "Attack": 437,
+              "Defense": 360,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 682,
+              "Attack": 441,
+              "Defense": 363,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 689,
+              "Attack": 445,
+              "Defense": 367,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 695,
+              "Attack": 450,
+              "Defense": 370,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 702,
+              "Attack": 454,
+              "Defense": 374,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 708,
+              "Attack": 458,
+              "Defense": 377,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 715,
+              "Attack": 462,
+              "Defense": 381,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 721,
+              "Attack": 467,
+              "Defense": 384,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 728,
+              "Attack": 471,
+              "Defense": 388,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 734,
+              "Attack": 475,
+              "Defense": 391,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 741,
+              "Attack": 479,
+              "Defense": 394,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 747,
+              "Attack": 483,
+              "Defense": 398,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 754,
+              "Attack": 488,
+              "Defense": 401,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 760,
+              "Attack": 492,
+              "Defense": 405,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 767,
+              "Attack": 496,
+              "Defense": 408,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 773,
+              "Attack": 500,
+              "Defense": 412,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 780,
+              "Attack": 505,
+              "Defense": 415,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 786,
+              "Attack": 509,
+              "Defense": 419,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 793,
+              "Attack": 513,
+              "Defense": 422,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 799,
+              "Attack": 517,
+              "Defense": 426,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 806,
+              "Attack": 521,
+              "Defense": 429,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 812,
+              "Attack": 526,
+              "Defense": 433,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 819,
+              "Attack": 530,
+              "Defense": 436,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 825,
+              "Attack": 534,
+              "Defense": 440,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 832,
+              "Attack": 538,
+              "Defense": 443,
+              "Speed": 107
+            }
+          },
+          "1": {
+            "0": {
+              "Hp": 255,
+              "Attack": 165,
+              "Defense": 136,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 255,
+              "Attack": 165,
+              "Defense": 136,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 261,
+              "Attack": 169,
+              "Defense": 139,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 268,
+              "Attack": 173,
+              "Defense": 142,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 274,
+              "Attack": 177,
+              "Defense": 146,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 281,
+              "Attack": 181,
+              "Defense": 149,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 287,
+              "Attack": 186,
+              "Defense": 153,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 294,
+              "Attack": 190,
+              "Defense": 156,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 300,
+              "Attack": 194,
+              "Defense": 160,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 307,
+              "Attack": 198,
+              "Defense": 163,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 313,
+              "Attack": 202,
+              "Defense": 167,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 320,
+              "Attack": 207,
+              "Defense": 170,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 326,
+              "Attack": 211,
+              "Defense": 174,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 333,
+              "Attack": 215,
+              "Defense": 177,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 339,
+              "Attack": 219,
+              "Defense": 181,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 346,
+              "Attack": 224,
+              "Defense": 184,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 352,
+              "Attack": 228,
+              "Defense": 188,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 359,
+              "Attack": 232,
+              "Defense": 191,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 365,
+              "Attack": 236,
+              "Defense": 194,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 372,
+              "Attack": 240,
+              "Defense": 198,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 378,
+              "Attack": 245,
+              "Defense": 201,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 385,
+              "Attack": 249,
+              "Defense": 205,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 391,
+              "Attack": 253,
+              "Defense": 208,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 398,
+              "Attack": 257,
+              "Defense": 212,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 404,
+              "Attack": 262,
+              "Defense": 215,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 411,
+              "Attack": 266,
+              "Defense": 219,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 418,
+              "Attack": 270,
+              "Defense": 222,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 424,
+              "Attack": 274,
+              "Defense": 226,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 431,
+              "Attack": 278,
+              "Defense": 229,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 437,
+              "Attack": 283,
+              "Defense": 233,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 444,
+              "Attack": 287,
+              "Defense": 236,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 450,
+              "Attack": 291,
+              "Defense": 240,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 457,
+              "Attack": 295,
+              "Defense": 243,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 463,
+              "Attack": 300,
+              "Defense": 247,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 470,
+              "Attack": 304,
+              "Defense": 250,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 476,
+              "Attack": 308,
+              "Defense": 253,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 483,
+              "Attack": 312,
+              "Defense": 257,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 489,
+              "Attack": 316,
+              "Defense": 260,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 496,
+              "Attack": 321,
+              "Defense": 264,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 502,
+              "Attack": 325,
+              "Defense": 267,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 509,
+              "Attack": 329,
+              "Defense": 271,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 515,
+              "Attack": 333,
+              "Defense": 274,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 522,
+              "Attack": 338,
+              "Defense": 278,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 528,
+              "Attack": 342,
+              "Defense": 281,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 535,
+              "Attack": 346,
+              "Defense": 285,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 541,
+              "Attack": 350,
+              "Defense": 288,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 548,
+              "Attack": 354,
+              "Defense": 292,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 554,
+              "Attack": 359,
+              "Defense": 295,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 561,
+              "Attack": 363,
+              "Defense": 299,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 567,
+              "Attack": 367,
+              "Defense": 302,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 574,
+              "Attack": 371,
+              "Defense": 306,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 581,
+              "Attack": 376,
+              "Defense": 309,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 587,
+              "Attack": 380,
+              "Defense": 312,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 594,
+              "Attack": 384,
+              "Defense": 316,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 600,
+              "Attack": 388,
+              "Defense": 319,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 607,
+              "Attack": 392,
+              "Defense": 323,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 613,
+              "Attack": 397,
+              "Defense": 326,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 620,
+              "Attack": 401,
+              "Defense": 330,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 626,
+              "Attack": 405,
+              "Defense": 333,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 633,
+              "Attack": 409,
+              "Defense": 337,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 639,
+              "Attack": 413,
+              "Defense": 340,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 646,
+              "Attack": 418,
+              "Defense": 344,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 652,
+              "Attack": 422,
+              "Defense": 347,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 659,
+              "Attack": 426,
+              "Defense": 351,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 665,
+              "Attack": 430,
+              "Defense": 354,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 672,
+              "Attack": 435,
+              "Defense": 358,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 678,
+              "Attack": 439,
+              "Defense": 361,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 685,
+              "Attack": 443,
+              "Defense": 365,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 691,
+              "Attack": 447,
+              "Defense": 368,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 698,
+              "Attack": 451,
+              "Defense": 371,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 704,
+              "Attack": 456,
+              "Defense": 375,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 711,
+              "Attack": 460,
+              "Defense": 378,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 717,
+              "Attack": 464,
+              "Defense": 382,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 724,
+              "Attack": 468,
+              "Defense": 385,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 730,
+              "Attack": 473,
+              "Defense": 389,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 737,
+              "Attack": 477,
+              "Defense": 392,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 744,
+              "Attack": 481,
+              "Defense": 396,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 750,
+              "Attack": 485,
+              "Defense": 399,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 757,
+              "Attack": 489,
+              "Defense": 403,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 763,
+              "Attack": 494,
+              "Defense": 406,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 770,
+              "Attack": 498,
+              "Defense": 410,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 776,
+              "Attack": 502,
+              "Defense": 413,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 783,
+              "Attack": 506,
+              "Defense": 417,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 789,
+              "Attack": 511,
+              "Defense": 420,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 796,
+              "Attack": 515,
+              "Defense": 424,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 802,
+              "Attack": 519,
+              "Defense": 427,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 809,
+              "Attack": 523,
+              "Defense": 430,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 815,
+              "Attack": 527,
+              "Defense": 434,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 822,
+              "Attack": 532,
+              "Defense": 437,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 828,
+              "Attack": 536,
+              "Defense": 441,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 835,
+              "Attack": 540,
+              "Defense": 444,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 841,
+              "Attack": 544,
+              "Defense": 448,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 848,
+              "Attack": 549,
+              "Defense": 451,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 854,
+              "Attack": 553,
+              "Defense": 455,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 861,
+              "Attack": 557,
+              "Defense": 458,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 867,
+              "Attack": 561,
+              "Defense": 462,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 874,
+              "Attack": 565,
+              "Defense": 465,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 880,
+              "Attack": 570,
+              "Defense": 469,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 887,
+              "Attack": 574,
+              "Defense": 472,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 893,
+              "Attack": 578,
+              "Defense": 476,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 900,
+              "Attack": 582,
+              "Defense": 479,
+              "Speed": 107
+            }
+          },
+          "2": {
+            "0": {
+              "Hp": 323,
+              "Attack": 209,
+              "Defense": 172,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 323,
+              "Attack": 209,
+              "Defense": 172,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 329,
+              "Attack": 213,
+              "Defense": 175,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 336,
+              "Attack": 217,
+              "Defense": 178,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 342,
+              "Attack": 221,
+              "Defense": 182,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 349,
+              "Attack": 225,
+              "Defense": 185,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 355,
+              "Attack": 230,
+              "Defense": 189,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 362,
+              "Attack": 234,
+              "Defense": 192,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 368,
+              "Attack": 238,
+              "Defense": 196,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 375,
+              "Attack": 242,
+              "Defense": 199,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 381,
+              "Attack": 246,
+              "Defense": 203,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 388,
+              "Attack": 251,
+              "Defense": 206,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 394,
+              "Attack": 255,
+              "Defense": 210,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 401,
+              "Attack": 259,
+              "Defense": 213,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 407,
+              "Attack": 263,
+              "Defense": 217,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 414,
+              "Attack": 268,
+              "Defense": 220,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 420,
+              "Attack": 272,
+              "Defense": 224,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 427,
+              "Attack": 276,
+              "Defense": 227,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 433,
+              "Attack": 280,
+              "Defense": 230,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 440,
+              "Attack": 284,
+              "Defense": 234,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 446,
+              "Attack": 289,
+              "Defense": 237,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 453,
+              "Attack": 293,
+              "Defense": 241,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 459,
+              "Attack": 297,
+              "Defense": 244,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 466,
+              "Attack": 301,
+              "Defense": 248,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 472,
+              "Attack": 306,
+              "Defense": 251,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 479,
+              "Attack": 310,
+              "Defense": 255,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 486,
+              "Attack": 314,
+              "Defense": 258,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 492,
+              "Attack": 318,
+              "Defense": 262,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 499,
+              "Attack": 322,
+              "Defense": 265,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 505,
+              "Attack": 327,
+              "Defense": 269,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 512,
+              "Attack": 331,
+              "Defense": 272,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 518,
+              "Attack": 335,
+              "Defense": 276,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 525,
+              "Attack": 339,
+              "Defense": 279,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 531,
+              "Attack": 344,
+              "Defense": 283,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 538,
+              "Attack": 348,
+              "Defense": 286,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 544,
+              "Attack": 352,
+              "Defense": 289,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 551,
+              "Attack": 356,
+              "Defense": 293,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 557,
+              "Attack": 360,
+              "Defense": 296,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 564,
+              "Attack": 365,
+              "Defense": 300,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 570,
+              "Attack": 369,
+              "Defense": 303,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 577,
+              "Attack": 373,
+              "Defense": 307,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 583,
+              "Attack": 377,
+              "Defense": 310,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 590,
+              "Attack": 382,
+              "Defense": 314,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 596,
+              "Attack": 386,
+              "Defense": 317,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 603,
+              "Attack": 390,
+              "Defense": 321,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 609,
+              "Attack": 394,
+              "Defense": 324,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 616,
+              "Attack": 398,
+              "Defense": 328,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 622,
+              "Attack": 403,
+              "Defense": 331,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 629,
+              "Attack": 407,
+              "Defense": 335,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 635,
+              "Attack": 411,
+              "Defense": 338,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 642,
+              "Attack": 415,
+              "Defense": 342,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 649,
+              "Attack": 420,
+              "Defense": 345,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 655,
+              "Attack": 424,
+              "Defense": 348,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 662,
+              "Attack": 428,
+              "Defense": 352,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 668,
+              "Attack": 432,
+              "Defense": 355,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 675,
+              "Attack": 436,
+              "Defense": 359,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 681,
+              "Attack": 441,
+              "Defense": 362,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 688,
+              "Attack": 445,
+              "Defense": 366,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 694,
+              "Attack": 449,
+              "Defense": 369,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 701,
+              "Attack": 453,
+              "Defense": 373,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 707,
+              "Attack": 457,
+              "Defense": 376,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 714,
+              "Attack": 462,
+              "Defense": 380,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 720,
+              "Attack": 466,
+              "Defense": 383,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 727,
+              "Attack": 470,
+              "Defense": 387,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 733,
+              "Attack": 474,
+              "Defense": 390,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 740,
+              "Attack": 479,
+              "Defense": 394,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 746,
+              "Attack": 483,
+              "Defense": 397,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 753,
+              "Attack": 487,
+              "Defense": 401,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 759,
+              "Attack": 491,
+              "Defense": 404,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 766,
+              "Attack": 495,
+              "Defense": 407,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 772,
+              "Attack": 500,
+              "Defense": 411,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 779,
+              "Attack": 504,
+              "Defense": 414,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 785,
+              "Attack": 508,
+              "Defense": 418,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 792,
+              "Attack": 512,
+              "Defense": 421,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 798,
+              "Attack": 517,
+              "Defense": 425,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 805,
+              "Attack": 521,
+              "Defense": 428,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 812,
+              "Attack": 525,
+              "Defense": 432,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 818,
+              "Attack": 529,
+              "Defense": 435,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 825,
+              "Attack": 533,
+              "Defense": 439,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 831,
+              "Attack": 538,
+              "Defense": 442,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 838,
+              "Attack": 542,
+              "Defense": 446,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 844,
+              "Attack": 546,
+              "Defense": 449,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 851,
+              "Attack": 550,
+              "Defense": 453,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 857,
+              "Attack": 555,
+              "Defense": 456,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 864,
+              "Attack": 559,
+              "Defense": 460,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 870,
+              "Attack": 563,
+              "Defense": 463,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 877,
+              "Attack": 567,
+              "Defense": 466,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 883,
+              "Attack": 571,
+              "Defense": 470,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 890,
+              "Attack": 576,
+              "Defense": 473,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 896,
+              "Attack": 580,
+              "Defense": 477,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 903,
+              "Attack": 584,
+              "Defense": 480,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 909,
+              "Attack": 588,
+              "Defense": 484,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 916,
+              "Attack": 593,
+              "Defense": 487,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 922,
+              "Attack": 597,
+              "Defense": 491,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 929,
+              "Attack": 601,
+              "Defense": 494,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 935,
+              "Attack": 605,
+              "Defense": 498,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 942,
+              "Attack": 609,
+              "Defense": 501,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 948,
+              "Attack": 614,
+              "Defense": 505,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 955,
+              "Attack": 618,
+              "Defense": 508,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 961,
+              "Attack": 622,
+              "Defense": 512,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 968,
+              "Attack": 626,
+              "Defense": 515,
+              "Speed": 107
+            }
+          },
+          "3": {
+            "0": {
+              "Hp": 391,
+              "Attack": 253,
+              "Defense": 208,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 391,
+              "Attack": 253,
+              "Defense": 208,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 397,
+              "Attack": 257,
+              "Defense": 211,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 404,
+              "Attack": 261,
+              "Defense": 214,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 410,
+              "Attack": 265,
+              "Defense": 218,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 417,
+              "Attack": 269,
+              "Defense": 221,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 423,
+              "Attack": 274,
+              "Defense": 225,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 430,
+              "Attack": 278,
+              "Defense": 228,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 436,
+              "Attack": 282,
+              "Defense": 232,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 443,
+              "Attack": 286,
+              "Defense": 235,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 449,
+              "Attack": 290,
+              "Defense": 239,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 456,
+              "Attack": 295,
+              "Defense": 242,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 462,
+              "Attack": 299,
+              "Defense": 246,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 469,
+              "Attack": 303,
+              "Defense": 249,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 475,
+              "Attack": 307,
+              "Defense": 253,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 482,
+              "Attack": 312,
+              "Defense": 256,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 488,
+              "Attack": 316,
+              "Defense": 260,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 495,
+              "Attack": 320,
+              "Defense": 263,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 501,
+              "Attack": 324,
+              "Defense": 266,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 508,
+              "Attack": 328,
+              "Defense": 270,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 514,
+              "Attack": 333,
+              "Defense": 273,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 521,
+              "Attack": 337,
+              "Defense": 277,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 527,
+              "Attack": 341,
+              "Defense": 280,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 534,
+              "Attack": 345,
+              "Defense": 284,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 540,
+              "Attack": 350,
+              "Defense": 287,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 547,
+              "Attack": 354,
+              "Defense": 291,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 554,
+              "Attack": 358,
+              "Defense": 294,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 560,
+              "Attack": 362,
+              "Defense": 298,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 567,
+              "Attack": 366,
+              "Defense": 301,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 573,
+              "Attack": 371,
+              "Defense": 305,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 580,
+              "Attack": 375,
+              "Defense": 308,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 586,
+              "Attack": 379,
+              "Defense": 312,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 593,
+              "Attack": 383,
+              "Defense": 315,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 599,
+              "Attack": 388,
+              "Defense": 319,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 606,
+              "Attack": 392,
+              "Defense": 322,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 612,
+              "Attack": 396,
+              "Defense": 325,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 619,
+              "Attack": 400,
+              "Defense": 329,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 625,
+              "Attack": 404,
+              "Defense": 332,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 632,
+              "Attack": 409,
+              "Defense": 336,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 638,
+              "Attack": 413,
+              "Defense": 339,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 645,
+              "Attack": 417,
+              "Defense": 343,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 651,
+              "Attack": 421,
+              "Defense": 346,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 658,
+              "Attack": 426,
+              "Defense": 350,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 664,
+              "Attack": 430,
+              "Defense": 353,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 671,
+              "Attack": 434,
+              "Defense": 357,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 677,
+              "Attack": 438,
+              "Defense": 360,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 684,
+              "Attack": 442,
+              "Defense": 364,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 690,
+              "Attack": 447,
+              "Defense": 367,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 697,
+              "Attack": 451,
+              "Defense": 371,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 703,
+              "Attack": 455,
+              "Defense": 374,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 710,
+              "Attack": 459,
+              "Defense": 378,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 717,
+              "Attack": 464,
+              "Defense": 381,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 723,
+              "Attack": 468,
+              "Defense": 384,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 730,
+              "Attack": 472,
+              "Defense": 388,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 736,
+              "Attack": 476,
+              "Defense": 391,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 743,
+              "Attack": 480,
+              "Defense": 395,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 749,
+              "Attack": 485,
+              "Defense": 398,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 756,
+              "Attack": 489,
+              "Defense": 402,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 762,
+              "Attack": 493,
+              "Defense": 405,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 769,
+              "Attack": 497,
+              "Defense": 409,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 775,
+              "Attack": 501,
+              "Defense": 412,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 782,
+              "Attack": 506,
+              "Defense": 416,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 788,
+              "Attack": 510,
+              "Defense": 419,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 795,
+              "Attack": 514,
+              "Defense": 423,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 801,
+              "Attack": 518,
+              "Defense": 426,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 808,
+              "Attack": 523,
+              "Defense": 430,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 814,
+              "Attack": 527,
+              "Defense": 433,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 821,
+              "Attack": 531,
+              "Defense": 437,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 827,
+              "Attack": 535,
+              "Defense": 440,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 834,
+              "Attack": 539,
+              "Defense": 443,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 840,
+              "Attack": 544,
+              "Defense": 447,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 847,
+              "Attack": 548,
+              "Defense": 450,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 853,
+              "Attack": 552,
+              "Defense": 454,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 860,
+              "Attack": 556,
+              "Defense": 457,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 866,
+              "Attack": 561,
+              "Defense": 461,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 873,
+              "Attack": 565,
+              "Defense": 464,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 880,
+              "Attack": 569,
+              "Defense": 468,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 886,
+              "Attack": 573,
+              "Defense": 471,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 893,
+              "Attack": 577,
+              "Defense": 475,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 899,
+              "Attack": 582,
+              "Defense": 478,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 906,
+              "Attack": 586,
+              "Defense": 482,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 912,
+              "Attack": 590,
+              "Defense": 485,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 919,
+              "Attack": 594,
+              "Defense": 489,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 925,
+              "Attack": 599,
+              "Defense": 492,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 932,
+              "Attack": 603,
+              "Defense": 496,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 938,
+              "Attack": 607,
+              "Defense": 499,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 945,
+              "Attack": 611,
+              "Defense": 502,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 951,
+              "Attack": 615,
+              "Defense": 506,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 958,
+              "Attack": 620,
+              "Defense": 509,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 964,
+              "Attack": 624,
+              "Defense": 513,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 971,
+              "Attack": 628,
+              "Defense": 516,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 977,
+              "Attack": 632,
+              "Defense": 520,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 984,
+              "Attack": 637,
+              "Defense": 523,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 990,
+              "Attack": 641,
+              "Defense": 527,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 997,
+              "Attack": 645,
+              "Defense": 530,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 1003,
+              "Attack": 649,
+              "Defense": 534,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 1010,
+              "Attack": 653,
+              "Defense": 537,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 1016,
+              "Attack": 658,
+              "Defense": 541,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 1023,
+              "Attack": 662,
+              "Defense": 544,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 1029,
+              "Attack": 666,
+              "Defense": 548,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 1036,
+              "Attack": 670,
+              "Defense": 551,
+              "Speed": 107
+            }
+          },
+          "4": {
+            "0": {
+              "Hp": 460,
+              "Attack": 297,
+              "Defense": 245,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 460,
+              "Attack": 297,
+              "Defense": 245,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 466,
+              "Attack": 301,
+              "Defense": 248,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 473,
+              "Attack": 305,
+              "Defense": 251,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 479,
+              "Attack": 309,
+              "Defense": 255,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 486,
+              "Attack": 313,
+              "Defense": 258,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 492,
+              "Attack": 318,
+              "Defense": 262,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 499,
+              "Attack": 322,
+              "Defense": 265,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 505,
+              "Attack": 326,
+              "Defense": 269,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 512,
+              "Attack": 330,
+              "Defense": 272,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 518,
+              "Attack": 334,
+              "Defense": 276,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 525,
+              "Attack": 339,
+              "Defense": 279,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 531,
+              "Attack": 343,
+              "Defense": 283,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 538,
+              "Attack": 347,
+              "Defense": 286,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 544,
+              "Attack": 351,
+              "Defense": 290,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 551,
+              "Attack": 356,
+              "Defense": 293,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 557,
+              "Attack": 360,
+              "Defense": 297,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 564,
+              "Attack": 364,
+              "Defense": 300,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 570,
+              "Attack": 368,
+              "Defense": 303,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 577,
+              "Attack": 372,
+              "Defense": 307,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 583,
+              "Attack": 377,
+              "Defense": 310,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 590,
+              "Attack": 381,
+              "Defense": 314,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 596,
+              "Attack": 385,
+              "Defense": 317,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 603,
+              "Attack": 389,
+              "Defense": 321,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 609,
+              "Attack": 394,
+              "Defense": 324,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 616,
+              "Attack": 398,
+              "Defense": 328,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 623,
+              "Attack": 402,
+              "Defense": 331,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 629,
+              "Attack": 406,
+              "Defense": 335,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 636,
+              "Attack": 410,
+              "Defense": 338,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 642,
+              "Attack": 415,
+              "Defense": 342,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 649,
+              "Attack": 419,
+              "Defense": 345,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 655,
+              "Attack": 423,
+              "Defense": 349,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 662,
+              "Attack": 427,
+              "Defense": 352,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 668,
+              "Attack": 432,
+              "Defense": 356,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 675,
+              "Attack": 436,
+              "Defense": 359,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 681,
+              "Attack": 440,
+              "Defense": 362,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 688,
+              "Attack": 444,
+              "Defense": 366,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 694,
+              "Attack": 448,
+              "Defense": 369,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 701,
+              "Attack": 453,
+              "Defense": 373,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 707,
+              "Attack": 457,
+              "Defense": 376,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 714,
+              "Attack": 461,
+              "Defense": 380,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 720,
+              "Attack": 465,
+              "Defense": 383,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 727,
+              "Attack": 470,
+              "Defense": 387,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 733,
+              "Attack": 474,
+              "Defense": 390,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 740,
+              "Attack": 478,
+              "Defense": 394,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 746,
+              "Attack": 482,
+              "Defense": 397,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 753,
+              "Attack": 486,
+              "Defense": 401,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 759,
+              "Attack": 491,
+              "Defense": 404,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 766,
+              "Attack": 495,
+              "Defense": 408,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 772,
+              "Attack": 499,
+              "Defense": 411,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 779,
+              "Attack": 503,
+              "Defense": 415,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 786,
+              "Attack": 508,
+              "Defense": 418,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 792,
+              "Attack": 512,
+              "Defense": 421,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 799,
+              "Attack": 516,
+              "Defense": 425,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 805,
+              "Attack": 520,
+              "Defense": 428,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 812,
+              "Attack": 524,
+              "Defense": 432,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 818,
+              "Attack": 529,
+              "Defense": 435,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 825,
+              "Attack": 533,
+              "Defense": 439,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 831,
+              "Attack": 537,
+              "Defense": 442,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 838,
+              "Attack": 541,
+              "Defense": 446,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 844,
+              "Attack": 545,
+              "Defense": 449,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 851,
+              "Attack": 550,
+              "Defense": 453,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 857,
+              "Attack": 554,
+              "Defense": 456,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 864,
+              "Attack": 558,
+              "Defense": 460,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 870,
+              "Attack": 562,
+              "Defense": 463,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 877,
+              "Attack": 567,
+              "Defense": 467,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 883,
+              "Attack": 571,
+              "Defense": 470,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 890,
+              "Attack": 575,
+              "Defense": 474,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 896,
+              "Attack": 579,
+              "Defense": 477,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 903,
+              "Attack": 583,
+              "Defense": 480,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 909,
+              "Attack": 588,
+              "Defense": 484,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 916,
+              "Attack": 592,
+              "Defense": 487,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 922,
+              "Attack": 596,
+              "Defense": 491,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 929,
+              "Attack": 600,
+              "Defense": 494,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 935,
+              "Attack": 605,
+              "Defense": 498,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 942,
+              "Attack": 609,
+              "Defense": 501,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 949,
+              "Attack": 613,
+              "Defense": 505,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 955,
+              "Attack": 617,
+              "Defense": 508,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 962,
+              "Attack": 621,
+              "Defense": 512,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 968,
+              "Attack": 626,
+              "Defense": 515,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 975,
+              "Attack": 630,
+              "Defense": 519,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 981,
+              "Attack": 634,
+              "Defense": 522,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 988,
+              "Attack": 638,
+              "Defense": 526,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 994,
+              "Attack": 643,
+              "Defense": 529,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 1001,
+              "Attack": 647,
+              "Defense": 533,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 1007,
+              "Attack": 651,
+              "Defense": 536,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 1014,
+              "Attack": 655,
+              "Defense": 539,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 1020,
+              "Attack": 659,
+              "Defense": 543,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 1027,
+              "Attack": 664,
+              "Defense": 546,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 1033,
+              "Attack": 668,
+              "Defense": 550,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 1040,
+              "Attack": 672,
+              "Defense": 553,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 1046,
+              "Attack": 676,
+              "Defense": 557,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 1053,
+              "Attack": 681,
+              "Defense": 560,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 1059,
+              "Attack": 685,
+              "Defense": 564,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 1066,
+              "Attack": 689,
+              "Defense": 567,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 1072,
+              "Attack": 693,
+              "Defense": 571,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 1079,
+              "Attack": 697,
+              "Defense": 574,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 1085,
+              "Attack": 702,
+              "Defense": 578,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 1092,
+              "Attack": 706,
+              "Defense": 581,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 1098,
+              "Attack": 710,
+              "Defense": 585,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 1105,
+              "Attack": 714,
+              "Defense": 588,
+              "Speed": 107
+            }
+          },
+          "5": {
+            "0": {
+              "Hp": 529,
+              "Attack": 341,
+              "Defense": 282,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 529,
+              "Attack": 341,
+              "Defense": 282,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 535,
+              "Attack": 345,
+              "Defense": 285,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 542,
+              "Attack": 349,
+              "Defense": 288,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 548,
+              "Attack": 353,
+              "Defense": 292,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 555,
+              "Attack": 357,
+              "Defense": 295,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 561,
+              "Attack": 362,
+              "Defense": 299,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 568,
+              "Attack": 366,
+              "Defense": 302,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 574,
+              "Attack": 370,
+              "Defense": 306,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 581,
+              "Attack": 374,
+              "Defense": 309,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 587,
+              "Attack": 378,
+              "Defense": 313,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 594,
+              "Attack": 383,
+              "Defense": 316,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 600,
+              "Attack": 387,
+              "Defense": 320,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 607,
+              "Attack": 391,
+              "Defense": 323,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 613,
+              "Attack": 395,
+              "Defense": 327,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 620,
+              "Attack": 400,
+              "Defense": 330,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 626,
+              "Attack": 404,
+              "Defense": 334,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 633,
+              "Attack": 408,
+              "Defense": 337,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 639,
+              "Attack": 412,
+              "Defense": 340,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 646,
+              "Attack": 416,
+              "Defense": 344,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 652,
+              "Attack": 421,
+              "Defense": 347,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 659,
+              "Attack": 425,
+              "Defense": 351,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 665,
+              "Attack": 429,
+              "Defense": 354,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 672,
+              "Attack": 433,
+              "Defense": 358,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 678,
+              "Attack": 438,
+              "Defense": 361,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 685,
+              "Attack": 442,
+              "Defense": 365,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 692,
+              "Attack": 446,
+              "Defense": 368,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 698,
+              "Attack": 450,
+              "Defense": 372,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 705,
+              "Attack": 454,
+              "Defense": 375,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 711,
+              "Attack": 459,
+              "Defense": 379,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 718,
+              "Attack": 463,
+              "Defense": 382,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 724,
+              "Attack": 467,
+              "Defense": 386,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 731,
+              "Attack": 471,
+              "Defense": 389,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 737,
+              "Attack": 476,
+              "Defense": 393,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 744,
+              "Attack": 480,
+              "Defense": 396,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 750,
+              "Attack": 484,
+              "Defense": 399,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 757,
+              "Attack": 488,
+              "Defense": 403,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 763,
+              "Attack": 492,
+              "Defense": 406,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 770,
+              "Attack": 497,
+              "Defense": 410,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 776,
+              "Attack": 501,
+              "Defense": 413,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 783,
+              "Attack": 505,
+              "Defense": 417,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 789,
+              "Attack": 509,
+              "Defense": 420,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 796,
+              "Attack": 514,
+              "Defense": 424,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 802,
+              "Attack": 518,
+              "Defense": 427,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 809,
+              "Attack": 522,
+              "Defense": 431,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 815,
+              "Attack": 526,
+              "Defense": 434,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 822,
+              "Attack": 530,
+              "Defense": 438,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 828,
+              "Attack": 535,
+              "Defense": 441,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 835,
+              "Attack": 539,
+              "Defense": 445,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 841,
+              "Attack": 543,
+              "Defense": 448,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 848,
+              "Attack": 547,
+              "Defense": 452,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 855,
+              "Attack": 552,
+              "Defense": 455,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 861,
+              "Attack": 556,
+              "Defense": 458,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 868,
+              "Attack": 560,
+              "Defense": 462,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 874,
+              "Attack": 564,
+              "Defense": 465,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 881,
+              "Attack": 568,
+              "Defense": 469,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 887,
+              "Attack": 573,
+              "Defense": 472,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 894,
+              "Attack": 577,
+              "Defense": 476,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 900,
+              "Attack": 581,
+              "Defense": 479,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 907,
+              "Attack": 585,
+              "Defense": 483,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 913,
+              "Attack": 589,
+              "Defense": 486,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 920,
+              "Attack": 594,
+              "Defense": 490,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 926,
+              "Attack": 598,
+              "Defense": 493,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 933,
+              "Attack": 602,
+              "Defense": 497,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 939,
+              "Attack": 606,
+              "Defense": 500,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 946,
+              "Attack": 611,
+              "Defense": 504,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 952,
+              "Attack": 615,
+              "Defense": 507,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 959,
+              "Attack": 619,
+              "Defense": 511,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 965,
+              "Attack": 623,
+              "Defense": 514,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 972,
+              "Attack": 627,
+              "Defense": 517,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 978,
+              "Attack": 632,
+              "Defense": 521,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 985,
+              "Attack": 636,
+              "Defense": 524,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 991,
+              "Attack": 640,
+              "Defense": 528,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 998,
+              "Attack": 644,
+              "Defense": 531,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 1004,
+              "Attack": 649,
+              "Defense": 535,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 1011,
+              "Attack": 653,
+              "Defense": 538,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 1018,
+              "Attack": 657,
+              "Defense": 542,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 1024,
+              "Attack": 661,
+              "Defense": 545,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 1031,
+              "Attack": 665,
+              "Defense": 549,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 1037,
+              "Attack": 670,
+              "Defense": 552,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 1044,
+              "Attack": 674,
+              "Defense": 556,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 1050,
+              "Attack": 678,
+              "Defense": 559,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 1057,
+              "Attack": 682,
+              "Defense": 563,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 1063,
+              "Attack": 687,
+              "Defense": 566,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 1070,
+              "Attack": 691,
+              "Defense": 570,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 1076,
+              "Attack": 695,
+              "Defense": 573,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 1083,
+              "Attack": 699,
+              "Defense": 576,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 1089,
+              "Attack": 703,
+              "Defense": 580,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 1096,
+              "Attack": 708,
+              "Defense": 583,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 1102,
+              "Attack": 712,
+              "Defense": 587,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 1109,
+              "Attack": 716,
+              "Defense": 590,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 1115,
+              "Attack": 720,
+              "Defense": 594,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 1122,
+              "Attack": 725,
+              "Defense": 597,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 1128,
+              "Attack": 729,
+              "Defense": 601,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 1135,
+              "Attack": 733,
+              "Defense": 604,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 1141,
+              "Attack": 737,
+              "Defense": 608,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 1148,
+              "Attack": 741,
+              "Defense": 611,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 1154,
+              "Attack": 746,
+              "Defense": 615,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 1161,
+              "Attack": 750,
+              "Defense": 618,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 1167,
+              "Attack": 754,
+              "Defense": 622,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 1174,
+              "Attack": 758,
+              "Defense": 625,
+              "Speed": 107
+            }
+          },
+          "6": {
+            "0": {
+              "Hp": 598,
+              "Attack": 386,
+              "Defense": 319,
+              "Speed": 107
+            },
+            "1": {
+              "Hp": 598,
+              "Attack": 386,
+              "Defense": 319,
+              "Speed": 107
+            },
+            "2": {
+              "Hp": 604,
+              "Attack": 390,
+              "Defense": 322,
+              "Speed": 107
+            },
+            "3": {
+              "Hp": 611,
+              "Attack": 394,
+              "Defense": 325,
+              "Speed": 107
+            },
+            "4": {
+              "Hp": 617,
+              "Attack": 398,
+              "Defense": 329,
+              "Speed": 107
+            },
+            "5": {
+              "Hp": 624,
+              "Attack": 402,
+              "Defense": 332,
+              "Speed": 107
+            },
+            "6": {
+              "Hp": 630,
+              "Attack": 407,
+              "Defense": 336,
+              "Speed": 107
+            },
+            "7": {
+              "Hp": 637,
+              "Attack": 411,
+              "Defense": 339,
+              "Speed": 107
+            },
+            "8": {
+              "Hp": 643,
+              "Attack": 415,
+              "Defense": 343,
+              "Speed": 107
+            },
+            "9": {
+              "Hp": 650,
+              "Attack": 419,
+              "Defense": 346,
+              "Speed": 107
+            },
+            "10": {
+              "Hp": 656,
+              "Attack": 423,
+              "Defense": 350,
+              "Speed": 107
+            },
+            "11": {
+              "Hp": 663,
+              "Attack": 428,
+              "Defense": 353,
+              "Speed": 107
+            },
+            "12": {
+              "Hp": 669,
+              "Attack": 432,
+              "Defense": 357,
+              "Speed": 107
+            },
+            "13": {
+              "Hp": 676,
+              "Attack": 436,
+              "Defense": 360,
+              "Speed": 107
+            },
+            "14": {
+              "Hp": 682,
+              "Attack": 440,
+              "Defense": 364,
+              "Speed": 107
+            },
+            "15": {
+              "Hp": 689,
+              "Attack": 445,
+              "Defense": 367,
+              "Speed": 107
+            },
+            "16": {
+              "Hp": 695,
+              "Attack": 449,
+              "Defense": 371,
+              "Speed": 107
+            },
+            "17": {
+              "Hp": 702,
+              "Attack": 453,
+              "Defense": 374,
+              "Speed": 107
+            },
+            "18": {
+              "Hp": 708,
+              "Attack": 457,
+              "Defense": 377,
+              "Speed": 107
+            },
+            "19": {
+              "Hp": 715,
+              "Attack": 461,
+              "Defense": 381,
+              "Speed": 107
+            },
+            "20": {
+              "Hp": 721,
+              "Attack": 466,
+              "Defense": 384,
+              "Speed": 107
+            },
+            "21": {
+              "Hp": 728,
+              "Attack": 470,
+              "Defense": 388,
+              "Speed": 107
+            },
+            "22": {
+              "Hp": 734,
+              "Attack": 474,
+              "Defense": 391,
+              "Speed": 107
+            },
+            "23": {
+              "Hp": 741,
+              "Attack": 478,
+              "Defense": 395,
+              "Speed": 107
+            },
+            "24": {
+              "Hp": 747,
+              "Attack": 483,
+              "Defense": 398,
+              "Speed": 107
+            },
+            "25": {
+              "Hp": 754,
+              "Attack": 487,
+              "Defense": 402,
+              "Speed": 107
+            },
+            "26": {
+              "Hp": 761,
+              "Attack": 491,
+              "Defense": 405,
+              "Speed": 107
+            },
+            "27": {
+              "Hp": 767,
+              "Attack": 495,
+              "Defense": 409,
+              "Speed": 107
+            },
+            "28": {
+              "Hp": 774,
+              "Attack": 499,
+              "Defense": 412,
+              "Speed": 107
+            },
+            "29": {
+              "Hp": 780,
+              "Attack": 504,
+              "Defense": 416,
+              "Speed": 107
+            },
+            "30": {
+              "Hp": 787,
+              "Attack": 508,
+              "Defense": 419,
+              "Speed": 107
+            },
+            "31": {
+              "Hp": 793,
+              "Attack": 512,
+              "Defense": 423,
+              "Speed": 107
+            },
+            "32": {
+              "Hp": 800,
+              "Attack": 516,
+              "Defense": 426,
+              "Speed": 107
+            },
+            "33": {
+              "Hp": 806,
+              "Attack": 521,
+              "Defense": 430,
+              "Speed": 107
+            },
+            "34": {
+              "Hp": 813,
+              "Attack": 525,
+              "Defense": 433,
+              "Speed": 107
+            },
+            "35": {
+              "Hp": 819,
+              "Attack": 529,
+              "Defense": 436,
+              "Speed": 107
+            },
+            "36": {
+              "Hp": 826,
+              "Attack": 533,
+              "Defense": 440,
+              "Speed": 107
+            },
+            "37": {
+              "Hp": 832,
+              "Attack": 537,
+              "Defense": 443,
+              "Speed": 107
+            },
+            "38": {
+              "Hp": 839,
+              "Attack": 542,
+              "Defense": 447,
+              "Speed": 107
+            },
+            "39": {
+              "Hp": 845,
+              "Attack": 546,
+              "Defense": 450,
+              "Speed": 107
+            },
+            "40": {
+              "Hp": 852,
+              "Attack": 550,
+              "Defense": 454,
+              "Speed": 107
+            },
+            "41": {
+              "Hp": 858,
+              "Attack": 554,
+              "Defense": 457,
+              "Speed": 107
+            },
+            "42": {
+              "Hp": 865,
+              "Attack": 559,
+              "Defense": 461,
+              "Speed": 107
+            },
+            "43": {
+              "Hp": 871,
+              "Attack": 563,
+              "Defense": 464,
+              "Speed": 107
+            },
+            "44": {
+              "Hp": 878,
+              "Attack": 567,
+              "Defense": 468,
+              "Speed": 107
+            },
+            "45": {
+              "Hp": 884,
+              "Attack": 571,
+              "Defense": 471,
+              "Speed": 107
+            },
+            "46": {
+              "Hp": 891,
+              "Attack": 575,
+              "Defense": 475,
+              "Speed": 107
+            },
+            "47": {
+              "Hp": 897,
+              "Attack": 580,
+              "Defense": 478,
+              "Speed": 107
+            },
+            "48": {
+              "Hp": 904,
+              "Attack": 584,
+              "Defense": 482,
+              "Speed": 107
+            },
+            "49": {
+              "Hp": 910,
+              "Attack": 588,
+              "Defense": 485,
+              "Speed": 107
+            },
+            "50": {
+              "Hp": 917,
+              "Attack": 592,
+              "Defense": 489,
+              "Speed": 107
+            },
+            "51": {
+              "Hp": 924,
+              "Attack": 597,
+              "Defense": 492,
+              "Speed": 107
+            },
+            "52": {
+              "Hp": 930,
+              "Attack": 601,
+              "Defense": 495,
+              "Speed": 107
+            },
+            "53": {
+              "Hp": 937,
+              "Attack": 605,
+              "Defense": 499,
+              "Speed": 107
+            },
+            "54": {
+              "Hp": 943,
+              "Attack": 609,
+              "Defense": 502,
+              "Speed": 107
+            },
+            "55": {
+              "Hp": 950,
+              "Attack": 613,
+              "Defense": 506,
+              "Speed": 107
+            },
+            "56": {
+              "Hp": 956,
+              "Attack": 618,
+              "Defense": 509,
+              "Speed": 107
+            },
+            "57": {
+              "Hp": 963,
+              "Attack": 622,
+              "Defense": 513,
+              "Speed": 107
+            },
+            "58": {
+              "Hp": 969,
+              "Attack": 626,
+              "Defense": 516,
+              "Speed": 107
+            },
+            "59": {
+              "Hp": 976,
+              "Attack": 630,
+              "Defense": 520,
+              "Speed": 107
+            },
+            "60": {
+              "Hp": 982,
+              "Attack": 634,
+              "Defense": 523,
+              "Speed": 107
+            },
+            "61": {
+              "Hp": 989,
+              "Attack": 639,
+              "Defense": 527,
+              "Speed": 107
+            },
+            "62": {
+              "Hp": 995,
+              "Attack": 643,
+              "Defense": 530,
+              "Speed": 107
+            },
+            "63": {
+              "Hp": 1002,
+              "Attack": 647,
+              "Defense": 534,
+              "Speed": 107
+            },
+            "64": {
+              "Hp": 1008,
+              "Attack": 651,
+              "Defense": 537,
+              "Speed": 107
+            },
+            "65": {
+              "Hp": 1015,
+              "Attack": 656,
+              "Defense": 541,
+              "Speed": 107
+            },
+            "66": {
+              "Hp": 1021,
+              "Attack": 660,
+              "Defense": 544,
+              "Speed": 107
+            },
+            "67": {
+              "Hp": 1028,
+              "Attack": 664,
+              "Defense": 548,
+              "Speed": 107
+            },
+            "68": {
+              "Hp": 1034,
+              "Attack": 668,
+              "Defense": 551,
+              "Speed": 107
+            },
+            "69": {
+              "Hp": 1041,
+              "Attack": 672,
+              "Defense": 554,
+              "Speed": 107
+            },
+            "70": {
+              "Hp": 1047,
+              "Attack": 677,
+              "Defense": 558,
+              "Speed": 107
+            },
+            "71": {
+              "Hp": 1054,
+              "Attack": 681,
+              "Defense": 561,
+              "Speed": 107
+            },
+            "72": {
+              "Hp": 1060,
+              "Attack": 685,
+              "Defense": 565,
+              "Speed": 107
+            },
+            "73": {
+              "Hp": 1067,
+              "Attack": 689,
+              "Defense": 568,
+              "Speed": 107
+            },
+            "74": {
+              "Hp": 1073,
+              "Attack": 694,
+              "Defense": 572,
+              "Speed": 107
+            },
+            "75": {
+              "Hp": 1080,
+              "Attack": 698,
+              "Defense": 575,
+              "Speed": 107
+            },
+            "76": {
+              "Hp": 1087,
+              "Attack": 702,
+              "Defense": 579,
+              "Speed": 107
+            },
+            "77": {
+              "Hp": 1093,
+              "Attack": 706,
+              "Defense": 582,
+              "Speed": 107
+            },
+            "78": {
+              "Hp": 1100,
+              "Attack": 710,
+              "Defense": 586,
+              "Speed": 107
+            },
+            "79": {
+              "Hp": 1106,
+              "Attack": 715,
+              "Defense": 589,
+              "Speed": 107
+            },
+            "80": {
+              "Hp": 1113,
+              "Attack": 719,
+              "Defense": 593,
+              "Speed": 107
+            },
+            "81": {
+              "Hp": 1119,
+              "Attack": 723,
+              "Defense": 596,
+              "Speed": 107
+            },
+            "82": {
+              "Hp": 1126,
+              "Attack": 727,
+              "Defense": 600,
+              "Speed": 107
+            },
+            "83": {
+              "Hp": 1132,
+              "Attack": 732,
+              "Defense": 603,
+              "Speed": 107
+            },
+            "84": {
+              "Hp": 1139,
+              "Attack": 736,
+              "Defense": 607,
+              "Speed": 107
+            },
+            "85": {
+              "Hp": 1145,
+              "Attack": 740,
+              "Defense": 610,
+              "Speed": 107
+            },
+            "86": {
+              "Hp": 1152,
+              "Attack": 744,
+              "Defense": 613,
+              "Speed": 107
+            },
+            "87": {
+              "Hp": 1158,
+              "Attack": 748,
+              "Defense": 617,
+              "Speed": 107
+            },
+            "88": {
+              "Hp": 1165,
+              "Attack": 753,
+              "Defense": 620,
+              "Speed": 107
+            },
+            "89": {
+              "Hp": 1171,
+              "Attack": 757,
+              "Defense": 624,
+              "Speed": 107
+            },
+            "90": {
+              "Hp": 1178,
+              "Attack": 761,
+              "Defense": 627,
+              "Speed": 107
+            },
+            "91": {
+              "Hp": 1184,
+              "Attack": 765,
+              "Defense": 631,
+              "Speed": 107
+            },
+            "92": {
+              "Hp": 1191,
+              "Attack": 770,
+              "Defense": 634,
+              "Speed": 107
+            },
+            "93": {
+              "Hp": 1197,
+              "Attack": 774,
+              "Defense": 638,
+              "Speed": 107
+            },
+            "94": {
+              "Hp": 1204,
+              "Attack": 778,
+              "Defense": 641,
+              "Speed": 107
+            },
+            "95": {
+              "Hp": 1210,
+              "Attack": 782,
+              "Defense": 645,
+              "Speed": 107
+            },
+            "96": {
+              "Hp": 1217,
+              "Attack": 786,
+              "Defense": 648,
+              "Speed": 107
+            },
+            "97": {
+              "Hp": 1223,
+              "Attack": 791,
+              "Defense": 652,
+              "Speed": 107
+            },
+            "98": {
+              "Hp": 1230,
+              "Attack": 795,
+              "Defense": 655,
+              "Speed": 107
+            },
+            "99": {
+              "Hp": 1236,
+              "Attack": 799,
+              "Defense": 659,
+              "Speed": 107
+            },
+            "100": {
+              "Hp": 1243,
+              "Attack": 803,
+              "Defense": 662,
+              "Speed": 107
+            }
+          }
+        },
+        "potentials": {
+          "0": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          },
+          "1": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          },
+          "2": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          },
+          "3": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          },
+          "4": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          },
+          "5": {
+            "base_addition": {
+              "Hp": 0,
+              "Attack": 0,
+              "Defense": 0,
+              "Speed": 0
+            },
+            "status_additions": [],
+            "uniparts_unlocked": false
+          }
+        },
+        "refinements": [
+          {
+            "Id": "101908151",
+            "CharacterId": "10190815",
+            "Value": 1,
+            "Name": {
+              "en": "\"Raging Resonance\"",
+              "ja": "\"烈火の呼応\"",
+              "ko": "\"열화의 호응\""
+            },
+            "Description": {
+              "en": "\"- After activating Ultimate, battle buddy's Ultimate Gauge additionally +30.\n- All-Attribute DMG dealt for allies in <style=HighLight>Holy Radiance</style> state +15%.\"",
+              "ja": "\"◆必殺技を発動した後、さらにバディの必殺技ゲージ+30。\n◆<style=HighLight>聖灯</style>状態の味方の全属性与ダメージ+15%。\"",
+              "ko": "\"◆필살기를 발동한 후, 추가로 파트너의 필살기 게이지 +30.\n◆<style=HighLight>성화</style> 상태인 아군이 가하는 모든 속성 대미지 +15%.\""
+            },
+            "KeywordHelpIds": [
+              "20084"
+            ],
+            "DisplaySkillType": "Lethal",
+            "LevelSkillTypes": [],
+            "AbilityId": "60525",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": [
+              {
+                "Values": [
+                  3000
+                ]
+              },
+              {
+                "Values": [
+                  1500
+                ]
+              }
+            ],
+            "description_en": "- After activating Ultimate, battle buddy's Ultimate Gauge additionally +30.\n- All-Attribute DMG dealt for allies in <style=HighLight>Holy Radiance</style> state +15%."
+          },
+          {
+            "Id": "101908152",
+            "CharacterId": "10190815",
+            "Value": 2,
+            "Name": {
+              "en": "\"Embers of the Frosty Night\"",
+              "ja": "\"霜夜の熾火\"",
+              "ko": "\"서릿발 속의 잉걸불\""
+            },
+            "Description": {
+              "en": "\"- After activating Combat Skill, this unit's Ultimate Gauge +15.\n- The DMG Multiplier of the fixed DMG dealt by allies in <style=HighLight>Holy Radiance</style> state after activating Ultimate +25%.\"",
+              "ja": "\"◆戦闘スキルを発動した後、自身の必殺技ゲージ+15。\n◆<style=HighLight>聖灯</style>状態の味方が必殺技を発動した後に与える固定ダメージのダメージ倍率+25%。\"",
+              "ko": "\"◆전투 스킬을 발동한 후, 자신의 필살기 게이지 +15.\n◆<style=HighLight>성화</style> 상태인 아군이 필살기를 발동한 후 가하는 고정 대미지의 대미지 배율 +25%.\""
+            },
+            "KeywordHelpIds": [
+              "20084"
+            ],
+            "DisplaySkillType": "Passive",
+            "LevelSkillTypes": [],
+            "AbilityId": "60526",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": [
+              {
+                "Values": [
+                  1500
+                ]
+              }
+            ],
+            "description_en": "- After activating Combat Skill, this unit's Ultimate Gauge +15.\n- The DMG Multiplier of the fixed DMG dealt by allies in <style=HighLight>Holy Radiance</style> state after activating Ultimate +25%."
+          },
+          {
+            "Id": "101908153",
+            "CharacterId": "10190815",
+            "Value": 3,
+            "Name": {
+              "en": "\"Gleaming Shield\"",
+              "ja": "\"輝く聖盾\"",
+              "ko": "\"찬란한 방패\""
+            },
+            "Description": {
+              "en": "\"- Normal Attack, Combat Skill Lv. +2.\n- Normal Attack, Combat Skill max Lv. +2.\"",
+              "ja": "\"◆通常攻撃、戦闘スキルのLv.+2。\n◆通常攻撃、戦闘スキルの最大Lv.+2。\"",
+              "ko": "\"◆일반 공격, 전투 스킬 Lv. +2.\n◆일반 공격, 전투 스킬 최대 Lv. +2.\""
+            },
+            "KeywordHelpIds": [],
+            "DisplaySkillType": "Passive",
+            "LevelSkillTypes": [
+              "Sp",
+              "Normal"
+            ],
+            "AbilityId": "",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": null,
+            "description_en": "- Normal Attack, Combat Skill Lv. +2.\n- Normal Attack, Combat Skill max Lv. +2."
+          },
+          {
+            "Id": "101908154",
+            "CharacterId": "10190815",
+            "Value": 4,
+            "Name": {
+              "en": "\"Boundless Light Concerto\"",
+              "ja": "\"あまねく光の協奏\"",
+              "ko": "\"널리 퍼지는 빛의 합주\""
+            },
+            "Description": {
+              "en": "\"- All allies' ATK +38%.\"",
+              "ja": "\"◆味方全体のATK+38%。\"",
+              "ko": "\"◆아군 전체의 ATK +38%.\""
+            },
+            "KeywordHelpIds": [],
+            "DisplaySkillType": "Passive",
+            "LevelSkillTypes": [],
+            "AbilityId": "60527",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": [
+              {
+                "Values": [
+                  3800
+                ]
+              }
+            ],
+            "description_en": "- All allies' ATK +38%."
+          },
+          {
+            "Id": "101908155",
+            "CharacterId": "10190815",
+            "Value": 5,
+            "Name": {
+              "en": "\"Giver's Pride\"",
+              "ja": "\"贈る者の誇り\"",
+              "ko": "\"베푸는 자의 긍지\""
+            },
+            "Description": {
+              "en": "\"- Ultimate, Passive Skill, Follow-Up Skill Lv. +2.\n- Ultimate, Passive Skill, Follow-Up Skill max Lv. +2.\"",
+              "ja": "\"◆必殺技、パッシブスキル、追撃スキルのLv.+2。\n◆必殺技、パッシブスキル、追撃スキルの最大Lv.+2。\"",
+              "ko": "\"◆필살기, 패시브 스킬, 추격 스킬 Lv. +2.\n◆필살기, 패시브 스킬, 추격 스킬 최대 Lv. +2.\""
+            },
+            "KeywordHelpIds": [],
+            "DisplaySkillType": "Passive",
+            "LevelSkillTypes": [
+              "Passive",
+              "Lethal",
+              "Chase"
+            ],
+            "AbilityId": "",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": null,
+            "description_en": "- Ultimate, Passive Skill, Follow-Up Skill Lv. +2.\n- Ultimate, Passive Skill, Follow-Up Skill max Lv. +2."
+          },
+          {
+            "Id": "101908156",
+            "CharacterId": "10190815",
+            "Value": 6,
+            "Name": {
+              "en": "\"Skies of Holy Radiance\"",
+              "ja": "\"満天の聖灯\"",
+              "ko": "\"하늘을 가득 채운 불빛\""
+            },
+            "Description": {
+              "en": "\"- Turn duration of <style=HighLight>Holy Radiance</style> applied by Ultimate +1.\n- If there are 3 or more surviving allies with 2,500 or more ATK, all allies' Ultimate DMG dealt additionally +40%.\"",
+              "ja": "\"◆必殺技で付与する<style=HighLight>聖灯</style>の継続ターン数+1。\n◆ATK2500以上の味方が3体以上生存している場合、さらに味方全体の必殺技の与ダメージ+40%。\"",
+              "ko": "\"◆필살기로 부여한 <style=HighLight>성화</style>의 지속 턴 수 +1.\n◆ATK 2500 이상인 아군이 3명 이상 생존한 경우, 추가로 아군 전체가 가하는 필살기 대미지 +40%.\""
+            },
+            "KeywordHelpIds": [
+              "20084"
+            ],
+            "DisplaySkillType": "Passive",
+            "LevelSkillTypes": [],
+            "AbilityId": "60528",
+            "StatusBonusIds": [],
+            "AssetPath": "\"\"",
+            "abilityEffects": [
+              {
+                "Values": [
+                  4000
+                ]
+              },
+              {
+                "Values": [
+                  100
+                ]
+              }
+            ],
+            "description_en": "- Turn duration of <style=HighLight>Holy Radiance</style> applied by Ultimate +1.\n- If there are 3 or more surviving allies with 2,500 or more ATK, all allies' Ultimate DMG dealt additionally +40%."
+          }
+        ]
+      }
+    },
     "10191305": {
       "char_name_full": "Over Limit Sagan Shinomiya",
       "char_name_base": "Sagan Shinomiya",
       "char_name_pref": "Over Limit",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0191305.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0191305.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -273367,7 +278834,7 @@
       "char_name_full": "The All-Rounder Chester Lochburn",
       "char_name_base": "Chester Lochburn",
       "char_name_pref": "The All-Rounder",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0210105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0210105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -278825,7 +284292,7 @@
       "char_name_full": "The Valkyrie Hikari Shinomiya",
       "char_name_base": "Hikari Shinomiya",
       "char_name_pref": "The Valkyrie",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0221305.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0221305.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -284276,7 +289743,7 @@
       "char_name_full": "Negotiator of Wit and Charm Wang Meixing",
       "char_name_base": "Wang Meixing",
       "char_name_pref": "Negotiator of Wit and Charm",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0230105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0230105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -289741,7 +295208,7 @@
       "char_name_full": "Pumpkin Star Wang Meixing",
       "char_name_base": "Wang Meixing",
       "char_name_pref": "Pumpkin Star",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0231605.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0231605.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -295203,7 +300670,7 @@
       "char_name_full": "Keystone of Western Japan Soichiro Hoshina",
       "char_name_base": "Soichiro Hoshina",
       "char_name_pref": "Keystone of Western Japan",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0240105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0240105.png",
       "comb_damg_type": [
         "slash",
         "pierce"
@@ -300682,7 +306149,7 @@
       "char_name_full": "Unbridled Curiosity Suited",
       "char_name_base": "Suited",
       "char_name_pref": "Unbridled Curiosity",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0251505.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0251505.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -306154,7 +311621,7 @@
       "char_name_full": "Surging Swimsuit Power Suited",
       "char_name_base": "Suited",
       "char_name_pref": "Surging Swimsuit Power",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0251510.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0251510.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -311611,7 +317078,7 @@
       "char_name_full": "Unorthodox Pursuit Suited",
       "char_name_base": "Suited",
       "char_name_pref": "Unorthodox Pursuit",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0251515.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0251515.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -317069,7 +322536,7 @@
       "char_name_full": "Grit and Duty Jura Igarashi",
       "char_name_base": "Jura Igarashi",
       "char_name_pref": "Grit and Duty",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0261705.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0261705.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -322524,7 +327991,7 @@
       "char_name_full": "Sincerity and Potential Hakua Igarashi",
       "char_name_base": "Hakua Igarashi",
       "char_name_pref": "Sincerity and Potential",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0270105.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0270105.png",
       "comb_damg_type": [
         "pierce"
       ],
@@ -327971,7 +333438,7 @@
       "char_name_full": "The Weapon Unsealed Zoee Wanderfalke",
       "char_name_base": "Zoee Wanderfalke",
       "char_name_pref": "The Weapon Unsealed",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0281805.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0281805.png",
       "comb_damg_type": [
         "slash",
         "pierce"
@@ -333434,7 +338901,7 @@
       "char_name_full": "Red Christmas Zoee Wanderfalke",
       "char_name_base": "Zoee Wanderfalke",
       "char_name_pref": "Red Christmas",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0281810.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0281810.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -338902,7 +344369,7 @@
       "char_name_full": "Captain of the Fourth Division Jugo Ogata",
       "char_name_base": "Jugo Ogata",
       "char_name_pref": "Captain of the Fourth Division",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0291905.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0291905.png",
       "comb_damg_type": [
         "blunt",
         "pierce"
@@ -344361,7 +349828,7 @@
       "char_name_full": "Prime Fist Isao Shinomiya",
       "char_name_base": "Isao Shinomiya",
       "char_name_pref": "Prime Fist",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0300705.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0300705.png",
       "comb_damg_type": [
         "blunt"
       ],
@@ -349808,7 +355275,7 @@
       "char_name_full": "The Cerulean Frost Kaiju No. 8 Reno Ichikawa",
       "char_name_base": "Reno Ichikawa",
       "char_name_pref": "The Cerulean Frost Kaiju No. 8",
-      "icon_data_file": "read_character/Sprite/tex_ui_icn_s_cha_0330005.png",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_s_cha_0330005.png",
       "comb_damg_type": [
         "slash"
       ],
@@ -361260,6 +366727,27 @@
         "AssetPathUi": "\"state_202006\""
       },
       {
+        "Id": "10284",
+        "Name": {
+          "en": "\"Ultimate DMG Multiplier Up\"",
+          "ja": "\"必殺技ダメージ倍率アップ\"",
+          "ko": "\"필살기 대미지 배율 상승\""
+        },
+        "Description": {
+          "en": "\"Ultimate DMG Multiplier +{effect 0 0}%. Max {max_level} stack(s).\"",
+          "ja": "\"必殺技のダメージ倍率+{effect 0 0}%。最大で{max_level}個累積。\"",
+          "ko": "\"필살기 대미지 배율 +{effect 0 0}%. 최대 {max_level}개 누적.\""
+        },
+        "Category": "Buff",
+        "MaxLevel": "3",
+        "StatusType": "",
+        "AttackAttribute": "",
+        "Priority": 22300,
+        "Positive": true,
+        "AssetPath": "\"\"",
+        "AssetPathUi": "\"state_202033\""
+      },
+      {
         "Id": "10286",
         "Name": {
           "en": "\"DMG Dealt Up\"",
@@ -361384,6 +366872,27 @@
         "Positive": true,
         "AssetPath": "\"\"",
         "AssetPathUi": "\"state_202013\""
+      },
+      {
+        "Id": "10295",
+        "Name": {
+          "en": "\"Fire DMG Dealt Up\"",
+          "ja": "\"火属性与ダメージアップ\"",
+          "ko": "\"불 속성 대미지 상승\""
+        },
+        "Description": {
+          "en": "\"Fire DMG dealt +{effect 0 0}%. Max {max_level} stack(s). (Cannot be removed.)\"",
+          "ja": "\"火属性与ダメージ+{effect 0 0}%。最大で{max_level}個累積。（解除不能）\"",
+          "ko": "\"불 속성 대미지 +{effect 0 0}%. 최대 {max_level}개 누적. (해제 불가)\""
+        },
+        "Category": "Buff",
+        "MaxLevel": "5",
+        "StatusType": "",
+        "AttackAttribute": "",
+        "Priority": 21470,
+        "Positive": true,
+        "AssetPath": "\"\"",
+        "AssetPathUi": "\"state_202017\""
       },
       {
         "Id": "10296",
@@ -362134,6 +367643,48 @@
         },
         "Category": "Debuff",
         "MaxLevel": "5",
+        "StatusType": "",
+        "AttackAttribute": "",
+        "Priority": 14200,
+        "Positive": false,
+        "AssetPath": "\"\"",
+        "AssetPathUi": "\"state_203009\""
+      },
+      {
+        "Id": "20290",
+        "Name": {
+          "en": "\"DMG Taken Up\"",
+          "ja": "\"被ダメージアップ\"",
+          "ko": "\"받는 대미지 상승\""
+        },
+        "Description": {
+          "en": "\"DMG taken +{effect 0 0}%. (Cannot be removed.)\"",
+          "ja": "\"被ダメージ+{effect 0 0}%。（解除不能）\"",
+          "ko": "\"받는 대미지 +{effect 0 0}%. (해제 불가)\""
+        },
+        "Category": "Debuff",
+        "MaxLevel": "",
+        "StatusType": "",
+        "AttackAttribute": "",
+        "Priority": 12900,
+        "Positive": false,
+        "AssetPath": "\"\"",
+        "AssetPathUi": "\"state_203030\""
+      },
+      {
+        "Id": "20291",
+        "Name": {
+          "en": "\"SPD Down\"",
+          "ja": "\"SPDダウン\"",
+          "ko": "\"SPD 하락\""
+        },
+        "Description": {
+          "en": "\"SPD -{effect 0 0}%. (Cannot be removed.)\"",
+          "ja": "\"SPD-{effect 0 0}%。（解除不能）\"",
+          "ko": "\"SPD -{effect 0 0}%. (해제 불가)\""
+        },
+        "Category": "Debuff",
+        "MaxLevel": "",
         "StatusType": "",
         "AttackAttribute": "",
         "Priority": 14200,
@@ -365185,6 +370736,27 @@
         "Positive": true,
         "AssetPath": "\"\"",
         "AssetPathUi": "\"state_206083\""
+      },
+      {
+        "Id": "40241",
+        "Name": {
+          "en": "\"Holy Radiance\"",
+          "ja": "\"聖灯\"",
+          "ko": "\"성화\""
+        },
+        "Description": {
+          "en": "\"After activating Ultimate, additionally deals fixed DMG equal to {effect 0 0}% of the DMG dealt by the Ultimate.\"",
+          "ja": "\"必殺技を発動した後、必殺技で与えたダメージ{effect 0 0}%分の固定ダメージを追加で与える。\"",
+          "ko": "\"필살기를 발동한 후, 필살기로 가한 대미지의 {effect 0 0}%만큼의 고정 대미지를 추가로 가한다.\""
+        },
+        "Category": "Special",
+        "MaxLevel": "",
+        "StatusType": "",
+        "AttackAttribute": "",
+        "Priority": 40800,
+        "Positive": true,
+        "AssetPath": "\"\"",
+        "AssetPathUi": "\"state_206087\""
       },
       {
         "Id": "40242",
