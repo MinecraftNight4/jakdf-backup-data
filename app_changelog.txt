@@ -1,10 +1,10 @@
 # v0.5.4
 - Events with timegates now have marks in the timeline.
 - The Profile system have a new revamp:
-> The Roster now have a rank system and allow the view of the user build.
-> The Characters now displays the Unit stat, Ascension, Potential and Level.
-> The Weapons now displays the stats, Ascension, Level and Amplify.
-> The profiles now have a button to SHARE your profile and open the Discord Profile of the user.
+A. The Roster now have a rank system and allow the view of the user build.
+B. The Characters now displays the Unit stat, Ascension, Potential and Level.
+C. The Weapons now displays the stats, Ascension, Level and Amplify.
+D. The profiles now have a button to SHARE your profile and open the Discord Profile of the user.
 
 
 # v4.0.0
