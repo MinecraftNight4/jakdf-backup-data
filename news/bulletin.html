@@ -6,17 +6,48 @@
 <title>KAIJU NO. 8 — News</title>
 <style>
 :root { color-scheme: dark; }
+html { scroll-snap-type: y proximity; scroll-behavior: smooth; }
 body { margin: 0; background: #101014; color: #eee; font: 16px/1.5 "Segoe UI", sans-serif; }
-main { max-width: 880px; margin: 0 auto; padding: 16px 16px 48px; }
-nav ol { list-style: none; padding: 0; margin: 0; }
-nav li { margin: 6px 0; }
+.sheet {
+  box-sizing: border-box;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 20px 16px 28vh;
+  min-height: 100dvh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.kicker { margin: 0; color: #8d8d96; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+nav ol { list-style: none; padding: 0; margin: 18px 0 0; }
+nav li { margin: 0 0 18px; }
+.cat { margin: 0 0 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #c8c8d0; }
+a.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 14px 14px 12px;
+}
+a.card .title { display: block; font-weight: 700; font-size: 1.05rem; }
+a.card time { display: block; margin-top: 8px; font-size: 13px; }
 a { color: #9ecbff; }
-article { border-top: 3px solid #fff; margin: 32px 0; padding-top: 12px; }
-h1 { font-size: 1.35rem; margin: 0.2em 0; }
+article.sheet { border-top: 4px solid var(--accent, #fff); }
+h1 { font-size: 1.4rem; margin: 0.15em 0 0.35em; }
 h2 { font-size: 1.12rem; margin: 1.1em 0 0.4em; }
 h3 { font-size: 1rem; margin: 1em 0 0.3em; }
-.type { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #bbb; }
-.meta, .source { margin: 0.2em 0; }
+.actions, .pager { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.btn {
+  display: inline-block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #3d3d46;
+  background: #1b1b22;
+  color: #f2f2f2;
+  text-decoration: none;
+  font-size: 14px;
+}
+.btn.official { border-color: var(--accent, #9ecbff); }
 img { max-width: 100%; height: auto; display: block; margin: 12px auto; }
 table { border-collapse: collapse; width: 100%; margin: 12px 0; }
 td, th { border: 1px solid #3a3a3a; padding: 8px; vertical-align: top; }
@@ -25,43 +56,45 @@ time { color: #ffd27a; white-space: nowrap; }
 </style>
 </head>
 <body>
-<main>
-<p class="meta">KAIJU NO. 8 news · 12/12/2026 UTC · <a href="https://info.kj8-thegame.com/news?language=en">info.kj8-thegame.com</a></p>
+<section class="sheet" id="index">
+<p class="kicker">KAIJU NO. 8 · updated 13/12/2026</p>
+<h1>News</h1>
 <nav aria-label="News"><ol>
-<li><a href="#n-1004185"><span class="type">important</span> LINEUP UPDATE FOR KAIJU NO. 8 THE GAME GACHA &amp; AD WATCH GACHA</a></li>
-<li><a href="#n-1004550"><span class="type">event</span> KAIJU RUSH NOW AVAILABLE!</a></li>
-<li><a href="#n-1004540"><span class="type">gacha</span> SAGAN SHINOMIYA PICKUP GACHA NOW AVAILABLE!</a></li>
-<li><a href="#n-1004530"><span class="type">event</span> TRAINING: ROLE MATERIAL—2X REWARDS CAMPAIGN NOW AVAILABLE!</a></li>
-<li><a href="#n-1004510"><span class="type">update</span> [UPDATED] DATA UPDATE &amp; EVENT PREVIEW</a></li>
-<li><a href="#n-1004525"><span class="type">known issue</span> REGARDING SKILL DESCRIPTION FIX FOR [DAZZLING SPLASH] MINA ASHIRO</a></li>
-<li><a href="#n-1004500"><span class="type">event</span> FIERCE BATTLE AREA (ATTRIBUTE): ICE ADDED!</a></li>
-<li><a href="#n-1004490"><span class="type">event</span> FIERCE BATTLE AREA (LIMITED): SPLENDOR OF FESTIVE SNOW NOW AVAILABLE!</a></li>
-<li><a href="#n-1004480"><span class="type">event</span> SPECIAL EVENT [SANTA CLOZER, DEPLOY!] PART 1 NOW AVAILABLE!</a></li>
-<li><a href="#n-1004470"><span class="type">gacha</span> [LIMITED] ZOEE WANDERFALKE PICKUP GACHA NOW AVAILABLE!</a></li>
-<li><a href="#n-1004460"><span class="type">news</span> UNLOCK POTENTIAL: NEW ELIGIBLE CHARACTER ADDED!</a></li>
-<li><a href="#n-1004450"><span class="type">news</span> MONTHLY ITEMS RESET</a></li>
-<li><a href="#n-1004440"><span class="type">news</span> DEFENSE FORCE PASS NOW AVAILABLE!</a></li>
-<li><a href="#n-1004390"><span class="type">gacha</span> DEFENDER GACHA NOW AVAILABLE!</a></li>
-<li><a href="#n-1004360"><span class="type">event</span> LARGE CONQUEST: LINE-SHATTERING IMPACT NOW AVAILABLE!</a></li>
-<li><a href="#n-1004190"><span class="type">known issue</span> [UPDATED] REGARDING CURRENTLY CONFIRMED ISSUES</a></li>
-<li><a href="#n-1004290"><span class="type">event</span> DIMENSIONAL SWARM DISASTER SEASON 3 NOW AVAILABLE!</a></li>
-<li><a href="#n-1004170"><span class="type">update</span> VERSION 2.3.0 UPDATE NOW LIVE</a></li>
-<li><a href="#n-1003610"><span class="type">news</span> NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</a></li>
-<li><a href="#n-1003600"><span class="type">news</span> NEW TRAININGS: SPIDER-TYPE KAIJU Β &amp; PARAVES-TYPE/CASQUES ADDED!</a></li>
-<li><a href="#n-1003140"><span class="type">news</span> NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</a></li>
-<li><a href="#n-1002734"><span class="type">known issue</span> [UPDATED] [TITLE REVISED] REGARDING PROGRESSION ISSUES ON CERTAIN DEVICES</a></li>
-<li><a href="#n-1002770"><span class="type">news</span> [UPDATED] NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</a></li>
-<li><a href="#n-1002780"><span class="type">gacha</span> [UPDATED] AD WATCH GACHA NOW AVAILABLE!</a></li>
-<li><a href="#n-1000030"><span class="type">important</span> ACCOUNT LINKING RECOMMENDED</a></li>
-<li><a href="#n-1000575"><span class="type">news</span> NEW SHOP ARRIVAL: DEFENSE FORCE SUPPORT SPECIAL PACK!</a></li>
-<li><a href="#n-1000430"><span class="type">news</span> PC (STEAM®) VERSION NOW AVAILABLE!</a></li>
-<li><a href="#n-1000020"><span class="type">important</span> OFFICIAL RELEASE &amp; PRE-REGISTRATION REWARDS</a></li>
-<li><a href="#n-1000100"><span class="type">news</span> RELEASE CELEBRATION ITEMS—VALUE ITEMS NOW ON SALE!</a></li>
+<li><p class="cat">important</p><a class="card" href="#n-1004185" style="border-color:#e53935;background:#e5393533"><span class="title">LINEUP UPDATE FOR KAIJU NO. 8 THE GAME GACHA &amp; AD WATCH GACHA</span><time datetime="2026-10-30T08:00:00Z">30/10/2026 08:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004550" style="border-color:#43a047;background:#43a04733"><span class="title">KAIJU RUSH NOW AVAILABLE!</span><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">gacha</p><a class="card" href="#n-1004540" style="border-color:#8e24aa;background:#8e24aa33"><span class="title">SAGAN SHINOMIYA PICKUP GACHA NOW AVAILABLE!</span><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004530" style="border-color:#43a047;background:#43a04733"><span class="title">TRAINING: ROLE MATERIAL—2X REWARDS CAMPAIGN NOW AVAILABLE!</span><time datetime="2026-12-09T19:00:00Z">09/12/2026 19:00 UTC</time></a></li>
+<li><p class="cat">update</p><a class="card" href="#n-1004510" style="border-color:#1e88e5;background:#1e88e533"><span class="title">[UPDATED] DATA UPDATE &amp; EVENT PREVIEW</span><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">known issue</p><a class="card" href="#n-1004525" style="border-color:#fb8c00;background:#fb8c0033"><span class="title">REGARDING SKILL DESCRIPTION FIX FOR [DAZZLING SPLASH] MINA ASHIRO</span><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004500" style="border-color:#43a047;background:#43a04733"><span class="title">FIERCE BATTLE AREA (ATTRIBUTE): ICE ADDED!</span><time datetime="2026-12-07T03:00:00Z">07/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004490" style="border-color:#43a047;background:#43a04733"><span class="title">FIERCE BATTLE AREA (LIMITED): SPLENDOR OF FESTIVE SNOW NOW AVAILABLE!</span><time datetime="2026-12-04T03:00:00Z">04/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004480" style="border-color:#43a047;background:#43a04733"><span class="title">SPECIAL EVENT [SANTA CLOZER, DEPLOY!] PART 1 NOW AVAILABLE!</span><time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">gacha</p><a class="card" href="#n-1004470" style="border-color:#8e24aa;background:#8e24aa33"><span class="title">[LIMITED] ZOEE WANDERFALKE PICKUP GACHA NOW AVAILABLE!</span><time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1004460" style="border-color:#546e7a;background:#546e7a33"><span class="title">UNLOCK POTENTIAL: NEW ELIGIBLE CHARACTER ADDED!</span><time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1004450" style="border-color:#546e7a;background:#546e7a33"><span class="title">MONTHLY ITEMS RESET</span><time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1004440" style="border-color:#546e7a;background:#546e7a33"><span class="title">DEFENSE FORCE PASS NOW AVAILABLE!</span><time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time></a></li>
+<li><p class="cat">gacha</p><a class="card" href="#n-1004390" style="border-color:#8e24aa;background:#8e24aa33"><span class="title">DEFENDER GACHA NOW AVAILABLE!</span><time datetime="2026-11-22T03:00:00Z">22/11/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004360" style="border-color:#43a047;background:#43a04733"><span class="title">LARGE CONQUEST: LINE-SHATTERING IMPACT NOW AVAILABLE!</span><time datetime="2026-11-18T03:00:00Z">18/11/2026 03:00 UTC</time></a></li>
+<li><p class="cat">known issue</p><a class="card" href="#n-1004190" style="border-color:#fb8c00;background:#fb8c0033"><span class="title">[UPDATED] REGARDING CURRENTLY CONFIRMED ISSUES</span><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></a></li>
+<li><p class="cat">event</p><a class="card" href="#n-1004290" style="border-color:#43a047;background:#43a04733"><span class="title">DIMENSIONAL SWARM DISASTER SEASON 3 NOW AVAILABLE!</span><time datetime="2026-11-13T03:00:00Z">13/11/2026 03:00 UTC</time></a></li>
+<li><p class="cat">update</p><a class="card" href="#n-1004170" style="border-color:#1e88e5;background:#1e88e533"><span class="title">VERSION 2.3.0 UPDATE NOW LIVE</span><time datetime="2026-10-30T08:00:00Z">30/10/2026 08:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1003610" style="border-color:#546e7a;background:#546e7a33"><span class="title">NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</span><time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1003600" style="border-color:#546e7a;background:#546e7a33"><span class="title">NEW TRAININGS: SPIDER-TYPE KAIJU Β &amp; PARAVES-TYPE/CASQUES ADDED!</span><time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1003140" style="border-color:#546e7a;background:#546e7a33"><span class="title">NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</span><time datetime="2026-08-07T03:00:00Z">07/08/2026 03:00 UTC</time></a></li>
+<li><p class="cat">known issue</p><a class="card" href="#n-1002734" style="border-color:#fb8c00;background:#fb8c0033"><span class="title">[UPDATED] [TITLE REVISED] REGARDING PROGRESSION ISSUES ON CERTAIN DEVICES</span><time datetime="2026-07-16T03:00:00Z">16/07/2026 03:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1002770" style="border-color:#546e7a;background:#546e7a33"><span class="title">[UPDATED] NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</span><time datetime="2026-07-17T11:00:00Z">17/07/2026 11:00 UTC</time></a></li>
+<li><p class="cat">gacha</p><a class="card" href="#n-1002780" style="border-color:#8e24aa;background:#8e24aa33"><span class="title">[UPDATED] AD WATCH GACHA NOW AVAILABLE!</span><time datetime="2026-07-31T09:00:00Z">31/07/2026 09:00 UTC</time></a></li>
+<li><p class="cat">important</p><a class="card" href="#n-1000030" style="border-color:#e53935;background:#e5393533"><span class="title">ACCOUNT LINKING RECOMMENDED</span><time datetime="2025-09-02T10:00:00Z">02/09/2025 10:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1000575" style="border-color:#546e7a;background:#546e7a33"><span class="title">NEW SHOP ARRIVAL: DEFENSE FORCE SUPPORT SPECIAL PACK!</span><time datetime="2025-11-11T07:00:00Z">11/11/2025 07:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1000430" style="border-color:#546e7a;background:#546e7a33"><span class="title">PC (STEAM®) VERSION NOW AVAILABLE!</span><time datetime="2025-10-01T03:00:00Z">01/10/2025 03:00 UTC</time></a></li>
+<li><p class="cat">important</p><a class="card" href="#n-1000020" style="border-color:#e53935;background:#e5393533"><span class="title">OFFICIAL RELEASE &amp; PRE-REGISTRATION REWARDS</span><time datetime="2026-08-05T12:00:00Z">05/08/2026 12:00 UTC</time></a></li>
+<li><p class="cat">news</p><a class="card" href="#n-1000100" style="border-color:#546e7a;background:#546e7a33"><span class="title">RELEASE CELEBRATION ITEMS—VALUE ITEMS NOW ON SALE!</span><time datetime="2025-08-31T01:00:00Z">31/08/2025 01:00 UTC</time></a></li>
 </ol></nav>
-<article id="n-1004185" data-type="important" style="border-color:#e53935">
-<p class="meta"><span class="type">important</span> · <time datetime="2026-10-30T08:00:00Z">30/10/2026 08:00 UTC</time></p>
+</section>
+<article class="sheet" id="n-1004185" data-type="important" style="--accent:#e53935">
+<p class="cat">important</p>
 <h1>LINEUP UPDATE FOR KAIJU NO. 8 THE GAME GACHA &amp; AD WATCH GACHA</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004185?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004185?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>Following the data update scheduled for December 17, 2026, select characters and weapons will be added to the lineup of the KAIJU NO. 8 THE GAME Gacha and Ad Watch Gacha.</p>
@@ -117,13 +150,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <ul><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li></ul>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#index">Article index</a><a class="btn" href="#n-1004550">Next article</a></p>
 </article>
-<article id="n-1004550" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004550" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>KAIJU RUSH NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004550?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004550?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004550/35d8e3ba7399e4694cc063cc002ac158.jpg?Expires=1797204615&amp;Signature=KgI2A2fXei3Shu40NYO7GFEYoAybSvjzpVziek0YUftoHG6O5M58zdDFvgWPtv7uCEb5y8MoRdK07fE6p6AJ9t9Tq1SZde-KflCftJzhDE5kHQFk9gdh408ulzOujSVbGWhZmIkyYXRteld3PG13XfUTqkqF5MHxJbH2i~~Rc3a0UzNoHOzud513HXV1tsYE1KZ27UgmpvwVdGRZoRx-L6xBQ81mR~4mV7a7v~xuwM86EgM87n2pVldZN1UMgH7KiVtoO2pDj6cFUlklHBWYgWBFTQXfynIxjEEr-1ItdSOyuIe-NkuR0hnORu5gFuvMbn-NZ11SJnD7RLeB66N0FQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004550/35d8e3ba7399e4694cc063cc002ac158.jpg?Expires=1797206410&amp;Signature=CbdIv51HvxPaq8KC~Dnl9-kQhtRL-yVochxUaxAZ7MxT06MG7jeLPSXS~HzxcGjEToVuf2kWiJVaIsa4f8WTxWPfdL4dcphPsrTa7ILIy243WRHALwwwBpTVSKGFtGAQ-C6KgiumqKKCOdG9SYZ33nGQ~6M~chKxahjkBPsubTzcWZAKFtjcLmuHZ6D5vh~390K2tYVsE9456DsfwZ4mz1hSPB3tV4tx5VItGSkBRDompirRmK0XSVMknZTYOBHQgYZsJ0~MJOfDcxkWBhTM~h7F~HZy0IR-1D3wArOJ9v1N9FadAolIsL7pGKHL7AsgDKjkTCwUwxqNtMRIa5NVxg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Kaiju Rush has come online as of <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time>.</p>
 <p>In Kaiju Rush, you will fight against Kaiju while carrying over elements such as HP and SP from battle to battle.</p>
@@ -157,13 +191,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>Once the event ends, Kaiju Rush rewards will no longer be available (and will not be sent to your Mail). Please remember to claim them within the event period.</li><li>On the Strategy Card selection screen, you can choose to suspend your current Kaiju Rush run, and resume the quest afterward by pressing the &quot;In Progress&quot; button.</li><li>Suspended battle data is held for 12 hours. Please be aware that if this time limit is exceeded, your current quest progress and score will be discarded.</li><li>When the quest ends (whether by clearing or upon defeat), the Rush Score you have earned up to that point will be saved.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004185">Previous article</a><a class="btn" href="#n-1004540">Next article</a></p>
 </article>
-<article id="n-1004540" data-type="gacha" style="border-color:#8e24aa">
-<p class="meta"><span class="type">gacha</span> · <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004540" data-type="gacha" style="--accent:#8e24aa">
+<p class="cat">gacha</p>
 <h1>SAGAN SHINOMIYA PICKUP GACHA NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004540?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004540?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004540/054b704afc2800ea39fe0d7a97b5e551.jpg?Expires=1797204615&amp;Signature=EShD3IkDsKXHLutGo1gs9jgSPwqAHBI8apjfkjUYldlPO-WyWU4g-UBm3UKD0RtEuYEbh5RoT0fG7WVCrRabBX9jQD4CnBD9KQDdvCABIO20x31lP89u70WQzeEsydsTfv2qeOSLbe4ynhtlgtRi3acnM56lFvip2wumEmDM2Alv9KkRKhay9qsaTABqxmyH04EJOZv-0VGgsBUto0cSzbDlkJb2f7OtPjR8-n~cVZx4XgF3WgOEdfuX~f6NQ~Lx1XwTV848jKFZtjN9433ndw-OTaH-c4VS1Cb55h076jtDd2YHZQkQXpdBE~apcWg5sEVYyTE546eWiUV3j2MJOg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004540/054b704afc2800ea39fe0d7a97b5e551.jpg?Expires=1797206410&amp;Signature=G0h5OTQQ8wV1G9FHcm86af00ObCPNwlOg6yqoVaqDiqq725rAI-nvRkoqDP47vHsjhUHdbHsCwcioRuCZYY0BSQpK28bMx0kmBuU73c~bph4WFmbZBllU3o6rBTQ~zM7ngEnS~ZdePiW8ZRXYrRyuhFIcKUd-6578qbgP8IAvu6fnVPo-WPwH5OnrcL4PxSgpPyQuCEv3nhUE5uDTMgoGvYyvLt0NFUkCa4G0XHWV3P95myFwOZ8sXnpGQp~ODnkMfDeykKyduYvWprOh4pHxW3o0TE2l4xIHdofHmYELQjKudaumqFC1jXD5SWlvhbS8ij94I6F6NQ1pw7uDiI2UQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Availability Period</h2>
 <table><tr><td>Gacha Availability Period</td><td><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time> - <time datetime="2026-12-29T02:59:59Z">29/12/2026 02:59 UTC</time></td></tr><tr><td>Pickup Character/Weapon Exchange Period</td><td><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time> - <time datetime="2027-01-05T02:59:59Z">05/01/2027 02:59 UTC</time></td></tr></table>
 <h2>Pickup Gacha Overview</h2>
@@ -207,13 +242,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>For details on appearance rates, please refer to Gacha &gt; Appearance Rates/History &gt; Appearance Rates.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li><li>Pickup characters and weapons may be available again or be on pickup in a future gacha, Shop, etc.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004550">Previous article</a><a class="btn" href="#n-1004530">Next article</a></p>
 </article>
-<article id="n-1004530" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-12-09T19:00:00Z">09/12/2026 19:00 UTC</time></p>
+<article class="sheet" id="n-1004530" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>TRAINING: ROLE MATERIAL—2X REWARDS CAMPAIGN NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004530?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004530?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004530/afad652531e8cd0b8f858e40ac7c82d6.jpg?Expires=1797204622&amp;Signature=IoieLkA1iJHADHtuHa47FXygP5vdga~zJjMMOgt0Ih~esohhuyW3VYp0fybql6-pXRum7tvU2sJjafaEAmhbK-~PUzSxePeJR2LAm8X2SNEUY0gpusA-SEZN-stOjtgPk1kwzB0IMjNOoBpMAtWZ6m8JzR-2fZwbTZ2ep3L7lHS~EFiXbNJ~EwtXH-8D-f6xUpd6op3yjgQFUCRO-hur0PRCjlQdP6T9toHlMvfLQnBx7Lfe9QqYUHgm9YM7uKsoqEQOiURhOFIs6pdjpkAINLBKIaLbbGS9RPsEBRamUqCPgWHVRSEfkh9F9QARaBUdXPLvyzt1JHgv5XfIu6XalA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004530/afad652531e8cd0b8f858e40ac7c82d6.jpg?Expires=1797206414&amp;Signature=FUztmNxIsBvuFR3-vNRARa6B7j9JqFpMkSd2Q4PGI2BMSfyhlb2wsR13QvfjwDbeSjHCzeUORbWAnXBRXu0W1DQ8lnHcLGHByT7E3tAxo6cmTdaJd4pn-5MVKyahJ2~tE-brxoyksuQ8d3bcaFnLz-CTSp~e2MsJ5rPsDhYgsoWDjj~AJMFVkXQiNAJdot~iE~Pe7N1q2U-wDRmUviMpa8MLdo025hv6nlez8Ks05nrjixi3xE22rJIPNOuhiT1xLPMS3KZgKqmLv1tGhwjqyWc3Wl4BzHArCxSjWTmUvJhpbJdbOHHolqsa9vQo9UGGeuSHV2SUqLmke3HLvWAbyA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>The 2x Rewards Campaign for Training: Role Material has come online as of <time datetime="2026-12-09T19:00:00Z">09/12/2026 19:00 UTC</time>.</p>
 <p>Complete the designated Training and enhance your characters more!</p>
@@ -224,13 +260,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>If you clear the designated Training when the daily reset occurs during the battle, it will count against your refreshed attempt limit.<br>*If the event has ended at the daily reset time, the rewards will not be doubled.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004540">Previous article</a><a class="btn" href="#n-1004510">Next article</a></p>
 </article>
-<article id="n-1004510" data-type="update" style="border-color:#1e88e5">
-<p class="meta"><span class="type">update</span> · <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004510" data-type="update" style="--accent:#1e88e5">
+<p class="cat">update</p>
 <h1>[UPDATED] DATA UPDATE &amp; EVENT PREVIEW</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004510?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004510?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004520/bccfc5d435778789a6d694a6aef6cf8d.jpg?Expires=1797204621&amp;Signature=WL2AcO0WWpSd4Q~wiX7e3k9EYgI5k5K1fhejHI~gEhzvNZs1cKqSJ8xx3sol67fkkCt5GjkblAxdFP4e3J7cXVFE2QCL0IsiNMzRNrhMkmquS2KzSSMopWokMnZjhSsNfetcSo7tvxue4fmSvbiO1mjWFwwKsIz-iiwfZjrSbw-uihy-1o1RQNHHpKcQzowZhIdHNcmfNFt7laX0qcXzN0f~H5k4LlDHeArnXxNFL83wna2fYMZMR4ib1Ubxsxbh~-bQaoOg77BIAmHP18n5juWN6hME7Pebbcd5XRWEBoUneyXFtKJrijbgOaOh-M1-z8SvmiW13dUFPnB~QuZWBQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004520/bccfc5d435778789a6d694a6aef6cf8d.jpg?Expires=1797206413&amp;Signature=V6DktRb7fzi~jK~wkUtW0ydAYlfm5i8-5cE8GbgSXE~vDKWupPScIdTOdLVOEgnLTyLGwpnbGAdRhMcRMkjaKn7P2ix5m~YTURTe~KYJt3kzlr-48VZtHhcFGPNNc4qJPom13e05FKkCkzVefriJPp5jDpcEN9okl9SE0a5xKKf4OYYvh1qfoYkpgDbgFyP111ztPUdeFGS9l02Y0Xk85H8sNtUlznl1oEtubOgBnK6zo2TWLhFBgLjw4qbQA2YBYkgW-sAHEQEeyR0T84idKwUP3w1NqdJjqvrhb8FXNANNVSmrui1HN4vjgCsN8VC5W2uKggDRXApuqXLqfwLnsA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>A data update is scheduled for the following time:</p>
 <p><time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
@@ -262,11 +299,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>The date and time of the data update are subject to change. We appreciate your understanding.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004530">Previous article</a><a class="btn" href="#n-1004525">Next article</a></p>
 </article>
-<article id="n-1004525" data-type="known issue" style="border-color:#fb8c00">
-<p class="meta"><span class="type">known issue</span> · <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004525" data-type="known issue" style="--accent:#fb8c00">
+<p class="cat">known issue</p>
 <h1>REGARDING SKILL DESCRIPTION FIX FOR [DAZZLING SPLASH] MINA ASHIRO</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004525?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004525?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>During the data update on <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time>, we revised and standardized the Passive Skill description for the character below to align its wording with similar skills.</p>
@@ -278,13 +316,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>As compensation for this issue, we have sent Dimensional Crystal x150 to your Mail.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004510">Previous article</a><a class="btn" href="#n-1004500">Next article</a></p>
 </article>
-<article id="n-1004500" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-12-07T03:00:00Z">07/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004500" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>FIERCE BATTLE AREA (ATTRIBUTE): ICE ADDED!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004500?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004500?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004500/41902813716042ff779b4b5d8cf770c7.jpg?Expires=1797204627&amp;Signature=M7sJo36B7cvKWAHUWyDrjac5l29d5GHxQRzmheOxEqC4QVICnGxCOcF~wyb9ihhpFbVXkPM4rXFhVjlcEQ18KMJzEd-~VDJhGBxbbJfYXaaNR8uhgf11ilr0hjCI1GFfLa5Ml5VCv5-XSK0x0r-QA9PB67C~osl6gl5XNyd9uHoMECQ1XtukDFttzS-xbU2zZjUPxSDuQyWcJJTw-h5nJnParGyE8yY~PNI7lJNNBbakBShyBY1SXwHJVe5GDligtYYEMTNcVptA-sQvkFsQTV1fC4B9CrpSUW-EN0HHenol3ldM372YvWBC2M2OmZZ432e-FMFU~ncvNBYRUhHcJw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004500/41902813716042ff779b4b5d8cf770c7.jpg?Expires=1797206417&amp;Signature=W7GooFd6HhNOKh1nJIuKqfkuUa0saPzhYUXNHpNY-djVOT~Eob7wFzFDRtBb7m1e4biYx0KZIQPQjkgYTf1Jfx5VvpeQWqkFzj4iFVD3-tthMuG~ImYxh2MleqbFnC-ejelNn-itXN-hFbaiHdgwMjOykB4TMC439JU7bSD6XY~33LkfKE-cfCuNNPZElnua-xLw8nduUatpXd7~zItbcsnylYXFTfTqHOdeF0M9otAS7UjGkqQ5ODNEEEtZEl5wMzoQ23n~PLD~2C~2tjNukSeT9xdwIsGOW2RtvSrOTOwZ~MHoHQU7P00CEjDzQvJ7C30HO5rnkEyS-BZP2xu1tw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Fierce Battle Area (Attribute) Ice has been added as of <time datetime="2026-12-07T03:00:00Z">07/12/2026 03:00 UTC</time>.</p>
 <p>Fierce Battle Area features battle content where you can go up against powerful Kaiju.</p>
@@ -306,13 +345,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004525">Previous article</a><a class="btn" href="#n-1004490">Next article</a></p>
 </article>
-<article id="n-1004490" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-12-04T03:00:00Z">04/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004490" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>FIERCE BATTLE AREA (LIMITED): SPLENDOR OF FESTIVE SNOW NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004490?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004490?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004490/41902813716042ff779b4b5d8cf770c7.jpg?Expires=1797204626&amp;Signature=Ch7O-BOLDfwiUIah6c7xd9~1ny0Xy78bM1dS1MkGRJsZD~QJHd-ZLJUk0rUlA4rIO53-0EiSz38MYTD92nNcqKiKZIP0QhHZrHSVOXOG5jStENqYYxTg3AM7VHKH3yK0ueYfjLV3NqoCvaYmdt2BgNAPNDobu9953sXa2SfAh36NI6JgYzXZ3KUWszp1E9jPxRpHwDVnsAat6slgDpx6zw-RrOY2DRcCjvIOb3bz2opvfz7MAKpB1eXz3KT-NUMoGY5q0UjxwK8p3T4IdUgs8N0Vv4aS-bWuAqHfVsM8FxsZmY9eo7ch1UI7RgspW2B2a27NcxgTeL9zwL4tKbHY0g__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004490/41902813716042ff779b4b5d8cf770c7.jpg?Expires=1797206418&amp;Signature=I7hp5gKG3e~~U4YGN33jb~Iyr7qNwMD93pODihEXzLqo3ZfdLFkFGIDqOXbTrx-t11NGsJmyunJyL7Ksqps37ZZqhqn4dhKiq3SPwgYuh49wGxRffovi26NTlNEfBBz9~rS2KtwqypRDJuEaLAaRmuEb8GrnsbZ8lgc2dfjiIOdi94Y9ZFwaUBUC7ifdATyOWQ5swMi8hYwf9GMkhUn02xwhj~2WHJMZ7BPupIGogWt85EDpjwHnVXmrUVX3IwkkLljII6LCLbP01GBw4Zr~aTcPiouZna0LBls3PHdrR8WkOJeQGjUAzR8Q8kWS7MDZZ5E3Opp6yposzLLjBhqgxg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Fierce Battle Area (Limited): Splendor of Festive Snow has come online as of <time datetime="2026-12-04T03:00:00Z">04/12/2026 03:00 UTC</time>.</p>
 <p>Unlike Fierce Battle Area (Permanent), Fierce Battle Area (Limited) is a limited-time event that comes with its own unique stage effects.</p>
@@ -335,13 +375,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>Once the event ends, Fierce Battle Area (Limited) rewards will no longer be available (and will not be sent to your Mail). Please remember to claim them within the event period.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004500">Previous article</a><a class="btn" href="#n-1004480">Next article</a></p>
 </article>
-<article id="n-1004480" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004480" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>SPECIAL EVENT [SANTA CLOZER, DEPLOY!] PART 1 NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004480?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004480?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004480/08d64ef34d15509decef4023e92ca26b.jpg?Expires=1797204627&amp;Signature=MLf8ZWuPKkhdB-tgTBatjECnj3X5nbQE-NizcgcIIRwg1P5ILjVmrmMQKuBlWRTtRuAjuukEO0EB1SwTsBowwEmlH8BpT54IzhmLvOO7fienCNSNbNeM585QybeMafllkh9TgE~J32Nfo0SBwoyoG0xDS50tM1eT-GW5f5c74gvLKxGovTYh2M26d11Ax4vCEgKYN7r-NVKBtpVS4ylOZv9U3-MMkEVCPUIV0vudadAPw7TrOnmbKbb4FGI54J013OYTnURsVHhUyhZjLjLJmf~CpCgq94DhD7Atmh2LzE1efyfBbEVYUTxiC~UhKBvCGngvAufy0Bh4X010evWlcA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004480/08d64ef34d15509decef4023e92ca26b.jpg?Expires=1797206417&amp;Signature=RHnnOGmJXlwULZSdOTpR14kyOqK6HnEHroXCwNaTqlfSNh12y8XSa8bwVYbmrx-xSfs5j4Aa4po4vZD5TqRQVbYi7Hex9F5ZlafGdTwn0cWqszrGcj-JBIDwdvXZpfSpdZnVazZf98mnleRr935qGsjV-cgHkkM~pmSR5mDft~KzGwuxGfOtibI1JjEq5EdyxIqof3tKE0RAXH2Q-nY9DpuS9oKiFlMxu387sMfCiVaGTh0PzrAclgGjALuhlstjEFI1uIhCeGd9ncGUdfhOi9kMJKtKJv95wNx7AtjaJxObHRMD0o19kCsHiIfv7lSpkuIGaLSsbbgBpmmPbiqkaw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Special Event Now Available</h2>
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>Special Event [Santa CLOZER, Deploy!] Part 1 is now available as of <time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time>.</p>
@@ -387,13 +428,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>The date and time of the data update are subject to change. We appreciate your understanding.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004490">Previous article</a><a class="btn" href="#n-1004470">Next article</a></p>
 </article>
-<article id="n-1004470" data-type="gacha" style="border-color:#8e24aa">
-<p class="meta"><span class="type">gacha</span> · <time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004470" data-type="gacha" style="--accent:#8e24aa">
+<p class="cat">gacha</p>
 <h1>[LIMITED] ZOEE WANDERFALKE PICKUP GACHA NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004470?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004470?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004470/34a5898b175717b1970ceee13997a6c6.jpg?Expires=1797204632&amp;Signature=JMnYxL7wmy6v7PdEzQt7CV1g-d4QQuuGeR7-jXbTAHEmYcaeVpD8LKMmtFivMWnx9J4LnZdQVPhVLK1bJEmZcc3f4pOw96I3R6xl4DvRY5Co8F~H4-ROpf963NCX0pz9lAW-XVPpFke~NafXYaOeqlOwz1iqMtvxGQjXeZlLMO6cSwDSBEI9CUOacF2Mo9uSp5~-aXB4zlO52tVX7hkcP8bg7b~EVWUwvldrW0J~zOGl8EaU6LegA8WC7DNaosQq1XohhcOS9mo8t4E9G9clR0ESb9H6LaeQxqb0IddtcfxLmQDvYqcdGiWwVRCws~DTpAC5ad3imQizJcO1yfp0ag__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004470/34a5898b175717b1970ceee13997a6c6.jpg?Expires=1797206421&amp;Signature=btpibfSCYYt8MfoQ-NPbzgWPygiJhltYa~53RJYpAyGVkHMS-J0u40r8VKVL-ASrCDctZtiQ70qnmKoKetu9XF20JZsGDSbSOHAav~SWZWpKY~BAGjgAflmCXvhm~WmgJy2Bt1vr7hPg22OKQBlQtD83R~06HY7G3n5WGkwmTshI5iTF8nHojHhM7dWxGuveqwRpx03fcYM4rT~cR0H9yq9-gTsv9VOD8RFKOmWYa7loNujdCbsamByQv~JYNGMM5l5feyexORs6OOwjRqODuBLADqyooiOhzfFVAlxjvjZSnqrYzJjO3APUElC7vUCe86MFZfaemX4JXBymFu4qgw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Availability Period</h2>
 <table><tr><td>Gacha Availability Period</td><td><time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time> - <time datetime="2026-12-23T02:59:59Z">23/12/2026 02:59 UTC</time></td></tr><tr><td>Pickup Character/Weapon Exchange Period</td><td><time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time> - <time datetime="2026-12-30T02:59:59Z">30/12/2026 02:59 UTC</time></td></tr></table>
 <h2>Pickup Gacha Overview</h2>
@@ -439,13 +481,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>For details on appearance rates, please refer to Gacha &gt; Appearance Rates/History &gt; Appearance Rates.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li><li>Pickup characters and weapons may be available again or be on pickup in a future gacha, Shop, etc.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004480">Previous article</a><a class="btn" href="#n-1004460">Next article</a></p>
 </article>
-<article id="n-1004460" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004460" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>UNLOCK POTENTIAL: NEW ELIGIBLE CHARACTER ADDED!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004460?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004460?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004460/3ec556216afbf8b1556e33ace1a5b6ff.jpg?Expires=1797204632&amp;Signature=mX25yUdpI6Il0IaQhimh0o7T8ObD27BmtdEBE40TOKlINYy0lt3g3aHa2lMOyP5DI2Zs4C9OoosegyXNVG400qjP7bLHeedJ6Qf8iDo04mBE7PClS5n-8iVElgZvjzXtRebBXgHSetHzhf0jgCXUAHiB7UKr3ebtMpqXJzscXN9H9X6WfTlpV2nQrhT9LAZL4GAHjsNsbP5RNYPV3JdhQ6KxZIiue1rBDN~30hRIPvpKDagUhoBR8uUOjFgzsQTThwh4e5FSnBbeK0prcBrLbBgI7osw2RYZ1Zv0ij9U3TDfvy49qyMcOg9XyMAjjJaYf69s7WpWL-t7AtzSFn31~Q__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004460/3ec556216afbf8b1556e33ace1a5b6ff.jpg?Expires=1797206422&amp;Signature=AcrtB64liOS-9~~9McbTpLbLowDEBD7ynHKozcX~lLxfFixqmRV7iW2EeFIOflZODsoAJKoZ9kWR4rs-YT5pWOMoFnABZHWVJ4BiLUGl5v-h9Octj2su3wiS5P-J3A2x-B6T7Es~G7L2SCxkQqBelqTljymDonyvK8~DdTfZhgT3bbGi0p1dgGpv7NKAi0CdwceWwzPZXfZBAwhRCT4OcaEB60-Vhqs9wP67C0hUe466wbmq0OYHBQSpuaHPhvCHp~Ayifu6LgjOC8ETij0CrXNBPlhtBt1HIzpN5zou3l6fmPmSvarD9msNOQ3qM8dmWDQENEWy6uxHOivQhOyH2w__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>New Eligible Character</h2>
 <p>Starting <time datetime="2026-12-01T03:00:00Z">01/12/2026 03:00 UTC</time>, the following character is eligible for Unlock Potential:</p>
 <ul><li>★5 [United Front] Soshiro Hoshina</li></ul>
@@ -455,11 +498,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004470">Previous article</a><a class="btn" href="#n-1004450">Next article</a></p>
 </article>
-<article id="n-1004450" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time></p>
+<article class="sheet" id="n-1004450" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>MONTHLY ITEMS RESET</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004450?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004450?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>Monthly available items have been reset as of <time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time>.</p>
@@ -517,13 +561,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・Charged Crystal II</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004460">Previous article</a><a class="btn" href="#n-1004440">Next article</a></p>
 </article>
-<article id="n-1004440" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time></p>
+<article class="sheet" id="n-1004440" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>DEFENSE FORCE PASS NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004440?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004440?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004440/ce8ba5604c67058a054238c8ac023002.jpg?Expires=1797204636&amp;Signature=KV9OtdjpWqvinn5mctsfTI3mMuFqBdcKzdeqkL03k4B5L7VSMe7m7psZQ-qTI3flLhQON65-~BA2uX~jkrr-LmOQGv-hSYX0HEZENJ08BQKhEYwicZAg-QUBEbhlOaFknciQKvIn6ax9-UWsVk5dHBfFkklgVTNTMre5aZt5LvcwyycURiK78ZHZr5Nsxt3cx7tgw3kMR3BCRg5jB0qJ29Nr3QyL13jLf3x7uPIWDCYkWvr8xEcCNWfIyltwQkSOhMv3nBJM2UkOJToCSikNVPVWAeTUFQE5Z0S72nRJYF5b-RXOH4oXCDL6U-uxxrcvxO15Htlykv-cMPAqBawtrQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004440/ce8ba5604c67058a054238c8ac023002.jpg?Expires=1797206425&amp;Signature=DvFrnnyXE0FDWOIkDW9MiUi9qUzRTXl7rBZ66diyzZLCpAvfiiSfverqQ9DmYcdORakvbZiTe5QQuwDr9t~~Z1aK~BFfj3fcTWW6nDFimw6Jd6WP0isT4duYr5KgqXN4IzUsHyevW-HD7n8w8DW3nJSe6gV3MtJ54i~ppjrQrJlsSXP3wxqAThCXppZ0lMSdRLr67LX6lll4kXqCXx359szqsQyd8k5vk~agIHjkP4GEjzvcHYpMXXaihOce0shNeQbk6EKm8J4ap64k5D1P-hCpRUoKXsQA4-kRfG6xxdX2tEoDodjDhhlfkr15YbYDxAilnotthKH1IEkiTmJd3Q__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Availability Period</h2>
 <p><time datetime="2026-11-30T19:00:00Z">30/11/2026 19:00 UTC</time> - <time datetime="2026-12-31T18:59:59Z">31/12/2026 18:59 UTC</time></p>
 <h2>Overview</h2>
@@ -651,13 +696,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>Due to the nature of the product, returns and exchanges are not accepted.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li><li>Premium Pass and Deluxe Pass purchases close 1 hour before Defense Force Pass ends.</li><li>Unclaimed rewards when the period ends will be delivered to Mail (Home screen &gt; Mail). Please also note that unclaimed rewards will be removed when they expire.</li><li>Defense Force Pass rewards can be claimed on a different device that is linked to the same account.</li><li>If player data has been deleted, Defense Force Pass rewards cannot be claimed even if a new account has been created on the same device.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004450">Previous article</a><a class="btn" href="#n-1004390">Next article</a></p>
 </article>
-<article id="n-1004390" data-type="gacha" style="border-color:#8e24aa">
-<p class="meta"><span class="type">gacha</span> · <time datetime="2026-11-22T03:00:00Z">22/11/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004390" data-type="gacha" style="--accent:#8e24aa">
+<p class="cat">gacha</p>
 <h1>DEFENDER GACHA NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004390?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004390?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004390/6578f592c40aa20d232feffc4da2b9ef.jpg?Expires=1797204636&amp;Signature=huizRpzadIWaDNpXLMRv6cUmywmzDimPu6fxnL97HSN4PmiD6NQhgToYqF08AXiHfFZmwJHgTVoGf79ekYwNKK5pFUZtUFOQg9VPMNmG0GrLgNfSMHydwAOr~-IiVySDzrGR0eITzhBaKM6X--aNHcCdirnNaL-DfjkqBfFC-GhvtEHAf423CS2EuiGBPaDExxNcO3Uh2FCDk04ktL~zu-j53xI9m~WXaNIcAZCEXLZlAe1CFBIJU9751wnImsod01sCYy-sD4R1LRQr1Z5BvPP83rjaDytr9oeuyp19X~7ZhRjAodpb0DgZ3VS0W3WwIl2Q~iGk3nKVL9ins84GoA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004390/6578f592c40aa20d232feffc4da2b9ef.jpg?Expires=1797206425&amp;Signature=UyFcOHnuO-syVHW-ekjxE1fo~f-nt6j26mgWF-rgGLmXT3TFFLkmGHYSs2bsZaWrjz9vVF~q-QwnKX-3EmZzsXpRrWoQ2U6A-oa33ChywPfdpikO9J1Kd2iG7peV4-qcgW8FbX0qg4C1kRmnYtsRta6y7aZrllhiFRlo38pl3Wiy5Regjxggl8BGxyCEUSYYHrGcysmgdPR-eEbRc~V59TMN6ysEizHsPldQ4hUTSx~8pBV7QDllccn5gUsGVZ~iZcR5trrpbUxFFgRQYiOK5nJceUVw74U7NDN75n9kpOAkMI0FWKvYJVejbWe-1C4depDNqV5KsXg~u42cS906kw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Availability Period</h2>
 <table><tr><td>Gacha Availability Period</td><td><time datetime="2026-11-22T03:00:00Z">22/11/2026 03:00 UTC</time> - <time datetime="2026-12-08T02:59:59Z">08/12/2026 02:59 UTC</time></td></tr><tr><td>Eligible Character/Weapon Exchange Period</td><td><time datetime="2026-11-22T03:00:00Z">22/11/2026 03:00 UTC</time> - <time datetime="2026-12-15T02:59:59Z">15/12/2026 02:59 UTC</time></td></tr></table>
 <h2>Gacha Overview</h2>
@@ -711,13 +757,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <ul><li>For details on appearance rates, please refer to Gacha &gt; Appearance Rates/History &gt; Appearance Rates.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li><li>The ★5 characters and weapons featured in this gacha may be available again or be on pickup in a future gacha, Shop, etc.</li></ul>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004440">Previous article</a><a class="btn" href="#n-1004360">Next article</a></p>
 </article>
-<article id="n-1004360" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-11-18T03:00:00Z">18/11/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004360" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>LARGE CONQUEST: LINE-SHATTERING IMPACT NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004360?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004360?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004360/3e3d102bdfe2479014d5f6df6d284648.jpg?Expires=1797204636&amp;Signature=Ny19aYkrZ4NfKqUAKwh7Cn-TXSLHDpZIPsU5xMDrmsurnJeW1RzaRI1gBOtl3qmsIYxk7Yicg0bdG7TbWgF7Ku5yFCtukyq583f1oE8JvZNydV3AdHfE5GfIFjqH3wMXP-r7MM~fHNNn7XEnKmCr9fZ67GhAfp~KIgYB4p3vMTwlfUWLQz7sHuu2svRWxfTgeVz8cqXT7wmw98rBUpp~TbJB3M7STpngzwtGBlKstM6jxH-hoS0uBltyGItdmiw-mIqC1caV8Wfrlq1RWyhD3iN47pMVXkVXaFP3T8fqwEYKjSUlv-AmoAkVVhcOQMl-YV4miR5uyvly4h9hu68Xbw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004360/3e3d102bdfe2479014d5f6df6d284648.jpg?Expires=1797206425&amp;Signature=QL5u9ZREMGz0GRgsIUl9w1jF85y0VcV7gIh3cEwDbb39Pw5BOgOjA6wG1Ys95HHxbGycrYuOyr1JY-foREHi6aWJwMB3Wq88F63~lXpL3tjoJ~bsJU7qKwU4a5V5hldN8QMMrYEsJoPjhZxFlXEx4UO2Ny2cvq-rsFcTgPERpu6eMpBZuSPbB7oR65nVK6IiOxGTu2u3TcKY-RDU7RWAFXdOarBv1P5t2Twv4~R83LuVQquugUiJGSjlJhRN0V7pHf1Ud3y3X4uerUIRMR56h1JvTNe1fP9tDJoovUCEO0y2TPd71GPIvUvZqvxSDtj2t9kHAqLx5lI8PbQe3OYEjA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Large Conquest: Line-Shattering Impact has come online as of <time datetime="2026-11-18T03:00:00Z">18/11/2026 03:00 UTC</time>.</p>
 <p>Large Conquest is a battle event where you fight against continuously appearing Kaiju.</p>
@@ -737,11 +784,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>Once the event ends, Large Conquest rewards will no longer be available (and will not be sent to your Mail). Please remember to claim them within the event period.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004390">Previous article</a><a class="btn" href="#n-1004190">Next article</a></p>
 </article>
-<article id="n-1004190" data-type="known issue" style="border-color:#fb8c00">
-<p class="meta"><span class="type">known issue</span> · <time datetime="2026-12-10T03:00:00Z">10/12/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004190" data-type="known issue" style="--accent:#fb8c00">
+<p class="cat">known issue</p>
 <h1>[UPDATED] REGARDING CURRENTLY CONFIRMED ISSUES</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004190?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004190?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>We would like to inform you of the issues we have currently confirmed.</p>
@@ -787,13 +835,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>*If you encounter this issue, you can claim the reward by using the &quot;Claim All&quot; button.</p>
 <p>・In-game announcements may not display on some devices.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004360">Previous article</a><a class="btn" href="#n-1004290">Next article</a></p>
 </article>
-<article id="n-1004290" data-type="event" style="border-color:#43a047">
-<p class="meta"><span class="type">event</span> · <time datetime="2026-11-13T03:00:00Z">13/11/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1004290" data-type="event" style="--accent:#43a047">
+<p class="cat">event</p>
 <h1>DIMENSIONAL SWARM DISASTER SEASON 3 NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004290?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004290?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004290/06937205c743f4324e05bd75284f9816.jpg?Expires=1797204642&amp;Signature=PTbAJfGluSa1wmsrL-zgX~dF2qFYid962HH-oVdJOEVq0xNx5So8kAG~OTKvJMEezuYF4zbAu3eJXudtmSYP1w96Nfp2I6fFrTBmb6q1jbe93noBxt4g7ySRhWZvqio~ztREBLql8rX686EKXmuLX7~ad6DWV4iLV1zxumbXGyFo3pT9gai4aqhH3vfcSvcKyL2Rl28b~GmYLFnbYgoa5WUcSC7X-u9yDF2McJaYq0uwS7Kwc3gZI7T5N6OkZ6EHRh96ON7-MttzhEjzIjYZGASn7QxaCXO-5GlRfxguWnmILBtN6TZTdUd39RGxieRziUHGx2RbOXfeaWl1ItyimQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004290/06937205c743f4324e05bd75284f9816.jpg?Expires=1797206432&amp;Signature=C64xDNvMzLXS2xYMj5U3Dvq~rc2-8KFYelUNdVFCV6CRSGcIseZtYiwI5QJc3xZkDFXS5Br0utM22z87WmaCP-eKItCL7srmwkk4HnnDTQ47INdfqqOecBl2RXUm1eglmvYUW7NPKSvRMyPk5aqZ-dIaawZJfIHB9mb4AO~f7Bebowx3fhgrqBhplM3fVlnGO8-QZEgECy4M7RVMOCykLHMTpBPh05jmKP0rndOKfipnwtNuzqfzcWmw8lIXhmv5nKq~zwDC-3eLCnc3USdqA051qrgBjQBeNFT4jlCK61wHao3imPNLiMPWnCLKRtqLMoLtE3O7CADoZxInh6rETA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Dimensional Swarm Disaster Season 3 has come online as of <time datetime="2026-11-13T03:00:00Z">13/11/2026 03:00 UTC</time>.</p>
 <p>Dimensional Swarm Disaster is a high-difficulty, seasonal battle event where you can gather Support Effects to power up your squad.</p>
@@ -860,13 +909,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>Once the claim period ends, Mission rewards will no longer be available (and will not be sent to your Mail). Please remember to claim them within the event period.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1004190">Previous article</a><a class="btn" href="#n-1004170">Next article</a></p>
 </article>
-<article id="n-1004170" data-type="update" style="border-color:#1e88e5">
-<p class="meta"><span class="type">update</span> · <time datetime="2026-10-30T08:00:00Z">30/10/2026 08:00 UTC</time></p>
+<article class="sheet" id="n-1004170" data-type="update" style="--accent:#1e88e5">
+<p class="cat">update</p>
 <h1>VERSION 2.3.0 UPDATE NOW LIVE</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1004170?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1004170?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1004180/6f41140cdbd519344c7d83a691478758.jpg?Expires=1797204642&amp;Signature=nUM9moTpZyPFCLOMOvNxsYy~2RGWTjmggJ3mvav7i9BC5WpV3g4n4C1V5-vBZvGG370~KG1AlC6Vg~kX1JvpzD81CQmANiRh7hYOySrVK~iJaOFsD9AXzc~UfUemyFrPh8IUKOx-0Ckrg8lHh5ZwsvIX~SI95OFMyKf39s58OG~K0zh6IvBwvc6GNCIOHE3AStXuFYC6cNVjdaAhgohAeaCXIPEHVKsVs~e77WBFnw4rbgIkZGGR9HYX1jKih0XJRIqwcqBVQcVCTi022s-klP4dXtPrS3LQCopiIlc5yDG~8yaqo7tNWMRdUupacUnyr1hntIruShdW5jun1Y5Nxw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1004180/6f41140cdbd519344c7d83a691478758.jpg?Expires=1797206431&amp;Signature=AYoJp7g0yichwcoI~8p8Nlo0CLhTTgLAT9kG5SIHy73tcL2PiTb~mGiwvskz~TbO4zBxD7unuYBvSdHfS6WNgGd5q7q4AfGglTPVZIqQnk3V7yawP-FDk~BmZG8A6MkN3tjJ9mPt18-HVTSDAGu8cxkVoUiodrpD-9LUsYZ0hw94NjLn8qDtQaNKR3Cyc52Jt5nTYJvP7PdZmk2BTKkuYehU4pNzzmaVVMJqlv3N2PMEqfNph91zkt05fZgSU843cGiqGQZl-MfkOInsGF-2jjid1JssNK1D8jCPHRZp4umKH7d93RYC8kv4xD-Op-CfXHv98Gog9Jztomjm3mKkRg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>Maintenance has been completed. The Version 2.3.0 update is now available.</p>
@@ -922,13 +972,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>We appreciate your cooperation as we continue to work on improving our services.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004290">Previous article</a><a class="btn" href="#n-1003610">Next article</a></p>
 </article>
-<article id="n-1003610" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1003610" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1003610?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1003610?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1003610/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797204646&amp;Signature=R-g8k-0hyCVTI1fJea1V53t3TNy0BuQdQ-Y29ve65DsMthieCPMFsAHxcJkn53isf~-L5yQs-LJk8B3-6J8ZVe-d6FkuammYvXK30pfhaLySjvsHoBOBXET3Ihl3OWl7O6tK41EhGdza~VDrZizjuvk1HGxyqoY6gz-xl~sr-szi-z6AagbmMekrJAJMsABsiZ8VyILWUOTQeg8IDOQtYNPaIheeVzLKJ3tElsnyxJhbjpVlxPeWAWd08jzdLIM0aKUwcirjaJQT720BUlsghb~khRvyysPbHJbGm2nGJS7JIMKt0HcGCyrgzsx2ZkI62WzBjRoMByCZxNwq0tqznw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1003610/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797206436&amp;Signature=CwqNy4DT2e5lH9pVe1xh8LNvbZSa9acXd7nCdPNStWZW-z3cgOvVOondbm9kZ7Qys6Lo6bDhJ4ziCG~3ndxfGcLCTDWJ-SyEZuhm~RmtxlRcEAeUbi1-iVFO3pJZlJAFb6WxcO7xYsx0e25FQ1Q2rLmr69UKAn5RIyTeLh24T5ehU~rZK77hSSCKS29pKGGr-1fwDvriABVuRy-I-ZSt0ZeWn4CdSMzNyZIdL6SZbOFWtmPTPdm91zMT4pKpq3bObhPT~qwDQjpv-DEZKZelQ5ZQtXhTUcHVLuggvuH5UV8IXKNYPjCa1idDajcUFeEkcnAXImrmQCZb6tz97fQYuQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>As of <time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time>, new packs are now available for purchase for players who meet specific conditions!</p>
 <h3>48h Limited Day 7 / Day 30 Login Packs</h3>
@@ -973,13 +1024,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・If items you have met the conditions for are not displaying, try returning to the Home screen after a while or logging in again.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1004170">Previous article</a><a class="btn" href="#n-1003600">Next article</a></p>
 </article>
-<article id="n-1003600" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1003600" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>NEW TRAININGS: SPIDER-TYPE KAIJU Β &amp; PARAVES-TYPE/CASQUES ADDED!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1003600?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1003600?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1003600/fe502cf6edb299d2ee85bbb07c62a979.jpg?Expires=1797204646&amp;Signature=OgY4VzXFUSLdQca36~~jf7l-4FGK~kQhzcInO76t5HtwQ0fNQF5jQGRWR9SRckFWpW-gcBK2uF2LQJrOaI7K1VV88ompONTwrVj6uuB~E1OL55aLSpNn6MkluIRdnFAenKpP5TprKW5zRXpZvb3-HyMgPuL6MXgVEMtjC-gnXEtFLDNlnXsqNbe-FWTD1TR7-gN50EYeGe6mMajyu3yTLt4kaOkZGZQenBKgbe6YCo31Cqluk0HmGOyPhAAhc8u7vd40vA16tcJEVp3lHG3M3GmlgaOt8qplVgIFiipEi6ywzeBOpo8D0PSv~TVKrct43u8AoDbgOk2tmx9JGzKTag__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1003600/fe502cf6edb299d2ee85bbb07c62a979.jpg?Expires=1797206436&amp;Signature=CE9YlW0~6B9o0UKWZbIMQt3GRtyuykkPvWedAJgI22XGfe44oZcXoqlG3NWYRV1pdZvcBFnU3Y2dshUtECYQ-3wRcH80GLqoZSIQgm~UGINnjOYyhxa1Q55cTdfIE2dGPrnb43BDp5PZomqqjwbTX2XvTox9hsjsvOiJaF4cWJIRL32k-MV~IdwpvYnvFoZzCZT6DFw58Df56OwEvruG-YZLojo2y0spk~-LHVjiY7OUTlkUaz1GF5AkA9KI5cfnO4w5pOCcNQcrhR1EKYUa1N8lpsEIaekWa4RbqXfE~-7z00VMzWBiRDcMZgGCosbx8VBcfWFXYnx8L2HVuX1JpA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>New Trainings and Uniparts suitable for Attackers are now available starting <time datetime="2026-09-01T03:00:00Z">01/09/2026 03:00 UTC</time>!</p>
 <h2>Overview</h2>
@@ -999,13 +1051,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・The content is subject to change without prior notice.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1003610">Previous article</a><a class="btn" href="#n-1003140">Next article</a></p>
 </article>
-<article id="n-1003140" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-08-07T03:00:00Z">07/08/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1003140" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1003140?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1003140?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1003140/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797204646&amp;Signature=GOHanVRwc3PqxP3QXhLmnAJ6lr2UWwawUDb~MKvqWhecL-QDdnpe9tLUjSOgNFpZ1YS6a3FsugejF41FwPNfvu6fzfDlyqeoduA8pxw-NNa3HU-~WTjhrz6JXh0uJeXzLl~zbB-3WQo7PEENKqAlVqe2KWvNXPe~IkTgH-7bLuESDPy7GK~yrpaRYb21GlMRbVNI2sXzxXJdQ36mIIBR-sO5Qs99MaX3~w9RrGFrmSoIh6Km3ekHp6iZAgjI8xm5dBvLbxDf0ROm~4LceatRe-Rc4XUY1FycTgwGA1HzsuQF-a-vjIPskeMLg2XduFgK87n8IaYU2BkFvMxo21NiMw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1003140/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797206435&amp;Signature=WJld6XAVKU--nsdH1IM1qmdEWSSYl34AYkM52ct~ik3H3Gjwm-2oIVCvaBHG5LMYP9mmCo7Wp4Oc7sIlK417lC1F5H7kM7bezG6glwgnvgCD4lAdKZM8Q3C5a0yE5S1xaJO8n8X04qEEMXUsaE4EJ6jQVUbe4XV4WCas6mqzpST4pcJFGFpSF6XyLz4uyJOAZXfjHiaVzYw0YZBgjFny5REAohxU85I3Czq3WoMVXhd4bx37OAWbO2R90GD9TXZ79IViJ0vaybomgcsk2gUAPwKyvqJeNovErZLX-N5QrdgIoLe11dHY5DuAaRaicRdkZUzApwyoH4xxfzZDvXK1Qg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>As of <time datetime="2026-08-07T03:00:00Z">07/08/2026 03:00 UTC</time>, new packs are now available for purchase for players who meet specific conditions!</p>
 <h3>48h Limited Memories Clear Pack</h3>
@@ -1059,11 +1112,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・If items you have met the conditions for are not displaying, try returning to the Home screen after a while or logging in again.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1003600">Previous article</a><a class="btn" href="#n-1002734">Next article</a></p>
 </article>
-<article id="n-1002734" data-type="known issue" style="border-color:#fb8c00">
-<p class="meta"><span class="type">known issue</span> · <time datetime="2026-07-16T03:00:00Z">16/07/2026 03:00 UTC</time></p>
+<article class="sheet" id="n-1002734" data-type="known issue" style="--accent:#fb8c00">
+<p class="cat">known issue</p>
 <h1>[UPDATED] [TITLE REVISED] REGARDING PROGRESSION ISSUES ON CERTAIN DEVICES</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1002734?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1002734?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Updated <time datetime="2026-07-16T03:00:00Z">16/07/2026 03:00 UTC</time></p>
 <p>In addition to the previously reported issue concerning the Main Story, we have confirmed that players on certain devices may experience progression issues or unexpected game closures due to high memory usage across other content.</p>
@@ -1081,13 +1135,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>We will update this announcement once the fix is complete.</p>
 <p>We sincerely apologize for any inconvenience.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1003140">Previous article</a><a class="btn" href="#n-1002770">Next article</a></p>
 </article>
-<article id="n-1002770" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2026-07-17T11:00:00Z">17/07/2026 11:00 UTC</time></p>
+<article class="sheet" id="n-1002770" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>[UPDATED] NEW PACKS AVAILABLE UPON MEETING CONDITIONS!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1002770?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1002770?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1002771/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797204650&amp;Signature=j8qJCgU443jalpjGOPoMjZPCvs0rPv1oYEe2KHXm~w0aCrNVXG5jyhc~sY1qNHueqB-g8H0-nzt7GSEZ4YRHigjOTcJL5M1juV2vEAHCF8GP~K32WVRfmFXvFLAa7cWtc4HoHCgZvqC6xKHouG1z5VfiV9l7d9bUNE97BBnzjJppu3N8ys-Xm91M~tnURz-vmBpG9OUE8qZDbV97ms7wcRivY~aohu5x2EfGsWsQaE~rGLgAJshEbzsXkh4KNvaZeRgcFadmpta17R~a~Wnyr~ksLzgEcl74qCvc4IenbYzyljRx-OhBd34uLU32A07hCGYF9bHvFoTQsgsLVaSnow__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1002771/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797206439&amp;Signature=SX8FxW7F3E44c05tVv3DUD8U4tfBnfPwOOVCQgUwBzgOr1teQut1FUbOpInpBCCjcI-gnH1CSjVp1Yd58v86-GnltgReZsrE2Q3ZCeyAs-zgwh5VB042NyO56U7qsi5odhBl7ggWCIVQo35o7ZY-gglyMmKQ03ATjm7c52kP4ra1k3VUNh9R-NEnuGnJ3i-c97pu8GRM~IhjEFdrR8IqGN8Ewu4NTYAAmuPCSlsjEfy-JiAzX62rIFbW5LWnHfjj6ygrq7QV5UCQD7lqs0Nxz-m8Wl1B-TDc5jXdlR7vkWQwbyh2g7jh7dTPnTXG6RrcrJSSlY4dUryoQa7FeywhGA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Updated <time datetime="2026-07-17T11:00:00Z">17/07/2026 11:00 UTC</time></p>
 <p>We have corrected errors in some item names in this announcement.</p>
 <p>Please rest assured that the item names are displayed correctly in the Shop, and this does not affect the actual contents of the packs (items obtained, etc.) purchased in-game.</p>
@@ -1339,11 +1394,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・Each product may be available for purchase again after the purchase period ends if not purchased within the period.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1002734">Previous article</a><a class="btn" href="#n-1002780">Next article</a></p>
 </article>
-<article id="n-1002780" data-type="gacha" style="border-color:#8e24aa">
-<p class="meta"><span class="type">gacha</span> · <time datetime="2026-07-31T09:00:00Z">31/07/2026 09:00 UTC</time></p>
+<article class="sheet" id="n-1002780" data-type="gacha" style="--accent:#8e24aa">
+<p class="cat">gacha</p>
 <h1>[UPDATED] AD WATCH GACHA NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1002780?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1002780?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <h2>Update</h2>
 <p>Updated <time datetime="2026-07-31T09:00:00Z">31/07/2026 09:00 UTC</time></p>
@@ -1406,13 +1462,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <h2>Important</h2>
 <ul><li>If the time passes 04:00 JST (19:00 UTC) while a video is playing, the daily reset processing will take effect, and you will be returned to the Home screen. Please note that the gacha pull will not be performed in this case.</li><li>If the app is closed or the connection drops mid-video, you will not be able to perform the gacha pull, and the attempt will not be counted toward your daily limit. We recommend watching in an area with stable network conditions.</li><li>For details on appearance rates, please refer to Gacha &gt; Appearance Rates/History &gt; Appearance Rates.</li><li>The availability period and content are subject to change without prior notice. We appreciate your understanding.</li><li>Characters and weapons from this Gacha may be available again or be on pickup in a future Gacha, Shop, etc.</li></ul>
 </div>
+<p class="pager"><a class="btn" href="#n-1002770">Previous article</a><a class="btn" href="#n-1000030">Next article</a></p>
 </article>
-<article id="n-1000030" data-type="important" style="border-color:#e53935">
-<p class="meta"><span class="type">important</span> · <time datetime="2025-09-02T10:00:00Z">02/09/2025 10:00 UTC</time></p>
+<article class="sheet" id="n-1000030" data-type="important" style="--accent:#e53935">
+<p class="cat">important</p>
 <h1>ACCOUNT LINKING RECOMMENDED</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1000030?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1000030?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1000030/7a856bed615c32832427ed5fa95a89be.jpg?Expires=1797204655&amp;Signature=QiK4d8BEfbucqnF1AopAlTZzoZEvdACnnCwnCpOjksjxI-e6p07VW1Jz1lxibp7UfY1cJwojsGgi-0jhOQZ5GXgZ1ekOZOmsHHRWjrM1gGq6EXmRM-lPAtsGxsNwr-CFoL~-GTJ9aMk~1qSIMgung8xToTJK~3EkV8WzOjI2~9NNjpTt2ilqgzgIQOzHILSjwzB8Mzr9Ha6996zJGoRJpdq88GAd1xLU0VpFPC-hYIwgj3DqsD21fOF~FpIOq6GawcCfFDBHgsp5I55K13Ub30ca~qvms8-sLBpM~hDvZMTC1A0koM6AxG7YWS6D-283bKN5BzHX75mz2EZ27cu6zg__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1000030/7a856bed615c32832427ed5fa95a89be.jpg?Expires=1797206446&amp;Signature=Nh9Wi-lCt1ELyS22J01h6QPw8NDj7gY~EwsuyebBvhYNN7SS1m5if16KiQe-Bf~eHUvniw0a~G6etPwgKqdvIjPDKJCfnYFIg1mUEH8cQGXR9mpXatU0lrwp4L8F1EZdTZB5M0alVonI1ncSkDXpWnZzGgfSB0xtBX0~qFUaY7FkmTiiuKlqB0mxH3jLh-LXmpsKqFE0bnht~~TiukAGyZaZb2l98XHtkmPKdK7OVJTpWUmmdSDTvm7yxxL~8LfsDYfbVW5RPQnTzqibMdplJZta9LKflONQZajkLaTs4zCtPHSgmwHW~BKCh9JAyzPoao2eUpv88yHgcK7jiP0hMw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>To protect your game data, we ask that you link your account.</p>
@@ -1427,7 +1484,7 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>*Account Linking is not possible via &quot;Data Transfer&quot; on the title screen.</p>
 <p>3. On the Confirm Link screen, you can choose to &quot;Sign in with Apple&quot; or &quot;Sign in with Google.&quot;</p>
 <p>4. Sign in with your selected account.</p>
-<img src="https://asset.kj8-thegame.com/info/production/content/1000030/24c168d8edfd5660c027eb7977e576f9.png?Expires=1797204655&amp;Signature=m~Z723ZqD5DwyFUDTQWVHr6RCipNvCji1SKfQq2wfQL4Hvl7jhAf2uALdDPs9fiJCPKhaiUC~5SdHj9cbxZAxvuwUb0TR68ImC5OysgNjzcdEmVbH33INwX3gXgGbKy6L9WCDkxhnTNCYFmAt6BqTtZWsB-dfTFS21SKa2VV6BHhtSrjSYjiwg0MLJMI-3IsHBSIPELU44BREBJlWobfJalqMtP22kBvIfowzDUbpM24GzVHMazPWCY2jCnAg~CBCxuo6CrRsjYTJPFZIIi5GxD5sDroC1IS~F7u0Um2cRzCCYsdpJGB1vuYqkFwpQPB5NPyz-9PjIE5BhXTHUlJsA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1000030/24c168d8edfd5660c027eb7977e576f9.png?Expires=1797206446&amp;Signature=hT1UQm9sEgqo-MdoVYfiUUWSwk0KLbAAg1iZi59-JNlnfSRta3xTHBgWMIZeguOR8WXDA8YJtXWVseHOAgjPMOsxJ3Yzf0Gnoz2NtPHnJNA9tRjj~NnGtSyCAgvXAspLoZ5Ogg~YdV97oDZBYbFg~R8p0plOs~TkJtNcODk4X0nVry4JbAWlFUNuleBArOfBicUBGKgk7XuZPeRKI19CIYjMbnwnrNHLc2oIpP5j0lL9aJvgIog-uufqxb8v9~ZbQTRoF62ZT9~2HduNvKLJaxmW5LwmntkNEo3Bkyflj-pJJZgry~PGWBvNWRnXHfXhkw4M0vzKPStSVdNyXPLrxw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>After signing in, the message &quot;Account linking complete&quot; will appear upon successful linking.</p>
 <p>*Please keep your linked account information secure and avoid sharing it with others.</p>
 <p>*After account linking is complete, a confirmation email will be automatically sent to the email address associated with the linked account.</p>
@@ -1438,13 +1495,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>Q4: Will my linked account be unlinked if I delete my player data?<br>A4: No, deleting your player data will not unlink your account. To unlink an account, go to Menu (≡) &gt; Account Linking.</p>
 <p>Q5: I wish to change my linked account.<br>A5: To do so, first unlink your current account via Menu (≡) &gt; Account Linking. You will then be able to link a new account.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1002780">Previous article</a><a class="btn" href="#n-1000575">Next article</a></p>
 </article>
-<article id="n-1000575" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2025-11-11T07:00:00Z">11/11/2025 07:00 UTC</time></p>
+<article class="sheet" id="n-1000575" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>NEW SHOP ARRIVAL: DEFENSE FORCE SUPPORT SPECIAL PACK!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1000575?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1000575?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1000575/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797204655&amp;Signature=TD251WoIE5I5N-EjM9moOMRTlT03kj1wFBdsKhFW5belGcY4uTaWEccXPTpGaWvqzvZNlBHsF2P9TO6slL~KDNIj9APzjEAkP7KvpeaXZx7dTZjrKk-v7z8NNlyKPLGzW9Vra0x4cY-i~zc8jPS2SiWcxcnZ398NwGt151Ebi~gExmlet5HFCdlUsFIad9~KfZyy-VyM4XEN2hqhgQuh26Fw9iNwmBQqpL-YoCa7oDA7~D9iwDufZOlPAS46jVMhdqMKv1k5bFQP1vFXHxh0xzKrTwbI0l1uGDwk2rJXt4SzJG~T7R4gZznbOMg4rIs5GirjMF7PRVD-sTHjoooO7w__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1000575/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797206446&amp;Signature=YNJlSh7~IYZbIgp5DWEFIC0mqUVoE1lfSiqdWjD1i19Sxhj5ZYHq71lWHfRjR8aL7G-rJnWv-9rsadB0jt9zZ8SCyrvrHRQyI0e86SRzeCwsByoyWzuTK5pXcp4wbkP0zopy7BsO9rMkiFlVuKlzxfhdxPVIfXAwwlqg2PI5PFXnClOiFqCX76bttWfql71dHPSXVR5NIxNfKdM9Q3sPVnNbMZKbRsIB4VS5ZqPVqhy95BnjHk5Ykm6BupCAowumIYQnNCE1FT4x7-NtseYY31XacQhZTrTEzxpNpuYxSSAO7MojPwu4HRamFTs2-KmEYbMdkFa8OMqbMFEhYuyTCA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>A new pack will be available for purchase starting <time datetime="2025-11-11T07:00:00Z">11/11/2025 07:00 UTC</time>!</p>
 <h3>Defense Force Support Special Pack</h3>
@@ -1465,11 +1523,12 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・The sales period and contents of each product are subject to change without prior notice.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1000030">Previous article</a><a class="btn" href="#n-1000430">Next article</a></p>
 </article>
-<article id="n-1000430" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2025-10-01T03:00:00Z">01/10/2025 03:00 UTC</time></p>
+<article class="sheet" id="n-1000430" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>PC (STEAM®) VERSION NOW AVAILABLE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1000430?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1000430?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>The service for the PC (Steam®) version of KAIJU NO. 8 THE GAME has officially begun!</p>
@@ -1484,13 +1543,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <ul><li>Content is subject to change without prior notice. We appreciate your understanding.</li></ul>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1000575">Previous article</a><a class="btn" href="#n-1000020">Next article</a></p>
 </article>
-<article id="n-1000020" data-type="important" style="border-color:#e53935">
-<p class="meta"><span class="type">important</span> · <time datetime="2026-08-05T12:00:00Z">05/08/2026 12:00 UTC</time></p>
+<article class="sheet" id="n-1000020" data-type="important" style="--accent:#e53935">
+<p class="cat">important</p>
 <h1>OFFICIAL RELEASE &amp; PRE-REGISTRATION REWARDS</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1000020?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1000020?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1000021/56a6eb53d114ea75bb72b5e58e2fe2be.jpg?Expires=1797204661&amp;Signature=R1ryHKfdgrPLluRGsMEZh--wddwL6vGpbg-xFftXZVhgn10fwv2kJJyzXrTR6Fm-wFP7IlV2DBN9lrPhGlzCSzYky3qbzR0gDIUlpzPbFN6mxWVFv5fY82xRsI6-Sze81POdCPo6xgkiY~buhckiAA3Nd0EkzuweB7pLK~WX4V1XtV4WyYRIUK3YJ099HOZYC11~DpvGyfx7JQ2qIrplEMCbBvqc-NZ0~rZGpRX3F5OVVMv88cK08Lgm~2Navhv6tcfGbfa2YnFmHF3QDlzzsQFYLDaUaNs6kHXtAnWTomo7v89C-cdnZ~EoUkYKe9chzk4eIh3fkAfXdESuLnH0rQ__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1000021/56a6eb53d114ea75bb72b5e58e2fe2be.jpg?Expires=1797206451&amp;Signature=eFqJC7JWdSJayP~NRQwMzMa9459nP9i99IG3EmuEgFBHv7lp-GE-~gRf1ZAeTuHh1TcNvRwS1PqaVE~~i4LY82q~sIdK1XZAL23NLtiASuRbjeLMwDm6zK~-R-OWYUIPxJEf5xkVWcDfU7pYiSPV2YAa2mPYrDdAJb6BnwihIIXniy3o0~r0TPBzE~fma1kxEnuJhgCGqVK9NXhLyHZkk1rPzpv~M5E-ce~Qdbew5QkuKwAcpkiqMzu6sV~~xjTGOfnBkhVBDH3jyZEv-j0W3pmnbHYtTdgqdpO3X8WAvqurHV6dQiH6E-wcmrSJqTBIjOjkYQB~Tw6lmBJ6qXB-oA__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <h2>Overview</h2>
 <p>Thank you for your patience.</p>
 <p>The service for KAIJU NO. 8 THE GAME has officially begun as of <time datetime="2025-08-31T01:00:00Z">31/08/2025 01:00 UTC</time>!</p>
@@ -1527,13 +1587,14 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>*You can also submit inquiries on the same site.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1000430">Previous article</a><a class="btn" href="#n-1000100">Next article</a></p>
 </article>
-<article id="n-1000100" data-type="news" style="border-color:#546e7a">
-<p class="meta"><span class="type">news</span> · <time datetime="2025-08-31T01:00:00Z">31/08/2025 01:00 UTC</time></p>
+<article class="sheet" id="n-1000100" data-type="news" style="--accent:#546e7a">
+<p class="cat">news</p>
 <h1>RELEASE CELEBRATION ITEMS—VALUE ITEMS NOW ON SALE!</h1>
-<p class="source"><a href="https://info.kj8-thegame.com/news/1000100?language=en">Official page</a></p>
+<div class="actions"><a class="btn official" href="https://info.kj8-thegame.com/news/1000100?language=en" target="_blank" rel="noopener">Open official website</a><a class="btn" href="#index">Open article index</a></div>
 <div class="body">
-<img src="https://asset.kj8-thegame.com/info/production/content/1000100/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797204661&amp;Signature=gL6b~bfvoH51j-digai0iugHVctydd-9wYrZuepB5ZPwhrPqLxj~eXka6OEsH~nuvAAUanrOqkEEEf02Bsp~25CjmYLO-onr5pe4xBkn6zjAZBNG1eMcWCJ~QRIZ6VoVL15OmLp3s7uQ7gOLbf0niSKQTimPuGPDmRsTT5TLF7T0klLwe2uiuVIYuVw8J~g77fp5PWjvQxIKRmgesOaro2ElWhSEVSFifCeRRBJ1p-G2dnZoFBTY3bYQ2DVuWHUJAF520e8w8WnxbTQ59t-8NKAP6~RfKeJcQQ9ZoWuWFprkEIMpSicZ8j8i4DWtXh5OLEo2ysnNbLGAEtruq9X7mw__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
+<img src="https://asset.kj8-thegame.com/info/production/content/1000100/53190a2d454512b7e20955aa2199714b.jpg?Expires=1797206451&amp;Signature=dbgzY-P23T7GsEwF~0xmqud5NwBS7jw1LkbwOUNnImqqeiwI2CJ47mVhF4igGOvDVRkI19lepOs4fI2m89Iq52IJmt7sFKKmrEpeiF7YkglV3o5QVoNdr~Wgwnuf2zbb6QIa6P11MC8ZFX05r4pHJa78c83dfOffPZu81npORVlnccJ0qvEwYSfMdHIgQVeU~Lm0ONSSjecz8aQQodWxzGZzNdtPY0MZ3Y6ZIpn70CdM5yMO32xlaMSCgFbGteQ0HxfeCqqxYZP5bgRf3BBaxZComTBQuT8cbWelKDtZ~dFsUjkjw-dpme1HpFJtfn5Qob9Lb30aAiVCehn2ta3n9Q__&amp;Key-Pair-Id=K22LOBLWI3HWJQ" alt="">
 <p>Thank you for playing KAIJU NO. 8 THE GAME.</p>
 <p>In commemoration of the game&#x27;s release, various packs and items will be available for purchase starting <time datetime="2025-08-31T01:00:00Z">31/08/2025 01:00 UTC</time>.</p>
 <h3>New Recruit Support Pack A</h3>
@@ -1590,7 +1651,31 @@ time { color: #ffd27a; white-space: nowrap; }
 <p>・Items received from purchases will be directly added to the number owned. Items exceeding the storage limit will be sent to players&#x27; Mail.<br>・The sales period and contents of each product are subject to change without prior notice.</p>
 <p>Thank you for your continued support of KAIJU NO. 8 THE GAME.</p>
 </div>
+<p class="pager"><a class="btn" href="#n-1000020">Previous article</a><a class="btn" href="#index">Back to index</a></p>
 </article>
-</main>
+<script>
+(function () {
+  function two(n) { return (n < 10 ? "0" : "") + n; }
+  function zoneName(date) {
+    try {
+      var parts = new Intl.DateTimeFormat(undefined, { timeZoneName: "short" }).formatToParts(date);
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === "timeZoneName") return parts[i].value;
+      }
+    } catch (e) {}
+    return "";
+  }
+  var nodes = document.querySelectorAll("time[datetime]");
+  for (var i = 0; i < nodes.length; i++) {
+    var node = nodes[i];
+    var date = new Date(node.getAttribute("datetime"));
+    if (isNaN(date.getTime())) continue;
+    var zone = zoneName(date);
+    node.textContent = two(date.getDate()) + "/" + two(date.getMonth() + 1) + "/" + date.getFullYear()
+      + " " + two(date.getHours()) + ":" + two(date.getMinutes())
+      + (zone ? " " + zone : "");
+  }
+})();
+</script>
 </body>
 </html>
