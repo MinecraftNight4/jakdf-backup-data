@@ -143,6 +143,14 @@
       "icon_data_file": "game_assets/Sprite/tex_ui_icn_item_06180.png",
       "entry_tier": 5,
       "entry_uuid": 618300
+    },
+    {
+      "part_name_full": "[Paraves-Type Kaiju β] Unimaterial",
+      "part_name_base": "Unimaterial",
+      "part_name_pref": "[Paraves-Type Kaiju β]",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_item_06190.png",
+      "entry_tier": 5,
+      "entry_uuid": 619300
     }
   ],
   "unipart_data": [
@@ -739,6 +747,39 @@
       "SeriesId": "118",
       "Position": "Leg",
       "AssetPath": "\"118003\""
+    },
+    {
+      "Id": "1191",
+      "Name": {
+        "en": "\"Paraves-Type Unipart β [Arms]\"",
+        "ja": "\"原鳥類系ユニパーツβ［腕］\"",
+        "ko": "\"원시 조류계 유니 부품β [팔]\""
+      },
+      "SeriesId": "119",
+      "Position": "Arm",
+      "AssetPath": "\"119001\""
+    },
+    {
+      "Id": "1192",
+      "Name": {
+        "en": "\"Paraves-Type Unipart β [Body]\"",
+        "ja": "\"原鳥類系ユニパーツβ［体］\"",
+        "ko": "\"원시 조류계 유니 부품β [몸]\""
+      },
+      "SeriesId": "119",
+      "Position": "Body",
+      "AssetPath": "\"119002\""
+    },
+    {
+      "Id": "1193",
+      "Name": {
+        "en": "\"Paraves-Type Unipart β [Legs]\"",
+        "ja": "\"原鳥類系ユニパーツβ［脚］\"",
+        "ko": "\"원시 조류계 유니 부품β [다리]\""
+      },
+      "SeriesId": "119",
+      "Position": "Leg",
+      "AssetPath": "\"119003\""
     }
   ],
   "unipart_definitions": {
@@ -1806,6 +1847,26 @@
         ]
       },
       {
+        "Id": "11901",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "11902",
+        "StatusType": "CriticalDamage",
+        "AttackAttribute": "",
+        "Values": [
+          3260,
+          4350,
+          5440
+        ]
+      },
+      {
         "Id": "700007",
         "StatusType": "Hp",
         "AttackAttribute": "",
@@ -2300,7 +2361,8 @@
               560
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "102",
@@ -2339,7 +2401,8 @@
               3280
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "103",
@@ -2378,7 +2441,8 @@
               280
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "104",
@@ -2417,7 +2481,8 @@
               3280
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "105",
@@ -2456,7 +2521,8 @@
               280
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "106",
@@ -2495,7 +2561,8 @@
               3280
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "201",
@@ -2534,7 +2601,8 @@
               1960
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "202",
@@ -2573,7 +2641,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "203",
@@ -2612,7 +2681,8 @@
               1680
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "204",
@@ -2651,7 +2721,8 @@
               2380
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "205",
@@ -2690,7 +2761,8 @@
               4760
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "301",
@@ -2729,7 +2801,8 @@
               20
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "302",
@@ -2768,7 +2841,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "303",
@@ -2807,7 +2881,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "304",
@@ -2846,7 +2921,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "305",
@@ -2885,7 +2961,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "306",
@@ -2924,7 +3001,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "307",
@@ -2963,7 +3041,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "308",
@@ -3002,7 +3081,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "309",
@@ -3041,7 +3121,8 @@
               1820
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       },
       {
         "Id": "310",
@@ -3080,7 +3161,8 @@
               1960
             ]
           }
-        ]
+        ],
+        "Weight": 1000
       }
     ],
     "series": [
@@ -3824,6 +3906,57 @@
         ],
         "RecommendedRole": "Attacker",
         "AssetPath": "\"118000\""
+      },
+      {
+        "Id": "119",
+        "Name": {
+          "en": "\"Paraves-Type Unipart β\"",
+          "ja": "\"原鳥類系ユニパーツβ\"",
+          "ko": "\"원시 조류계 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "619000",
+          "619100",
+          "619200",
+          "619300"
+        ],
+        "SetStatusBonusIds": [
+          "11901",
+          "11902"
+        ],
+        "SetAbilityId": "80119",
+        "SetAbilityDescription": {
+          "en": "\"- If the equipped unit consumes 2 or more SP in 1 turn(s), applies Combat Skill DMG dealt +{effect 0 0}% (2 turn(s)) and Combat Skill CRIT Rate +{effect 1 0}% (2 turn(s)) to the equipped unit.\"",
+          "ja": "\"◆装備者が1ターンにSPを2以上消費した場合、装備者に戦闘スキルの与ダメージ+{effect 0 0}%（2ターン）、戦闘スキルのクリティカル率+{effect 1 0}%（2ターン）を付与する。\"",
+          "ko": "\"◆장착자가 1턴에 SP를 2 이상 사용한 경우, 장착자에게 전투 스킬 대미지 +{effect 0 0}%(2턴) 효과, 전투 스킬의 크리티컬 확률 +{effect 1 0}%(2턴)를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              2280,
+              3040,
+              3800
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              1200,
+              1600,
+              2000
+            ]
+          }
+        ],
+        "RecommendedRole": "Attacker",
+        "AssetPath": "\"119000\""
       },
       {
         "Id": "195",
