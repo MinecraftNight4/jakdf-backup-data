@@ -1,3 +1,9 @@
+# v0.5.6
+- Small hotfixes across the App.
+- Telemetry service implemented to improve the tool experience.
+- Latest news and Articles are now available in main screen.
+- Out bot and activity are available on Discord's App Discovery: https://discord.com/discovery/applications/1412586378168111135
+
 # v0.5.4
 - Events with timegates now have marks in the timeline.
 - The Profile system have a new revamp:
