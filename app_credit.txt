@@ -1,5 +1,6 @@
-CURRENT PROJECT OWNER:
-- [@mnight4](https://discord.com/users/219152885458534401)
+ℹ️ “JAKDF INTEL” is a fan project and doesn’t represent the rights holders behind the “Kaiju No. 8” or “Kaiju No. 8: The Game” IP.
+[💻 Terms of Service](https://jakdf-intel-application.vercel.app/terms.html) - [🕵️ Privacy Policy](https://jakdf-intel-application.vercel.app/privacy.html)
 
 CONTRIBUTIONS:
-- [@lalatino](https://discord.com/users/412677978019987476)
+- [@mnight4 - Project owner](https://discord.com/users/219152885458534401)
+- [@lalatino - Manifest API](https://discord.com/users/412677978019987476)
