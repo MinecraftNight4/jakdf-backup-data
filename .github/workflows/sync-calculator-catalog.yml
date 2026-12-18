@@ -1,0 +1,63 @@
+
+name: Sync calculator catalog
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "manifest/manifest_characters.json"
+      - "manifest/manifest_uniparts.json"
+      - "manifest/service_maxstats.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-calculator-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout backup data
+        uses: actions/checkout@v4
+
+      - name: Checkout application
+        uses: actions/checkout@v4
+        with:
+          repository: MinecraftNight4/jakdf-intel-application
+          ref: main
+          path: app
+          token: ${{ secrets.CALC_SYNC_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Regenerate calc.json
+        working-directory: app
+        run: |
+          python scripts/build_calc.py \
+            ../manifest/manifest_characters.json \
+            ../manifest/service_maxstats.json \
+            ../manifest/manifest_uniparts.json \
+            public/calc.json \
+            public/calc.json
+
+      - name: Publish only when the generated catalog changed
+        working-directory: app
+        run: |
+          if git diff --quiet -- public/calc.json; then
+            echo "calc.json is already up to date; nothing to publish."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/calc.json
+          git commit -m "chore(calc): sync catalog from backup manifests"
+          git push origin HEAD:main
