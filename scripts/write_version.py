@@ -14,6 +14,7 @@ FILES = [
     "last.json",
     "news/index.json",
     "news/bulletin.html",
+    "manifest/calc.json",
     "manifest/manifest_characters.json",
     "manifest/manifest_weapons.json",
     "manifest/manifest_uniparts.json",
