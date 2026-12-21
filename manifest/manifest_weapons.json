@@ -386366,7 +386366,7 @@
     "716003": {
       "WeaponAssetPath": "\"16_015_05\"",
       "ModelAssetPath": "\"pf_wpn_015_001_003\"",
-      "gear_name_full": "[Handgun] HG-Xmas 25",
+      "gear_name_full": "[Handgun] HG-Xmas 25 ",
       "gear_name_base": "HG-Xmas 25",
       "gear_name_type": "Handgun",
       "icon_data_file": "game_assets/Sprite/tex_ui_icn_w_wpn_16_015_05.png",
