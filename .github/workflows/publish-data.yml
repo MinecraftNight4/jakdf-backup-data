@@ -1,0 +1,66 @@
+name: Publish data
+
+# Genera los resumenes que lee la Activity y los checksums, en un solo commit.
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "version.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build light_catalog.json
+        run: |
+          python scripts/build_light_catalog.py \
+            manifest/manifest_characters.json \
+            manifest/service_maxstats.json \
+            manifest/manifest_uniparts.json \
+            manifest/manifest_weapons.json \
+            manifest/light_catalog.json
+
+      - name: Build light_manifest.json
+        if: ${{ !cancelled() }}
+        run: python scripts/build_light_manifest.py
+
+      # Aunque falle un resumen, las noticias y el calendario deben publicar su checksum.
+      - name: Write checksums
+        if: ${{ !cancelled() }}
+        run: python scripts/write_version.py
+
+      - name: Commit changes
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add version.json
+          for file in manifest/light_catalog.json manifest/light_manifest.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "chore(data): refresh light files and checksums"
+          git pull --rebase
+          git push
