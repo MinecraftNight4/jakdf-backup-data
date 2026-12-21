@@ -386371,6 +386371,7 @@
       "gear_name_type": "Handgun",
       "icon_data_file": "game_assets/Sprite/tex_ui_icn_w_wpn_16_015_05.png",
       "entry_uuid": 716003,
+	  "dummy": true,
       "entry_type": 8,
       "entry_tier": 4,
       "stats": {
