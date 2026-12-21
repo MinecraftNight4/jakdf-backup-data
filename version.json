@@ -1,9 +1,9 @@
 {
   "files": {
-    "date.json": "e924b0ef661300af66d86e48c2efedcf33e1319b1ee00ca0b8903c13613a7efd",
-    "last.json": "1447ab3d707ecc51fee2cd0d1deea695630a311e5839e825524fd5d498e2aa28",
-    "news/index.json": "b20444a1329f608b463e6839488ec577718b16c6be4657cc89a3c7b356fdbd85",
-    "news/bulletin.html": "e825126281a373aa644624f421a12a06ff4a14a6c7d1ee4618b3c3df47ff5383",
+    "date.json": "c69d536241231e3d77f1ce8cc0a89003adcbf66ea4d941c09f7c4cd4a961b097",
+    "last.json": "2b35ed5821f1667c62c2e73ab4b3598a255845f215851eb30feb03634186c143",
+    "news/index.json": "a334254e3a95c27345fde7068cd3999becaf80f58b6b9b6249618e60d15479c3",
+    "news/bulletin.html": "13e181b41248738fa2124a0a2e03df360a3d975de761b989f6d5d0c58ce4d609",
     "manifest/calc.json": "dee3cc93127dd0935f94e45efb6a7e313394692c9c33968df9709d8c21c85db3",
     "manifest/manifest_characters.json": "a33b94481a4075f6485ecf3e1a97a7d56d6b26432c41f736dd62990ac76a53f5",
     "manifest/manifest_weapons.json": "d6fc7dd77d7a87f50c5c44224c513874e18f5a21b66b545e04865f70ebe334ae",
