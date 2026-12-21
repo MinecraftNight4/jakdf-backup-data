@@ -8,6 +8,7 @@ on:
     paths:
       - "manifest/manifest_characters.json"
       - "manifest/manifest_uniparts.json"
+      - "manifest/manifest_weapons.json"
       - "manifest/service_maxstats.json"
   workflow_dispatch:
 
@@ -45,6 +46,7 @@ jobs:
             ../manifest/manifest_characters.json \
             ../manifest/service_maxstats.json \
             ../manifest/manifest_uniparts.json \
+            ../manifest/manifest_weapons.json \
             public/calc.json \
             public/calc.json
 
