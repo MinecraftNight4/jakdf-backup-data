@@ -1,9 +1,9 @@
 {
   "files": {
-    "date.json": "99aaeec87d11f7fdc671fa62d3d0160b8c1755df5a2c8e81c64e600f11697d11",
-    "last.json": "65bd1c8a15385c7768a05b602af9336c583a8a05eb0e8ddd8ada826d497be6d3",
-    "news/index.json": "cad2743cccd4de4e2d9b3157b4240a3357c571efed811b6f6f84f10f87aac6f6",
-    "news/bulletin.html": "414971542bd0743b396d5219e778da3c8c1641c185377e6ff5f9d0eb757150c1",
+    "date.json": "778af997aafce8e4c9c503ad823fe5a4cf2123a4c7bd64e8da6410bcdca28709",
+    "last.json": "af54f9ed086659282c0fe05bdf8c7534765c67301da6c8111793340cd63d0976",
+    "news/index.json": "8aa530d96e01e1ecfd80193b765d7a7d9ffde24d0197ce9f0ab796cb987d461d",
+    "news/bulletin.html": "fab7e371cc92a084ea4ea7032a759503dee245aa2f81239c7ccbb3453736e08b",
     "manifest/light_catalog.json": "dee3cc93127dd0935f94e45efb6a7e313394692c9c33968df9709d8c21c85db3",
     "manifest/light_manifest.json": "932e97df82e1f0e251fb4e1b50d7a3dc548742765ea2f38d05ab26ddc58d4b7d",
     "manifest/manifest_characters.json": "a33b94481a4075f6485ecf3e1a97a7d56d6b26432c41f736dd62990ac76a53f5",
